@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta id="theme-color-meta" name="theme-color" content="#FAF7F2">
+
+  <title>Subhashree Sahu — Single-Cell Transcriptomics &amp; Bioinformatics</title>
+  <meta name="description" content="Portfolio of Subhashree Sahu, Bioinformatics Analyst specialising in single-cell RNA-seq (Seurat, Harmony), bulk transcriptomics, ATAC-seq chromatin accessibility, and Nextflow NGS workflows.">
+  <meta name="author" content="Subhashree Sahu">
+
+  <!-- Open Graph & Social Previews -->
+  <meta property="og:title" content="Subhashree Sahu — Single-Cell Transcriptomics &amp; Bioinformatics">
+  <meta property="og:description" content="Investigating cellular heterogeneity, transcriptomic regulation, and multi-omics integration with Seurat, Harmony, DESeq2, and Nextflow.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/og-pastel-cover.jpg">
+  <meta property="og:image:width" content="1344">
+  <meta property="og:image:height" content="756">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Subhashree Sahu — Single-Cell Transcriptomics &amp; Bioinformatics">
+  <meta name="twitter:description" content="scRNA-seq, Bulk RNA-seq, ATAC-seq, and reproducible Nextflow pipelines.">
+  <meta name="twitter:image" content="assets/og-pastel-cover.jpg">
+
+  <!-- Icons & Manifest -->
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <!-- Typography: Fraunces + Plus Jakarta Sans + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Anti-FOUC Theme Bootstrap -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("ss-theme");
+        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        var t = (saved === "light" || saved === "dark") ? saved : (prefersDark ? "dark" : "light");
+        var doc = document.documentElement;
+        doc.classList.add("no-theme-transition");
+        doc.setAttribute("data-theme", t);
+        doc.style.colorScheme = t;
+        var meta = document.getElementById("theme-color-meta");
+        if (meta) meta.setAttribute("content", t === "dark" ? "#14121D" : "#FAF7F2");
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Subhashree Sahu",
+    "image": "profile_photo.jpg",
+    "email": "mailto:subhashreesahu975@gmail.com",
+    "jobTitle": "Bioinformatics Analyst",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "PdxNucleus LLP"
+    },
+    "alumniOf": [
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Central University of South Bihar, Gaya"
+      },
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Sambalpur University, Odisha"
+      }
+    ],
+    "knowsAbout": [
+      "Single-Cell RNA-seq",
+      "Bulk RNA-seq",
+      "Seurat",
+      "Harmony Batch Correction",
+      "ATAC-seq",
+      "Nextflow",
+      "DESeq2",
+      "Multi-Omics Integration"
+    ],
+    "sameAs": [
+      "https://www.linkedin.com/in/subhashree-sahu-9a93b8244"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Top Scroll Progress Bar -->
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+
+  <!-- Sleek Edge-to-Edge Editorial Header -->
+  <header class="site-header" id="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Subhashree Sahu home">
+        <span class="brand-cluster" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>subhashree<b>.omics</b></span>
+      </a>
+
+      <nav class="site-nav" id="nav" aria-label="Primary navigation">
+        <a href="#about">profile</a>
+        <a href="#studio">studio</a>
+        <a href="#projects">research</a>
+        <a href="#experience">career</a>
+        <a href="#skills">toolkit</a>
+        <a href="#education">credentials</a>
+        <a href="#contact">contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="pill-btn cmd-trigger" id="cmd-open" type="button" aria-label="Open quick navigation palette">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>
+          <span class="cmd-label">explore</span>
+          <kbd>⌘K</kbd>
+        </button>
+
+        <button class="pill-btn theme-toggle" id="theme-toggle" type="button" aria-label="Switch to Midnight Wisteria dark theme" title="Toggle Silk Ivory / Midnight Wisteria theme" aria-pressed="false">
+          <svg class="icon-sun" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.5"/>
+            <line x1="12" y1="2" x2="12" y2="4.5"/>
+            <line x1="12" y1="19.5" x2="12" y2="22"/>
+            <line x1="4.93" y1="4.93" x2="6.7" y2="6.7"/>
+            <line x1="17.3" y1="17.3" x2="19.07" y2="19.07"/>
+            <line x1="2" y1="12" x2="4.5" y2="12"/>
+            <line x1="19.5" y1="12" x2="22" y2="12"/>
+            <line x1="4.93" y1="19.07" x2="6.7" y2="17.3"/>
+            <line x1="17.3" y1="6.7" x2="19.07" y2="4.93"/>
+          </svg>
+          <svg class="icon-moon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <span id="theme-label" class="theme-label">Dark</span>
+        </button>
+
+        <button class="pill-btn menu-btn" id="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav">
+          menu
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- BAND 1: EDITORIAL SPLIT COVER HERO (OPEN, TIGHT, HIGH-IMPACT) -->
+    <section class="hero" id="top">
+      <div class="hero-cover-art" aria-hidden="true">
+        <img class="art-light" src="assets/og-pastel-cover.jpg" alt="" width="1344" height="756" decoding="async" fetchpriority="high">
+        <img class="art-dark" src="assets/og-pastel-dark.jpg" alt="" width="1344" height="756" decoding="async" fetchpriority="high">
+      </div>
+
+      <div class="wrap hero-layout">
+        <div class="hero-copy reveal-hero" style="--d:0s">
+          <div class="status-line mono">
+            <span class="dot-rose" aria-hidden="true"></span>
+            <span>Bioinformatics Analyst · PdxNucleus LLP · Rourkela, India</span>
+          </div>
+
+          <h1 class="hero-title">
+            Decoding cellular heterogeneity through <em>transcriptomics.</em>
+          </h1>
+
+          <p class="hero-lead">
+            I investigate bulk &amp; single-cell RNA-seq, ATAC-seq chromatin accessibility, and multi-omics disease signatures—turning complex sequencing cohorts into interpretable biology with <strong>Seurat</strong>, <strong>Harmony</strong>, <strong>DESeq2</strong>, and <strong>Nextflow</strong>.
+          </p>
+
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#studio">
+              <span>Explore Lab Studio</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+            <a class="btn btn-soft" href="Sahu_Subhashree_Resume.pdf" download>Download Resume</a>
+            <button class="btn btn-soft" id="copy-email-hero" type="button" data-copy="subhashreesahu975@gmail.com">Copy email</button>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/subhashree-sahu-9a93b8244" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          </div>
+
+          <!-- Crisp Hairline Inline Metrics Ribbon -->
+          <dl class="hero-metrics">
+            <div>
+              <dt class="mono">RNA-Seq Cohorts</dt>
+              <dd><strong>20–22</strong> <span>end-to-end analyses</span></dd>
+            </div>
+            <div>
+              <dt class="mono">Nextflow Flows</dt>
+              <dd><strong>04</strong> <span>data-intensive projects</span></dd>
+            </div>
+            <div>
+              <dt class="mono">Trimmomatic</dt>
+              <dd><strong>~6m</strong> <span>30S · 4 &amp; 56 cores</span></dd>
+            </div>
+            <div>
+              <dt class="mono">IIT Kanpur</dt>
+              <dd><strong>Elite</strong> <span>SWAYAM Genetics Cert</span></dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Sculptural Arched Portrait Frame -->
+        <aside class="hero-portrait-col reveal-hero" style="--d:.08s" aria-label="Portrait and academic summary">
+          <div class="portrait-arch-card" id="portrait-tilt">
+            <div class="portrait-arch-frame">
+              <img src="profile_photo.jpg" alt="Portrait of Subhashree Sahu, Bioinformatics Analyst" width="1472" height="1408" decoding="async" fetchpriority="high">
+            </div>
+            <div class="portrait-plate">
+              <div class="portrait-plate-head">
+                <span class="plate-name">Subhashree Sahu</span>
+                <span class="mono plate-loc">EN · HI · OD</span>
+              </div>
+              <div class="plate-creds mono">
+                <span>M.Sc. Bioinfo 8.13</span>
+                <span class="sep" aria-hidden="true">/</span>
+                <span>B.Sc. Zoology 7.99</span>
+                <span class="sep" aria-hidden="true">/</span>
+                <span>Ex-NIBMG</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SLIM EDITORIAL WORKFLOW STRIP -->
+    <div class="workflow-ribbon" role="region" aria-label="Core transcriptomics workflow stages">
+      <div class="wrap ribbon-grid">
+        <div class="ribbon-step">
+          <span class="mono step-idx idx-rose">01</span>
+          <div><strong>QC &amp; Trimming</strong><small>FastQC · Trimmomatic · Cutadapt</small></div>
+        </div>
+        <span class="ribbon-sep" aria-hidden="true">→</span>
+        <div class="ribbon-step">
+          <span class="mono step-idx idx-sage">02</span>
+          <div><strong>Align &amp; Quantify</strong><small>STAR · HISAT2 · Salmon · RSEM</small></div>
+        </div>
+        <span class="ribbon-sep" aria-hidden="true">→</span>
+        <div class="ribbon-step">
+          <span class="mono step-idx idx-peri">03</span>
+          <div><strong>DE &amp; Single-Cell</strong><small>Seurat · Harmony · DESeq2 · UMAP</small></div>
+        </div>
+        <span class="ribbon-sep" aria-hidden="true">→</span>
+        <div class="ribbon-step">
+          <span class="mono step-idx idx-peach">04</span>
+          <div><strong>Pipeline &amp; HPC</strong><small>Nextflow · Docker · Singularity · AWS</small></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BAND 2: COMPACT PROFILE & METHODOLOGY (TIGHT HORIZONTAL SPREAD) -->
+    <section class="about-section" id="about">
+      <div class="wrap about-spread">
+        <figure class="about-media">
+          <div class="about-square-frame">
+            <img class="art-light" src="assets/cell-art.jpg" alt="Abstract frosted-glass single-cell membranes and chromatin loops in soft pastel tones" width="1024" height="1024" loading="lazy" decoding="async">
+            <img class="art-dark" src="assets/cell-art-dark.jpg" alt="Abstract frosted-glass single-cell membranes and chromatin loops on a deep midnight wisteria canvas" width="1024" height="1024" loading="lazy" decoding="async">
+          </div>
+          <figcaption class="about-caption">
+            <span class="mono cap-k">BEYOND THE TERMINAL</span>
+            <p>Reading books · Programming · Social activities · Exploring things</p>
+          </figcaption>
+        </figure>
+
+        <div class="about-content">
+          <p class="eyebrow mono">01 · Profile &amp; Methodology</p>
+          <h2>Bridging classical <em>zoology</em> with modern multi-omics.</h2>
+          <p class="about-lead">
+            With a B.Sc. in Zoology Honours (Sambalpur University) and an M.Sc. in Bioinformatics (Central University of South Bihar), I work where computational rigour illuminates disease biology—from <strong>single-cell tumor profiling at NIBMG</strong> to <strong>diabetic nephropathy transcriptomics and Nextflow NGS workflows at PdxNucleus LLP</strong>.
+          </p>
+
+          <div class="focus-ledger">
+            <div class="focus-cell accent-rose">
+              <span class="mono focus-tag">01 · SINGLE-CELL</span>
+              <strong>Single-Cell Transcriptomics</strong>
+              <p>Seurat clustering, Harmony batch correction, marker discovery, UMAP/t-SNE, Violin &amp; JackStraw diagnostics.</p>
+            </div>
+            <div class="focus-cell accent-sage">
+              <span class="mono focus-tag">02 · EXPRESSION</span>
+              <strong>Bulk RNA-Seq &amp; Regulation</strong>
+              <p>End-to-end QC, splice-aware alignment, quantification, DESeq2/edgeR/limma contrasts &amp; pathway enrichment.</p>
+            </div>
+            <div class="focus-cell accent-peri">
+              <span class="mono focus-tag">03 · EPIGENETICS</span>
+              <strong>Multi-Omics &amp; ATAC-Seq</strong>
+              <p>Chromatin accessibility profiling, variant calling, STAR-Fusion, non-coding &amp; miRNA transcriptomics.</p>
+            </div>
+            <div class="focus-cell accent-peach">
+              <span class="mono focus-tag">04 · COMPUTE</span>
+              <strong>Reproducible Nextflow &amp; HPC</strong>
+              <p>Custom NGS pipelines, Docker/Singularity containers, Bioconda, AWS, and Linux HPC server maintenance.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND 3: INTERACTIVE ANALYTICS STUDIO -->
+    <section class="studio-section" id="studio">
+      <div class="wrap">
+        <div class="section-head-row">
+          <div>
+            <p class="eyebrow mono">02 · Interactive Lab Studio</p>
+            <h2>Single-cell manifolds &amp; <em>expression diagnostics.</em></h2>
+          </div>
+          <p class="sub">Morph embeddings across UMAP, t-SNE, PCA, or Trajectory; toggle Harmony batch correction; or inspect DGE volcano, violin, scaling, and heatmap charts live.</p>
+        </div>
+
+        <div class="studio-grid">
+          <figure class="studio-panel">
+            <div class="panel-hud mono">
+              <span id="atlas-title">SINGLE-CELL ATLAS // OSCC-GB &amp; NEPHROPATHY</span>
+              <span id="atlas-readout">HOVER CELL OR CLICK CLUSTER</span>
+            </div>
+
+            <canvas id="umap-canvas" role="img" aria-label="Interactive single-cell transcriptomics UMAP, t-SNE, PCA, and trajectory manifold explorer with Harmony batch-effect correction toggle."></canvas>
+
+            <div class="atlas-legend" id="atlas-legend" role="group" aria-label="Filter cell clusters"></div>
+
+            <div class="panel-foot">
+              <div class="control-row">
+                <div class="pill-group" role="group" aria-label="Dimensionality projection">
+                  <button class="seg-btn is-active" type="button" data-proj="umap">UMAP</button>
+                  <button class="seg-btn" type="button" data-proj="tsne">t-SNE</button>
+                  <button class="seg-btn" type="button" data-proj="pca">PCA</button>
+                  <button class="seg-btn" type="button" data-proj="traj">Trajectory</button>
+                </div>
+                <div class="pill-group" role="group" aria-label="Batch correction">
+                  <button class="seg-btn is-active" type="button" id="harmony-toggle" aria-pressed="true">Harmony: On</button>
+                  <button class="seg-btn" type="button" id="atlas-reset">Reset</button>
+                </div>
+              </div>
+              <figcaption class="mono panel-caption">Click any cluster chip to isolate lineage · illustrative embedding</figcaption>
+            </div>
+          </figure>
+
+          <div class="studio-panel" id="workbench">
+            <div class="panel-hud mono">
+              <span id="wb-title">DESEQ2 / EDGER VOLCANO PLOT</span>
+              <span id="wb-readout">HOVER GENE LOCUS TO INSPECT FOLD CHANGE</span>
+            </div>
+
+            <canvas id="workbench-canvas" role="img" aria-label="Interactive transcriptomics chart showing volcano plot, violin distributions, PCA elbow and Trimmomatic scaling, and gene heatmap."></canvas>
+
+            <div class="workbench-tabs" role="tablist" aria-label="Transcriptomics visualization mode">
+              <button class="wb-tab is-active" type="button" role="tab" aria-selected="true" data-wb="volcano">Volcano</button>
+              <button class="wb-tab" type="button" role="tab" aria-selected="false" data-wb="violin">Violin</button>
+              <button class="wb-tab" type="button" role="tab" aria-selected="false" data-wb="elbow">Scaling</button>
+              <button class="wb-tab" type="button" role="tab" aria-selected="false" data-wb="heatmap">Heatmap</button>
+            </div>
+
+            <div class="panel-foot mono" id="wb-caption">
+              Highlights upregulated (rose) &amp; downregulated (sage) transcripts across disease conditions.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND 4: HORIZONTAL EDITORIAL CASE STUDIES (2×3 BALANCED GRID) -->
+    <section class="projects-section" id="projects">
+      <div class="wrap">
+        <div class="section-head-row">
+          <div>
+            <p class="eyebrow mono">03 · Research &amp; Case Studies</p>
+            <h2>Projects grounded in <em>biological inquiry.</em></h2>
+          </div>
+
+          <div class="filter-bar" id="project-filters" role="group" aria-label="Filter projects by domain">
+            <button class="filter-pill is-active" type="button" data-filter="all" aria-pressed="true">All <span class="mono">06</span></button>
+            <button class="filter-pill" type="button" data-filter="scrna" aria-pressed="false">Single-Cell &amp; Omics <span class="mono">03</span></button>
+            <button class="filter-pill" type="button" data-filter="pipelines" aria-pressed="false">Pipelines <span class="mono">02</span></button>
+            <button class="filter-pill" type="button" data-filter="foundations" aria-pressed="false">Zoology <span class="mono">01</span></button>
+          </div>
+        </div>
+
+        <div id="plist" class="projects-ledger"></div>
+      </div>
+    </section>
+
+    <!-- BAND 5: OPEN SWISS CAREER LEDGER -->
+    <section class="exp-section" id="experience">
+      <div class="wrap">
+        <div class="section-head-row">
+          <div>
+            <p class="eyebrow mono">04 · Career Ledger</p>
+            <h2>From dissertation discovery to <em>clinical-scale NGS.</em></h2>
+          </div>
+          <p class="sub">Translating raw sequencing cohorts into reproducible Nextflow workflows, single-cell atlases, and maintained research servers.</p>
+        </div>
+
+        <div class="career-ledger">
+          <article class="ledger-row is-current">
+            <div class="ledger-when mono">
+              <span class="badge-live">CURRENT ROLE</span>
+              <time>04 Dec 2023 — Present</time>
+            </div>
+            <div class="ledger-role">
+              <h3>Bioinformatics Analyst</h3>
+              <p class="org">PdxNucleus LLP</p>
+              <div class="role-pills mono">
+                <span>Diabetes Nephropathy</span>
+                <span>scRNA-seq</span>
+                <span>Nextflow</span>
+                <span>HPC</span>
+              </div>
+            </div>
+            <ul class="ledger-bullets">
+              <li>Analysing bulk RNA-seq cohorts related to <strong>diabetes nephropathy</strong> to uncover novel insights into disease mechanisms.</li>
+              <li>Advancing expertise in <strong>single-cell RNA-seq</strong>, <strong>variant calling</strong>, and <strong>multiomics integration</strong> across complex biological systems.</li>
+              <li>Delivered results across <strong>four real-world data-intensive projects</strong> leveraging Nextflow workflows and custom pipelines.</li>
+              <li>Executed end-to-end RNA-seq pipelines covering QC, alignment &amp; quantification, differential expression, pathway analysis, clustering, visualisation, and heatmaps.</li>
+              <li>Managed and maintained <strong>high-performance computing (HPC) servers</strong> supporting data-intensive bioinformatics research.</li>
+            </ul>
+          </article>
+
+          <article class="ledger-row">
+            <div class="ledger-when mono">
+              <span class="badge-past">DISSERTATION</span>
+              <time>09 Jan 2023 — 13 Jun 2023</time>
+              <span class="ledger-loc">Kalyani, WB</span>
+            </div>
+            <div class="ledger-role">
+              <h3>Dissertation Trainee</h3>
+              <p class="org">National Institute of Biomedical Genomics (NIBMG)</p>
+              <div class="role-pills mono">
+                <span>OSCC-GB</span>
+                <span>Seurat</span>
+                <span>Batch Correction</span>
+              </div>
+            </div>
+            <ul class="ledger-bullets">
+              <li>Applied <strong>single-cell RNA sequencing</strong> analysis using <strong>Seurat</strong> to investigate cellular heterogeneity and driver biological processes in OSCC-GB tumor samples.</li>
+              <li>Integrated multi-sample datasets using <strong>batch effect correction</strong> techniques and differential expression analysis.</li>
+              <li>Produced comprehensive single-cell visualisations including <strong>UMAP, t-SNE, PCA, Elbow Plots, JackStraw Plots, Heatmaps, and Violin Plots</strong>.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND 6: FULL-VISIBILITY CATEGORIZED TOOLKIT MATRIX -->
+    <section class="skills-section" id="skills">
+      <div class="wrap">
+        <div class="section-head-row">
+          <div>
+            <p class="eyebrow mono">05 · Technical Toolkit</p>
+            <h2>R, Python, Nextflow &amp; <em>multi-omics stack.</em></h2>
+          </div>
+
+          <div class="tool-search-wrap">
+            <label class="sr-only" for="tool-search">Filter skills and tools</label>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>
+            <input id="tool-search" type="search" placeholder="Search Seurat, DESeq2, STAR, Harmony…" autocomplete="off" spellcheck="false">
+            <button id="tool-search-clear" class="clear-search mono" type="button" hidden aria-label="Clear tool filter">esc</button>
+          </div>
+        </div>
+
+        <div class="tabs-row" id="skill-tabs" role="tablist" aria-label="Filter toolkit by domain"></div>
+        <div class="search-status mono" id="skill-status" aria-live="polite"></div>
+        <div id="skp" class="skills-matrix" role="tabpanel"></div>
+      </div>
+    </section>
+
+    <!-- BAND 7: CREDENTIALS, IIT KANPUR AWARD & TEACHING (BALANCED 2-COLUMN SPLIT) -->
+    <section class="credentials-section" id="education">
+      <div class="wrap cred-split">
+        <div class="cred-col">
+          <p class="eyebrow mono">06 · Academic Background</p>
+          <h2>Education &amp; <em>foundations.</em></h2>
+
+          <div class="edu-ledger">
+            <div class="edu-row">
+              <div>
+                <strong>M.Sc. in Bioinformatics</strong>
+                <small>Central University of South Bihar, Gaya</small>
+              </div>
+              <div class="edu-meta mono">
+                <span class="score-pill">8.13 CGPA</span>
+                <span>2021–23</span>
+              </div>
+            </div>
+            <div class="edu-row">
+              <div>
+                <strong>B.Sc. in Zoology Honours (CBZ)</strong>
+                <small>Sambalpur University, Odisha</small>
+              </div>
+              <div class="edu-meta mono">
+                <span class="score-pill">7.99 CGPA</span>
+                <span>2018–21</span>
+              </div>
+            </div>
+            <div class="edu-row">
+              <div>
+                <strong>Intermediate (PCMB)</strong>
+                <small>NM Higher Secondary Science College, CHSE</small>
+              </div>
+              <div class="edu-meta mono">
+                <span class="score-pill">62.5%</span>
+                <span>2015–17</span>
+              </div>
+            </div>
+            <div class="edu-row">
+              <div>
+                <strong>Matriculation</strong>
+                <small>Saraswati Shishu Vidya Mandir, BSE</small>
+              </div>
+              <div class="edu-meta mono">
+                <span class="score-pill">80.83%</span>
+                <span>2015</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cred-col">
+          <div class="award-strip">
+            <div class="award-thumb" aria-hidden="true">
+              <img class="art-light" src="assets/og-pastel-cover.jpg" alt="" width="672" height="378" loading="lazy" decoding="async">
+              <img class="art-dark" src="assets/og-pastel-dark.jpg" alt="" width="672" height="378" loading="lazy" decoding="async">
+            </div>
+            <div class="award-info">
+              <span class="mono award-badge">ELITE CERTIFICATE · SWAYAM</span>
+              <h3>Human Molecular Genetics</h3>
+              <p class="award-org mono">IIT Kanpur</p>
+              <p class="award-desc">Completed the SWAYAM course conducted by IIT Kanpur and achieved an Elite Certificate.</p>
+            </div>
+          </div>
+
+          <div class="ws-block">
+            <span class="mono ws-heading">TEACHING &amp; RNA-SEQ WORKSHOPS (INSTRUCTOR)</span>
+            <div class="ws-ledger">
+              <div class="ws-row">
+                <strong>NIPER Kolkata</strong>
+                <span class="mono">Hands-on RNA-seq</span>
+              </div>
+              <div class="ws-row">
+                <strong>ICMR — RMRC Bhubaneswar</strong>
+                <span class="mono">RNA-seq pipeline</span>
+              </div>
+              <div class="ws-row">
+                <strong>International Science Festival 2025</strong>
+                <span class="mono">Pune · Outreach</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND 8: CONTACT -->
+    <section class="contact-section" id="contact">
+      <div class="wrap contact-grid">
+        <div class="contact-copy">
+          <p class="eyebrow mono">07 · Connect &amp; Collaborate</p>
+          <h2>Open to <em>transcriptomics</em> &amp; research roles.</h2>
+          <p class="sub">Available for discussions around single-cell RNA-seq, bulk multi-omics pipelines, cancer &amp; disease genomics, and bioinformatics workshops. Based in Rourkela, Odisha, India.</p>
+          <a class="big-mail" href="mailto:subhashreesahu975@gmail.com">subhashreesahu975@gmail.com</a>
+          <div class="cta-row">
+            <button class="btn btn-primary" id="copy-email-footer" type="button" data-copy="subhashreesahu975@gmail.com">Copy email</button>
+            <a class="btn btn-soft" href="Sahu_Subhashree_Resume.pdf" download>Download Resume (PDF)</a>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/subhashree-sahu-9a93b8244" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          </div>
+        </div>
+
+        <form class="brief-card" id="contact-composer" novalidate>
+          <div class="brief-head mono">
+            <span>QUICK MESSAGE COMPOSER</span>
+            <span>OPENS MAIL CLIENT</span>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="inq-name" class="mono">Your Name</label>
+              <input id="inq-name" name="name" type="text" placeholder="Dr. / Researcher Name" autocomplete="name">
+            </div>
+            <div class="field">
+              <label for="inq-topic" class="mono">Topic</label>
+              <select id="inq-topic" name="topic">
+                <option value="Single-Cell / Bulk RNA-Seq Collaboration">Single-Cell / RNA-Seq</option>
+                <option value="Bioinformatics Analyst Opportunity">Analyst Role</option>
+                <option value="Nextflow &amp; Multi-Omics Pipelines">Nextflow Pipelines</option>
+                <option value="RNA-Seq Workshop &amp; Training">Workshop / Training</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="inq-msg" class="mono">Message</label>
+            <textarea id="inq-msg" name="message" rows="3" placeholder="Share research focus, dataset details, or opportunity…"></textarea>
+          </div>
+          <div class="brief-actions">
+            <button class="btn btn-primary" type="submit">Draft email →</button>
+            <button class="btn btn-soft" id="copy-brief" type="button">Copy note</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="mono">&copy; <span id="yr">2026</span> Subhashree Sahu · Rourkela, India</div>
+      <div class="footer-right mono">
+        <button class="footer-link" id="cmd-open-footer" type="button">Command Palette (⌘K)</button>
+        <a class="footer-link" href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CASE STUDY MODAL -->
+  <dialog id="cs-dialog" class="case-dialog" aria-labelledby="cst">
+    <div class="dialog-chrome">
+      <span class="mono dialog-kicker" id="cs-kicker">PROJECT DETAILS</span>
+      <button class="pill-btn" id="cs-close" type="button" aria-label="Close case study">close · esc</button>
+    </div>
+    <div id="cs-body" class="dialog-body"></div>
+  </dialog>
+
+  <!-- COMMAND PALETTE DIALOG -->
+  <dialog id="cmd-dialog" class="cmd-dialog" aria-label="Quick navigation command palette">
+    <div class="cmd-head">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>
+      <label class="sr-only" for="cmd-input">Jump to section, project, or action</label>
+      <input id="cmd-input" type="text" placeholder="Type a section, project, or action…" autocomplete="off" spellcheck="false">
+      <button class="pill-btn" id="cmd-close" type="button" aria-label="Close command palette">esc</button>
+    </div>
+    <ul id="cmd-list" class="cmd-list" role="listbox" aria-label="Commands"></ul>
+  </dialog>
+
+  <!-- TOAST -->
+  <div id="toast" class="toast mono" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

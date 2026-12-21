@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta id="theme-color-meta" name="theme-color" content="#FAF7F2">
+  <title>404 — Route Not Found | Subhashree Sahu</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,400&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("ss-theme");
+        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        var t = (saved === "light" || saved === "dark") ? saved : (prefersDark ? "dark" : "light");
+        var doc = document.documentElement;
+        doc.classList.add("no-theme-transition");
+        doc.setAttribute("data-theme", t);
+        doc.style.colorScheme = t;
+        var meta = document.getElementById("theme-color-meta");
+        if (meta) meta.setAttribute("content", t === "dark" ? "#14121D" : "#FAF7F2");
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="wrap" style="min-height:100svh;display:grid;place-items:center;padding-block:64px">
+    <div style="max-width:600px">
+      <p class="eyebrow mono">ERROR 404 · TRANSCRIPT NOT MAPPED</p>
+      <h1 style="font-size:clamp(40px,6vw,64px);line-height:1.04;margin-bottom:18px">
+        This page did not <em>cluster.</em>
+      </h1>
+      <p class="sub" style="margin-bottom:28px">
+        The requested route could not be located. Return to the main single-cell and bioinformatics portfolio or download the resume directly.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="/">Return to portfolio →</a>
+        <a class="btn btn-soft" href="/Sahu_Subhashree_Resume.pdf" download>Download Resume</a>
+      </div>
+    </div>
+  </main>
+  <script>
+    requestAnimationFrame(function () {
+      document.documentElement.classList.remove("no-theme-transition");
+    });
+  </script>
+</body>
+</html>
