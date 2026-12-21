@@ -27,7 +27,7 @@
   }
 
   /* --------------------------------------------------------------------------
-   * DATA: RESEARCH PROJECTS & TOOLS (grounded in Sahu_Subhashree_Resume.pdf)
+   * DATA: RESEARCH PROJECTS & TOOLS (grounded in updated Sahu_Subhashree_Resume.pdf)
    * ------------------------------------------------------------------------*/
   var PROJECTS = [
     {
@@ -37,47 +37,180 @@
       cat: "scrna",
       tint: "rose",
       art: "umap",
-      k: "Single-cell profiling identifying candidate driver genes in oral squamous cell carcinoma.",
-      n: ["scRNA FASTQ", "Seurat QC", "Harmony Integration", ["UMAP / t-SNE", "PCA / JackStraw"], "Driver Genes"],
+      k: "Single-cell profiling discovering two candidate driver genes that may regulate cancer.",
+      n: ["scRNA FASTQ", "Seurat QC", "Batch Correction", ["UMAP / t-SNE", "PCA / JackStraw"], "2 Driver Genes"],
       nodeDocs: {
-        "scRNA FASTQ": "Single-cell transcriptomic reads derived from Gingivo-buccal OSCC-GB tumor microenvironments.",
-        "Seurat QC": "Mitochondrial filtering, log-normalisation, and highly variable feature selection in Seurat.",
-        "Harmony Integration": "Batch-effect correction aligning multi-sample single-cell datasets across donors.",
+        "scRNA FASTQ": "Single-cell transcriptomic reads from Gingivo-buccal OSCC-GB tumour microenvironments.",
+        "Seurat QC": "Mitochondrial filtering, log-normalisation, and variable feature selection in Seurat.",
+        "Batch Correction": "Multi-sample dataset integration aligning cells across donors.",
         "UMAP / t-SNE": "Non-linear dimensionality reduction resolving Double Negative T-cell subpopulations.",
         "PCA / JackStraw": "Principal component significance evaluation via Elbow and JackStraw diagnostic plots.",
-        "Driver Genes": "Differential marker profiling uncovering candidate driver genes linked to OSCC-GB progression."
+        "2 Driver Genes": "Identified two candidate driver genes potentially regulating OSCC-GB tumour growth."
       },
-      p: "Tumor microenvironments in Gingivo-buccal oral squamous cell carcinoma contain rare T-cell subsets masked by donor-level batch effects.",
-      o: "Characterise Double Negative T cells in OSCC-GB tumor samples and identify potential driver genes using single-cell transcriptomics.",
-      m: "Conducted dissertation research under Prof. Arindam Maitra at NIBMG using Seurat, batch effect correction, UMAP, t-SNE, PCA, Elbow/JackStraw plots, Heatmaps, and Violin plots.",
-      r: "Identified candidate driver genes associated with OSCC-GB tumor progression across integrated single-cell cohorts.",
-      tags: ["Seurat", "scRNA-seq", "Harmony", "UMAP", "t-SNE", "JackStraw", "Violin Plots"]
+      p: "Tumour microenvironments in Gingivo-buccal oral squamous cell carcinoma contain rare T-cell subsets masked by donor-level batch effects.",
+      o: "Characterise Double Negative T cells in OSCC-GB tumour samples and uncover potential driver genes using scRNA-seq.",
+      m: "Dissertation research (09 Jan–13 Jun 2023) under Prof. Arindam Maitra at NIBMG using Seurat, batch correction, UMAP, t-SNE, PCA, Elbow/JackStraw, Heatmaps, and Violin plots.",
+      r: "Discovered two candidate driver genes which may regulate cancer across integrated single-cell cohorts.",
+      tags: ["Seurat", "scRNA-seq", "UMAP", "t-SNE", "JackStraw", "Violin Plots"]
     },
     {
-      id: "nephropathy-rnaseq",
-      title: "Diabetic Nephropathy & Bulk RNA Atlas",
+      id: "clinical-ngs",
+      title: "WGS, WES & Targeted NGS Variants",
+      org: "PdxNucleus LLP",
+      cat: "clinical",
+      tint: "peach",
+      art: "volcano",
+      k: "End-to-end somatic & germline SNV/indel, CNV, TMB & IGV analysis with ACMG/AMP classification.",
+      n: ["FastQC / fastp", "BWA-MEM2", ["GATK Mutect2", "CNVkit / FACETS"], "Ensembl VEP", "ACMG / AMP"],
+      nodeDocs: {
+        "FastQC / fastp": "FASTQ quality control, adapter trimming, and coverage review across WGS, WES, and targeted panels.",
+        "BWA-MEM2": "High-speed alignment, BAM sorting, duplicate marking, and base quality recalibration.",
+        "GATK Mutect2": "Somatic SNV/indel discovery alongside HaplotypeCaller germline workflows.",
+        "CNVkit / FACETS": "CNV detection with CNVkit, Control-FREEC, and allele-specific FACETS in tumour workflows.",
+        "Ensembl VEP": "Annotation with population frequency, clinical databases, functional evidence, and phenotype relevance.",
+        "ACMG / AMP": "ACMG/AMP five-tier germline classification, AMP/ASCO/CAP somatic frameworks, TMB & IGV manual review."
+      },
+      p: "Clinical oncology panels require accurate somatic/germline calling, allele-specific CNV detection, and rigorous quality review.",
+      o: "Build end-to-end WGS, WES, and targeted NGS pipelines from raw FASTQ to clinically interpreted variants.",
+      m: "Executed FastQC/fastp, BWA-MEM2, GATK Mutect2, Ensembl VEP, CNVkit/Control-FREEC/FACETS, TMB estimation, and manual IGV inspection.",
+      r: "Delivered validated somatic and germline variant reports grounded in ACMG/AMP and AMP/ASCO/CAP frameworks.",
+      tags: ["WGS/WES", "GATK Mutect2", "CNVkit", "FACETS", "Ensembl VEP", "ACMG/AMP", "IGV"]
+    },
+    {
+      id: "brca-cfdna",
+      title: "cfDNA, BRCA1/BRCA2 & TP53 Interpretation",
+      org: "PdxNucleus LLP",
+      cat: "clinical",
+      tint: "rose",
+      art: "scaling",
+      k: "Liquid-biopsy tumour-derived variant calling & clinical classification of BRCA1/2 and TP53.",
+      n: ["cfDNA FASTQ", "QC & Align", "Variant Calling", ["ACMG/AMP", "AMP/ASCO/CAP"], "Clinical Review"],
+      nodeDocs: {
+        "cfDNA FASTQ": "Cell-free DNA sequencing data capturing low-VAF tumour-derived alterations.",
+        "QC & Align": "Coverage, mapping quality, and variant allele frequency (VAF) QC checks.",
+        "Variant Calling": "Sensitive SNV/indel detection focused on BRCA1/BRCA2, TP53, and cancer driver genes.",
+        "ACMG/AMP": "Five-tier germline classification applied to BRCA1/BRCA2 variants.",
+        "AMP/ASCO/CAP": "Somatic cancer framework evaluating TP53 and oncogenic driver alterations.",
+        "Clinical Review": "Manual IGV validation paired with population frequency and functional evidence review."
+      },
+      p: "Low-abundance cfDNA fragments and high-stakes hereditary cancer genes demand careful evidence-based classification.",
+      o: "Detect tumour-derived cfDNA variants and classify germline BRCA1/BRCA2 and somatic TP53 alterations.",
+      m: "Combined cfDNA QC/alignment/calling with Ensembl VEP annotation, database evidence review, and IGV verification.",
+      r: "Produced actionable biomarker interpretations aligned with germline ACMG/AMP and somatic AMP/ASCO/CAP guidelines.",
+      tags: ["cfDNA", "BRCA1/BRCA2", "TP53", "TMB", "ACMG/AMP", "AMP/ASCO/CAP", "IGV"]
+    },
+    {
+      id: "spatial-10x",
+      title: "10x Visium Spatial Transcriptomics",
       org: "PdxNucleus LLP",
       cat: "scrna",
       tint: "sage",
-      art: "volcano",
-      k: "End-to-end analysis across 20–22 RNA-seq cohorts uncovering disease mechanisms.",
-      n: ["FastQC / Cutadapt", ["STAR", "HISAT2", "Salmon"], "featureCounts / RSEM", ["DESeq2", "edgeR", "limma"], "Pathway Analysis"],
+      art: "embryo",
+      k: "Spatial clustering, co-localization & histology integration on 10x Visium & Chromium datasets.",
+      n: ["10x Visium", "Spot QC & Norm", "Spatial Clustering", "Co-localization", "Histology Overlay"],
       nodeDocs: {
-        "FastQC / Cutadapt": "Raw read inspection, quality filtering, and adapter trimming across multi-cohort datasets.",
-        "STAR": "Splice-aware transcriptomic alignment against the human reference genome.",
-        "HISAT2": "Fast graph-based alignment for paired-end expression profiling.",
-        "Salmon": "Quasi-mapping transcript isoform quantification for rapid abundance estimation.",
-        "featureCounts / RSEM": "Gene-level and expectation-maximization count matrix summarization.",
-        "DESeq2": "Negative-binomial differential expression modeling for diabetes nephropathy contrasts.",
-        "edgeR": "Empirical Bayes dispersion estimation across replicated cohorts.",
-        "limma": "Linear modeling and empirical Bayes moderation for transcriptomic expression.",
-        "Pathway Analysis": "Functional enrichment, clustering, and heatmap interpretation of disease mechanisms."
+        "10x Visium": "High-resolution spatial transcriptomics datasets paired with Chromium reference profiles.",
+        "Spot QC & Norm": "Spot/cell detection, quality assessment, and variance-stabilising normalization.",
+        "Spatial Clustering": "Resolving spatially coherent tissue domains using Seurat and Scanpy.",
+        "Co-localization": "Quantifying cell-type and ligand–receptor neighborhood co-localization.",
+        "Histology Overlay": "Integrating molecular expression maps directly onto tissue histology images."
       },
-      p: "Uncovering consistent transcriptomic regulation in diabetic nephropathy requires rigorous normalisation across 20–22 heterogeneous RNA-seq datasets.",
-      o: "Execute reproducible QC, alignment, quantification, differential expression, and functional pathway enrichment.",
-      m: "Analysed bulk RNA-seq diabetes nephropathy samples and 20–22 real-world RNA-seq datasets from raw reads through biological pathway interpretation.",
-      r: "Delivered expression signatures, pathway annotations, and multi-cohort heatmaps guiding disease mechanism insights.",
-      tags: ["Bulk RNA-seq", "STAR", "HISAT2", "Salmon", "DESeq2", "edgeR", "limma"]
+      p: "Dissociated single-cell assays lose native tissue architecture essential for interpreting microenvironments.",
+      o: "Map gene expression back onto histology slides across 10x Genomics Visium and Chromium cohorts.",
+      m: "Performed spot detection, QC, normalization, spatial clustering, and co-localization using Seurat and Scanpy.",
+      r: "Connected cellular phenotypes to intact spatial tissue niches.",
+      tags: ["10x Visium", "10x Chromium", "Spatial", "Seurat", "Scanpy", "Histology"]
+    },
+    {
+      id: "scrna-platforms",
+      title: "Multi-Platform scRNA-Seq Integration",
+      org: "PdxNucleus LLP",
+      cat: "scrna",
+      tint: "rose",
+      art: "umap",
+      k: "10x Chromium, BD Rhapsody & Illumina 3' prime single-cell integration with Seurat & Scanpy.",
+      n: ["10x / BD / Illumina", "Cell QC & Norm", "PCA / UMAP", "Batch Correction", "Trajectory"],
+      nodeDocs: {
+        "10x / BD / Illumina": "Cross-platform scRNA-seq from 10x Chromium, BD Rhapsody, and Illumina 3' prime.",
+        "Cell QC & Norm": "Filtering low-quality barcodes, doublet control, and count normalization.",
+        "PCA / UMAP": "Dimensionality reduction and graph-based clustering in Seurat & Scanpy.",
+        "Batch Correction": "Dataset integration harmonizing technical variation across cohorts.",
+        "Trajectory": "Cell-type annotation and downstream trajectory analysis."
+      },
+      p: "Harmonizing heterogeneous single-cell chemistries requires disciplined QC and batch-effect correction.",
+      o: "Deliver unified atlases, cluster annotations, and differentiation trajectories across platforms.",
+      m: "Built interoperable Seurat and Scanpy workflows covering filtering, integration, annotation, and trajectory analysis.",
+      r: "Consistent biological annotations across diverse multi-cohort single-cell studies.",
+      tags: ["10x Chromium", "BD Rhapsody", "Illumina 3'", "Seurat", "Scanpy", "Harmony"]
+    },
+    {
+      id: "mahseer-denovo",
+      title: "De Novo Transcriptome: Chocolate Mahseer",
+      org: "PdxNucleus · ICAR-CIFRI",
+      cat: "pipelines",
+      tint: "peach",
+      art: "dag",
+      k: "Reference-free Trinity assembly pipeline for Neolissochilus hexagonolepis.",
+      n: ["Raw QC", "Trinity Assembly", ["CD-HIT-EST", "BUSCO"], ["TransDecoder", "DIAMOND"], "Salmon Quant"],
+      nodeDocs: {
+        "Raw QC": "Preprocessing and quality control inside a modular Bash orchestration pipeline.",
+        "Trinity Assembly": "De novo transcriptome assembly replacing HISAT2 + featureCounts without a reference genome.",
+        "CD-HIT-EST": "Transcript clustering and redundancy reduction.",
+        "BUSCO": "Ortholog completeness benchmarking across assembled contigs.",
+        "TransDecoder": "Open reading frame (ORF) prediction for functional annotation.",
+        "DIAMOND": "Same-genus annotation strategy against Neolissochilus pnar proteome & SwissProt.",
+        "Salmon Quant": "Transcript abundance quantification (also evaluated genome-guided N. pnar alternative)."
+      },
+      p: "With no reference genome available for Chocolate Mahseer, standard alignment-based RNA-seq fails.",
+      o: "Replace HISAT2 + featureCounts with a modular, reproducible de novo transcriptome assembly pipeline.",
+      m: "Engineered a Bash pipeline integrating QC, Trinity, CD-HIT-EST, BUSCO, TransDecoder, DIAMOND (N. pnar & SwissProt), and Salmon.",
+      r: "Delivered annotated expression matrices for ICAR-CIFRI and benchmarked a genome-guided N. pnar alternative.",
+      tags: ["Trinity", "BUSCO", "CD-HIT-EST", "TransDecoder", "DIAMOND", "Salmon", "Bash"]
+    },
+    {
+      id: "ont-longread",
+      title: "Oxford Nanopore (ONT) Long-Read Analysis",
+      org: "PdxNucleus LLP",
+      cat: "pipelines",
+      tint: "sage",
+      art: "dag",
+      k: "Guppy basecalling, long-read QC, ONT RNA-seq & genomic variant calling workflows.",
+      n: ["Raw POD5 / FAST5", "Guppy Basecall", "Read QC & Filter", "Long-Read Align", "RNA & Variants"],
+      nodeDocs: {
+        "Raw POD5 / FAST5": "Raw Oxford Nanopore electrical signal files.",
+        "Guppy Basecall": "Basecalling converting raw nanopore signals into sequencing reads.",
+        "Read QC & Filter": "Long-read quality assessment, filtering, and preprocessing.",
+        "Long-Read Align": "Alignment optimized for extended nanopore read lengths.",
+        "RNA & Variants": "Downstream transcriptomic quantification and long-read variant identification."
+      },
+      p: "Long-read nanopore sequencing requires specialized basecalling and error-aware alignment beyond short-read pipelines.",
+      o: "Deliver end-to-end ONT RNA-seq and genomic variant calling insights.",
+      m: "Utilized Guppy basecalling followed by read QC, filtering, alignment, and transcript/variant analysis.",
+      r: "Expanded lab capabilities across both short-read NGS and long-read ONT datasets.",
+      tags: ["ONT", "Guppy", "Long-Read", "RNA-seq", "Variant Calling", "Linux"]
+    },
+    {
+      id: "bulk-atac-mirna",
+      title: "Bulk RNA-Seq, ATAC-Seq, miRNA & Microarray",
+      org: "PdxNucleus LLP",
+      cat: "scrna",
+      tint: "sage",
+      art: "chromatin",
+      k: "Multi-omics profiling across MACS2 peaks, miRBase/MirGeneDB, RNA variants & Random Forest/LASSO.",
+      n: ["RNA / ATAC / miRNA", ["STAR / HISAT2", "MACS2 / Bowtie2"], ["DESeq2 / edgeR", "RNA Variants"], "RF / LASSO & GO"],
+      nodeDocs: {
+        "RNA / ATAC / miRNA": "Multi-modal bulk RNA-seq, ATAC-seq, microarray, and small/miRNA cohorts.",
+        "STAR / HISAT2": "Splice-aware transcriptomic alignment plus featureCounts/Salmon quantification.",
+        "MACS2 / Bowtie2": "ATAC-seq chromatin accessibility peak calling, motif discovery, and miRNA mapping to miRBase/MirGeneDB.",
+        "DESeq2 / edgeR": "Differential expression alongside merged hairpin & mature miRNA matrices (tidyverse & csvtk).",
+        "RNA Variants": "Expressed variant calling from aligned RNA reads validated in IGV.",
+        "RF / LASSO & GO": "GO/KEGG enrichment plus Random Forest and LASSO biomarker discovery."
+      },
+      p: "Uncovering robust disease signatures across 50–60 cohorts requires integrating expression, epigenetics, and small RNAs.",
+      o: "Unify bulk RNA-seq, ATAC-seq, miRNA-seq, microarray, and expressed-variant workflows.",
+      m: "Combined STAR/Salmon/DESeq2, MACS2 motifs, miRBase/MirGeneDB + tidyverse/csvtk merging, IGV review, and Random Forest/LASSO modeling.",
+      r: "Delivered multi-omics biomarker signatures and pathway annotations across diverse disease studies.",
+      tags: ["Bulk RNA-seq", "ATAC-seq", "MACS2", "miRNA-seq", "DESeq2", "LASSO", "csvtk"]
     },
     {
       id: "trimmomatic-opt",
@@ -86,65 +219,19 @@
       cat: "pipelines",
       tint: "peach",
       art: "scaling",
-      k: "Evaluating multicore FASTQ adapter trimming throughput across 4-core and 56-core systems.",
-      n: ["60 FASTQ Files", "4-Core Benchmark", "56-Core Scaling", "Throughput Profile"],
+      k: "Academic benchmark measuring Trimmomatic speed as NGS input file counts scaled.",
+      n: ["FASTQ Scaling", "CPU Configs", "Runtime Profiling", "Throughput Report"],
       nodeDocs: {
-        "60 FASTQ Files": "30 paired-end sequencing samples (60 FASTQ files) scaled incrementally to stress I/O and CPU.",
-        "4-Core Benchmark": "Baseline workstation execution measuring periodic runtime scaling per batch.",
-        "56-Core Scaling": "High-core compute evaluation analysing parallel thread efficiency under Trimmomatic.",
-        "Throughput Profile": "Established ~6 minute average runtime profile across evaluated 30-sample configurations."
+        "FASTQ Scaling": "Incrementally scaled paired-end FASTQ input file counts.",
+        "CPU Configs": "Compared multi-core Trimmomatic adapter trimming speed across configurations.",
+        "Runtime Profiling": "Measured computational time growth as sample load increased.",
+        "Throughput Report": "Documented scaling efficiency under Dr. Vijay Kumar Singh."
       },
-      p: "Adapter trimming can become an unexpected bottleneck when scaling from pilot studies to large multi-sample NGS cohorts.",
-      o: "Benchmark Trimmomatic computational speed across increasing sample counts and compare 4-core vs. 56-core architectures.",
-      m: "Designed and ran scaling experiments under Dr. Vijay Kumar Singh at Central University of South Bihar.",
-      r: "Quantified periodic runtime growth and ~6-minute average processing profile across 30 samples (60 files).",
-      tags: ["Trimmomatic", "HPC Benchmarking", "Linux", "Shell Scripting", "NGS QC"]
-    },
-    {
-      id: "nextflow-omics",
-      title: "Nextflow RNA-Seq & Multi-Omics Flows",
-      org: "PdxNucleus LLP",
-      cat: "pipelines",
-      tint: "rose",
-      art: "dag",
-      k: "Four real-world data-intensive NGS deliveries containerised with Docker & Singularity.",
-      n: ["Nextflow Workflow", ["Docker", "Singularity", "Bioconda"], "HPC / AWS Compute", "MultiQC & Heatmaps"],
-      nodeDocs: {
-        "Nextflow Workflow": "Automated Nextflow RNA-seq orchestration connecting QC, alignment, quantification, and DE.",
-        "Docker": "Reproducible containerised execution for cloud and local development.",
-        "Singularity": "Secure rootless container runtime for shared HPC servers.",
-        "Bioconda": "Pinned bioinformatics package dependency management.",
-        "HPC / AWS Compute": "Executed and maintained across in-house HPC servers and AWS environments.",
-        "MultiQC & Heatmaps": "Aggregated QC diagnostics, sample clustering, and final publication heatmaps."
-      },
-      p: "Running custom NGS pipelines manually across diverse multi-omics projects introduces fragile environment drift.",
-      o: "Package end-to-end RNA-seq and multi-omics workflows into repeatable Nextflow pipelines on HPC and AWS.",
-      m: "Delivered four data-intensive projects using Nextflow while managing and maintaining HPC research servers.",
-      r: "Consistent turnaround and reproducible outputs across all four production deliveries.",
-      tags: ["Nextflow", "Docker", "Singularity", "Bioconda", "AWS", "MultiQC"]
-    },
-    {
-      id: "atac-fusion",
-      title: "ATAC-Seq & STAR-Fusion Profiling",
-      org: "PdxNucleus LLP",
-      cat: "scrna",
-      tint: "sage",
-      art: "chromatin",
-      k: "Investigating chromatin accessibility, gene fusions, miRNA, and microbial signals.",
-      n: ["ATAC / RNA Reads", ["BWA / Bowtie2", "STAR-Fusion"], ["Chromatin Peaks", "Kraken2 / MEGAHIT"], "Multi-Omics View"],
-      nodeDocs: {
-        "ATAC / RNA Reads": "Multi-modal sequencing inputs spanning open chromatin, non-coding RNA, and fusion transcripts.",
-        "BWA / Bowtie2": "Short-read genomic mapping for ATAC-seq accessibility and genomic tracks.",
-        "STAR-Fusion": "Chimeric transcript junction discovery for oncogenic fusion detection.",
-        "Chromatin Peaks": "Accessible regulatory region profiling integrated with expression patterns.",
-        "Kraken2 / MEGAHIT": "Taxonomic classification and de novo contig assembly for metagenomic fractions.",
-        "Multi-Omics View": "Joint interpretation across chromatin accessibility, transcriptomics, and IGV inspection."
-      },
-      p: "Transcriptional abundance alone misses epigenetic chromatin accessibility and structural fusion events.",
-      o: "Process ATAC-seq, genomics, non-coding/miRNA, and fusion datasets alongside core RNA-seq cohorts.",
-      m: "Executed ATAC-seq chromatin accessibility workflows, STAR-Fusion, IGV validation, and miRNA/ncRNA analyses.",
-      r: "Expanded multi-omics integration linking regulatory accessibility to downstream gene expression.",
-      tags: ["ATAC-seq", "STAR-Fusion", "Bowtie2", "BWA", "Kraken2", "MEGAHIT", "IGV"]
+      p: "Adapter trimming can become an unexpected bottleneck when scaling from pilot studies to large NGS cohorts.",
+      o: "Benchmark Trimmomatic computational speed as the number of input sequencing files increases.",
+      m: "Designed and executed benchmarking experiments under Dr. Vijay Kumar Singh at Central University of South Bihar.",
+      r: "Quantified runtime scaling patterns guiding practical QC resource allocation.",
+      tags: ["Trimmomatic", "Benchmarking", "Linux", "Shell Scripting", "NGS QC"]
     },
     {
       id: "chick-embryo",
@@ -153,7 +240,7 @@
       cat: "foundations",
       tint: "peach",
       art: "embryo",
-      k: "Classical embryological characterization mapping every developmental stage.",
+      k: "Classical embryological study mapping each developmental stage of the chick embryo.",
       n: ["Blastoderm", "Gastrulation", "Somitogenesis", "Organogenesis", "Stage Atlas"],
       nodeDocs: {
         "Blastoderm": "Early cleavage and area pellucida / area opaca differentiation.",
@@ -162,39 +249,52 @@
         "Organogenesis": "Heart looping, limb bud initiation, and vascular morphogenesis.",
         "Stage Atlas": "Comprehensive morphological documentation grounding developmental biology principles."
       },
-      p: "Computational transcriptomics requires deep grounding in real developmental morphology and cellular differentiation.",
-      o: "Study and characterise every developmental stage of chick embryogenesis in detail.",
-      m: "Completed full morphological staging study during B.Sc. Zoology Honours at Sambalpur University.",
-      r: "Built strong classical developmental biology intuition directly informing modern single-cell differentiation work.",
+      p: "Computational transcriptomics benefits from deep grounding in real developmental morphology and differentiation.",
+      o: "Study each developmental stage of the chick embryo in detail.",
+      m: "Completed during B.Sc. (Hons) Zoology (CBZ) at Sambalpur University.",
+      r: "Built classical embryology intuition informing modern single-cell differentiation and spatial work.",
       tags: ["Zoology Honours", "Developmental Biology", "Embryology", "Morphology"]
     }
   ];
 
   var SKILLS = {
-    "Single-Cell & Omics": [
-      "Single-Cell RNA-seq", "Seurat", "Harmony", "Bulk RNA-seq",
-      "Non-coding RNA & miRNA", "ATAC-seq", "Chromatin Accessibility",
-      "Batch Effect Correction", "Differential Gene Expression",
-      "Functional Enrichment & Pathway Analysis", "Multiomics Integration"
+    "Clinical Oncology & Variants": [
+      "WGS", "WES", "Targeted NGS", "cfDNA", "BWA-MEM2",
+      "GATK HaplotypeCaller", "GATK Mutect2", "Ensembl VEP",
+      "CNVkit", "Control-FREEC", "FACETS", "TMB", "MSI",
+      "ACMG/AMP", "AMP/ASCO/CAP", "BRCA1/BRCA2", "TP53",
+      "EGFR", "ALK", "ROS1", "KRAS", "BRAF", "MET", "RET",
+      "HER2/ERBB2", "ER & PR", "Dragen BaseSpace", "bcl2fastq", "IGV"
     ],
-    "Alignment & Quantification": [
-      "STAR", "HISAT2", "TopHat2", "Bowtie2", "BWA",
-      "STAR-Fusion", "RSEM", "Salmon", "featureCounts", "Cufflinks"
+    "Single-Cell, Spatial & Bulk": [
+      "10x Chromium", "10x Visium", "BD Rhapsody", "Illumina 3'",
+      "Seurat", "Scanpy", "Harmony", "Spatial Clustering",
+      "Co-localization", "Trajectory Analysis", "STAR", "HISAT2",
+      "TopHat2", "STAR-Fusion", "Salmon", "RSEM", "featureCounts",
+      "Cufflinks", "DESeq2", "edgeR", "limma", "Trinity", "miRNA-seq"
     ],
-    "DE, Stats & Visualization": [
-      "DESeq2", "edgeR", "limma", "R Statistical Computing", "dplyr",
-      "UMAP", "t-SNE", "PCA", "Elbow Plots", "JackStraw Plots",
-      "Heatmaps", "Violin Plots", "Data Visualization"
+    "Epigenomics, ONT & Micro": [
+      "ATAC-seq", "MACS2", "Motif Discovery", "TF Binding Prediction",
+      "Oxford Nanopore (ONT)", "Guppy", "Kraken2", "MetaPhlAn",
+      "HUMAnN", "QIIME2", "MEGAHIT", "GWAS", "PLINK", "Microarray"
     ],
-    "QC, Genomics & Micro": [
-      "FastQC", "MultiQC", "Trimmomatic", "Cutadapt", "Seqkit",
-      "SRA Toolkit", "BamQC", "SAMtools", "bcftools", "VCFtools",
-      "IGV", "Variant Calling", "MEGAHIT", "Kraken2"
+    "ML, Stats & Visualization": [
+      "Random Forest", "LASSO", "Scikit-learn", "PCA", "UMAP",
+      "t-SNE", "Hierarchical Clustering", "k-means", "Feature Selection",
+      "Hypothesis Testing", "Heatmaps", "Violin Plots", "Volcano Plots",
+      "Elbow Plots", "JackStraw Plots", "R (tidyverse)", "Excel", "PowerPoint"
     ],
-    "Workflows, Code & Infra": [
-      "Nextflow (RNA-seq)", "Docker", "Singularity", "Bioconda",
-      "Python", "C", "Linux & Shell Scripting", "HPC Server Management",
-      "AWS", "DBMS & Web Technology", "Excel", "Microsoft PowerPoint"
+    "QC, Databases & De Novo": [
+      "FastQC", "fastp", "MultiQC", "Trimmomatic", "Cutadapt",
+      "SeqKit", "BAMQC", "SRA Toolkit", "SAMtools", "bcftools",
+      "csvtk", "CD-HIT-EST", "BUSCO", "TransDecoder", "DIAMOND",
+      "NCBI", "gnomAD", "COSMIC", "KEGG", "Reactome", "GO", "TCGA",
+      "miRBase", "MirGeneDB"
+    ],
+    "Workflows, Code, HPC & Cloud": [
+      "Nextflow", "Docker", "Singularity", "Git", "Bioconda",
+      "Python", "Bash", "C", "Linux/Unix", "Slurm",
+      "AWS (CLI, S3, EC2)", "DBMS & Web Tech"
     ]
   };
 
@@ -320,25 +420,39 @@
   }
 
   /* --------------------------------------------------------------------------
-   * HERO SINGLE-CELL UMAP / t-SNE / PCA / TRAJECTORY MANIFOLD CANVAS
+   * INTERACTIVE OMICS MAPS: LINKED SINGLE-CELL ATLAS + WORKBENCH
    * ------------------------------------------------------------------------*/
+  var linkedGene = ""; // Shared cross-filter between Map A & Map B
+  var onLinkedGeneChange = [];
+  function setLinkedGene(g) {
+    linkedGene = g || "";
+    onLinkedGeneChange.forEach(function (fn) { fn(linkedGene); });
+  }
+
   var umapCanvas = $("#umap-canvas");
   if (umapCanvas) {
     var ux = umapCanvas.getContext("2d");
     var UW = 0, UH = 0, udpr = Math.min(window.devicePixelRatio || 1, 2);
     var projMode = "umap";
+    var colorMode = "cluster"; // "cluster" | "batch" | marker gene
     var harmonyOn = true;
+    var contoursOn = true;
     var activeCluster = -1;
+    var pinnedCell = -1;
     var hoverCell = -1;
     var hoverX = -99, hoverY = -99;
+    var zoom = 1, panX = 0, panY = 0;
+    var dragging = false, movedDist = 0, dragStartX = 0, dragStartY = 0, panStartX = 0, panStartY = 0;
+    var tourTimer = null, tourIdx = 0;
 
     var CLUSTERS = [
-      { name: "DN T-Cells", marker: "CD3E+ / TRAC+", key: "accent", umap: [0.30, 0.34], tsne: [0.28, 0.32], pca: [0.26, 0.68], traj: [0.22, 0.56] },
-      { name: "Podocytes", marker: "NPHS2+ / WT1+", key: "periwinkle", umap: [0.70, 0.30], tsne: [0.72, 0.34], pca: [0.74, 0.28], traj: [0.46, 0.30] },
-      { name: "Epithelial", marker: "KRT14+ / EPCAM+", key: "sage", umap: [0.54, 0.68], tsne: [0.52, 0.72], pca: [0.52, 0.50], traj: [0.68, 0.44] },
-      { name: "Macrophages", marker: "CD68+ / C1QA+", key: "peach", umap: [0.25, 0.72], tsne: [0.24, 0.68], pca: [0.36, 0.34], traj: [0.54, 0.74] },
-      { name: "Fibroblasts", marker: "COL1A1+ / DCN+", key: "mauve", umap: [0.76, 0.66], tsne: [0.76, 0.64], pca: [0.68, 0.72], traj: [0.80, 0.68] }
+      { name: "DN T-Cells", gene: "CD3E", marker: "CD3E+ / TRAC+", key: "accent", umap: [0.30, 0.34], tsne: [0.28, 0.32], pca: [0.26, 0.68], traj: [0.22, 0.56] },
+      { name: "Podocytes", gene: "NPHS2", marker: "NPHS2+ / WT1+", key: "periwinkle", umap: [0.70, 0.30], tsne: [0.72, 0.34], pca: [0.74, 0.28], traj: [0.46, 0.30] },
+      { name: "Epithelial", gene: "KRT14", marker: "KRT14+ / EPCAM+", key: "sage", umap: [0.54, 0.68], tsne: [0.52, 0.72], pca: [0.52, 0.50], traj: [0.68, 0.44] },
+      { name: "Macrophages", gene: "CD68", marker: "CD68+ / C1QA+", key: "peach", umap: [0.25, 0.72], tsne: [0.24, 0.68], pca: [0.36, 0.34], traj: [0.54, 0.74] },
+      { name: "Fibroblasts", gene: "COL1A1", marker: "COL1A1+ / DCN+", key: "mauve", umap: [0.76, 0.66], tsne: [0.76, 0.64], pca: [0.68, 0.72], traj: [0.80, 0.68] }
     ];
+    var MARKER_GENES = ["CD3E", "NPHS2", "KRT14", "CD68", "COL1A1"];
 
     var CELLS = [];
     for (var ci = 0; ci < 300; ci++) {
@@ -350,10 +464,19 @@
       var batchDx = (batch - 1) * 0.13;
       var batchDy = (batch === 1 ? -0.09 : 0.06);
       var tAngle = (ci / 300) * Math.PI * 2;
+      var expr = {};
+      MARKER_GENES.forEach(function (gSym, gi) {
+        var onTarget = gi === cl;
+        var val = onTarget ? (0.68 + hash(ci * 7 + gi) * 0.32) : (hash(ci * 13 + gi * 3) * 0.28);
+        expr[gSym] = Number(val.toFixed(2));
+      });
       CELLS.push({
         id: ci,
         cluster: cl,
         batch: batch,
+        nFeature: Math.round(1180 + hash(ci * 11 + 5) * 2150),
+        mtPct: (1.2 + hash(ci * 19 + 2) * 5.8).toFixed(1),
+        expr: expr,
         x: cObj.umap[0] + jx,
         y: cObj.umap[1] + jy,
         batchDx: batchDx,
@@ -365,17 +488,89 @@
       });
     }
 
-    function clusterColor(key) {
-      return P[key] || P.accent;
+    function clusterColor(key) { return P[key] || P.accent; }
+    function batchColor(b) { return [P.accent, P.sage, P.periwinkle][b] || P.accent; }
+    function hexToRgb(h) {
+      var s = (h || "#9A556B").replace("#", "");
+      if (s.length !== 6) return [154, 85, 107];
+      return [parseInt(s.slice(0, 2), 16), parseInt(s.slice(2, 4), 16), parseInt(s.slice(4, 6), 16)];
+    }
+    function exprColor(v) {
+      var lo = hexToRgb(P.dark ? "#352F4A" : "#E6DFEC");
+      var hi = hexToRgb(P.accent);
+      var t = Math.max(0, Math.min(1, v));
+      var r = Math.round(lo[0] + (hi[0] - lo[0]) * t);
+      var g = Math.round(lo[1] + (hi[1] - lo[1]) * t);
+      var b = Math.round(lo[2] + (hi[2] - lo[2]) * t);
+      return "rgb(" + r + "," + g + "," + b + ")";
+    }
+
+    function renderInspector() {
+      var el = $("#cell-inspector");
+      if (!el) return;
+      if (pinnedCell < 0) { el.hidden = true; el.innerHTML = ""; return; }
+      var cell = CELLS[pinnedCell];
+      var cl = CLUSTERS[cell.cluster];
+      var gKey = MARKER_GENES.indexOf(colorMode) !== -1 ? colorMode : cl.gene;
+      el.hidden = false;
+      el.innerHTML =
+        '<span><strong>CELL #' + (cell.id + 1) + "</strong> · " + esc(cl.name) +
+        " · B" + (cell.batch + 1) + " · nFeature: " + cell.nFeature +
+        " · MT: " + cell.mtPct + "% · " + esc(gKey) + ": " + cell.expr[gKey].toFixed(2) + "</span>" +
+        '<button type="button" class="inspector-close" id="inspector-unpin">Unpin ×</button>';
+      var ub = $("#inspector-unpin");
+      if (ub) ub.addEventListener("click", function () { pinnedCell = -1; renderInspector(); drawUmap(performance.now()); });
     }
 
     function renderLegend() {
       var leg = $("#atlas-legend");
       if (!leg) return;
+      if (colorMode === "batch") {
+        leg.innerHTML = [0, 1, 2].map(function (b) {
+          return '<span class="legend-pill"><i style="background:' + batchColor(b) + '"></i><span>Batch ' + (b + 1) + "</span></span>";
+        }).join("");
+        return;
+      }
       leg.innerHTML = CLUSTERS.map(function (c, i) {
         return '<button class="legend-pill' + (activeCluster === i ? " is-active" : "") + '" type="button" data-cluster="' + i + '">' +
           '<i style="background:' + clusterColor(c.key) + '"></i><span>' + esc(c.name) + "</span></button>";
       }).join("");
+    }
+
+    function setColorMode(mode) {
+      colorMode = mode;
+      $$("#atlas-feature-bar [data-color]").forEach(function (b) {
+        b.classList.toggle("is-active", b.dataset.color === mode);
+      });
+      if (MARKER_GENES.indexOf(mode) !== -1) {
+        setLinkedGene(mode);
+      } else if (linkedGene && mode === "cluster") {
+        setLinkedGene("");
+      }
+      renderLegend();
+      renderInspector();
+      drawUmap(performance.now());
+    }
+
+    onLinkedGeneChange.push(function (g) {
+      if (g && MARKER_GENES.indexOf(g) !== -1 && colorMode !== g) {
+        colorMode = g;
+        $$("#atlas-feature-bar [data-color]").forEach(function (b) {
+          b.classList.toggle("is-active", b.dataset.color === g);
+        });
+        renderInspector();
+        drawUmap(performance.now());
+      }
+    });
+
+    var featBar = $("#atlas-feature-bar");
+    if (featBar) {
+      featBar.addEventListener("click", function (e) {
+        var btn = e.target.closest("[data-color]");
+        if (!btn) return;
+        stopTour();
+        setColorMode(btn.dataset.color);
+      });
     }
 
     var legEl = $("#atlas-legend");
@@ -383,8 +578,10 @@
       legEl.addEventListener("click", function (e) {
         var btn = e.target.closest("[data-cluster]");
         if (!btn) return;
+        stopTour();
         var idx = Number(btn.dataset.cluster);
         activeCluster = activeCluster === idx ? -1 : idx;
+        setLinkedGene(activeCluster >= 0 ? CLUSTERS[activeCluster].gene : "");
         renderLegend();
         drawUmap(performance.now());
       });
@@ -398,6 +595,13 @@
       ux.setTransform(udpr, 0, 0, udpr, 0, 0);
     }
 
+    function toScreen(nx, ny, pad, wSpan, hSpan) {
+      var bx = pad + nx * wSpan;
+      var by = pad + ny * hSpan;
+      var cx = UW * 0.5, cy = UH * 0.5;
+      return [(bx - cx) * zoom + cx + panX, (by - cy) * zoom + cy + panY];
+    }
+
     var lastReadout = "";
     function drawUmap(t) {
       var pad = 34;
@@ -408,7 +612,7 @@
       // Soft axis hairlines
       ux.strokeStyle = P.border;
       ux.lineWidth = 1;
-      ux.globalAlpha = 0.8;
+      ux.globalAlpha = 0.85;
       ux.beginPath();
       ux.moveTo(pad, pad); ux.lineTo(pad, UH - pad); ux.lineTo(UW - pad, UH - pad);
       ux.stroke();
@@ -420,22 +624,43 @@
       ux.fillText(xLbl, UW - pad - 68, UH - pad + 16);
       ux.fillText(yLbl, pad + 6, pad + 10);
 
+      // Optional soft cluster density hulls
+      if (contoursOn && projMode !== "traj") {
+        CLUSTERS.forEach(function (c, idx) {
+          var center = c[projMode] || c.umap;
+          var sp = toScreen(center[0], center[1], pad, wSpan, hSpan);
+          var dimmed = activeCluster >= 0 && activeCluster !== idx;
+          var rx = Math.max(24, (projMode === "pca" ? 42 : 34) * zoom);
+          var ry = Math.max(22, 30 * zoom);
+          ux.save();
+          ux.globalAlpha = dimmed ? 0.05 : 0.14;
+          ux.fillStyle = clusterColor(c.key);
+          ux.beginPath(); ux.ellipse(sp[0], sp[1], rx, ry, 0, 0, Math.PI * 2); ux.fill();
+          ux.globalAlpha = dimmed ? 0.10 : 0.42;
+          ux.strokeStyle = clusterColor(c.key);
+          ux.lineWidth = 1.2;
+          ux.setLineDash([3, 4]);
+          ux.stroke();
+          ux.setLineDash([]);
+          ux.restore();
+        });
+      }
+
       // Trajectory backbone curves when in trajectory mode
       if (projMode === "traj") {
         ux.strokeStyle = P.borderStrong || P.border;
         ux.lineWidth = 2;
         ux.setLineDash([5, 5]);
         [[0, 1], [1, 2], [2, 3], [2, 4]].forEach(function (edge) {
-          var a = CLUSTERS[edge[0]].traj, b = CLUSTERS[edge[1]].traj;
-          ux.beginPath();
-          ux.moveTo(pad + a[0] * wSpan, pad + a[1] * hSpan);
-          ux.lineTo(pad + b[0] * wSpan, pad + b[1] * hSpan);
-          ux.stroke();
+          var sa = toScreen(CLUSTERS[edge[0]].traj[0], CLUSTERS[edge[0]].traj[1], pad, wSpan, hSpan);
+          var sb = toScreen(CLUSTERS[edge[1]].traj[0], CLUSTERS[edge[1]].traj[1], pad, wSpan, hSpan);
+          ux.beginPath(); ux.moveTo(sa[0], sa[1]); ux.lineTo(sb[0], sb[1]); ux.stroke();
         });
         ux.setLineDash([]);
       }
 
       var closest = -1, bestD = 14;
+      var isGeneMode = MARKER_GENES.indexOf(colorMode) !== -1;
       for (var i = 0; i < CELLS.length; i++) {
         var cell = CELLS[i];
         var base = cell[projMode] || cell.umap;
@@ -444,19 +669,20 @@
         cell.x += (tx - cell.x) * (prefersReduced ? 1 : 0.14);
         cell.y += (ty - cell.y) * (prefersReduced ? 1 : 0.14);
 
-        var driftX = prefersReduced ? 0 : Math.sin(t * 0.0014 + cell.id) * 1.6;
-        var driftY = prefersReduced ? 0 : Math.cos(t * 0.0012 + cell.id * 1.3) * 1.6;
-        var px = pad + Math.max(0.04, Math.min(0.96, cell.x)) * wSpan + driftX;
-        var py = pad + Math.max(0.05, Math.min(0.95, cell.y)) * hSpan + driftY;
+        var driftX = prefersReduced ? 0 : Math.sin(t * 0.0014 + cell.id) * 1.4;
+        var driftY = prefersReduced ? 0 : Math.cos(t * 0.0012 + cell.id * 1.3) * 1.4;
+        var pt = toScreen(Math.max(0.03, Math.min(0.97, cell.x)), Math.max(0.04, Math.min(0.96, cell.y)), pad, wSpan, hSpan);
+        var px = pt[0] + driftX, py = pt[1] + driftY;
 
         var d = Math.hypot(hoverX - px, hoverY - py);
         if (d < bestD) { bestD = d; closest = i; }
 
         var dimmed = activeCluster >= 0 && cell.cluster !== activeCluster;
-        ux.globalAlpha = dimmed ? 0.16 : 0.88;
-        ux.fillStyle = clusterColor(CLUSTERS[cell.cluster].key);
+        ux.globalAlpha = dimmed ? 0.14 : (isGeneMode ? 0.94 : 0.88);
+        ux.fillStyle = colorMode === "batch" ? batchColor(cell.batch) : (isGeneMode ? exprColor(cell.expr[colorMode]) : clusterColor(CLUSTERS[cell.cluster].key));
         ux.beginPath();
-        ux.arc(px, py, dimmed ? 2.5 : 3.6, 0, Math.PI * 2);
+        var rad = (dimmed ? 2.4 : (isGeneMode && cell.expr[colorMode] > 0.6 ? 4.4 : 3.5)) * Math.min(1.4, Math.sqrt(zoom));
+        ux.arc(px, py, rad, 0, Math.PI * 2);
         ux.fill();
       }
       hoverCell = closest;
@@ -465,31 +691,44 @@
       CLUSTERS.forEach(function (c, idx) {
         if (activeCluster >= 0 && activeCluster !== idx) return;
         var center = c[projMode] || c.umap;
-        var lx = pad + center[0] * wSpan;
-        var ly = pad + center[1] * hSpan - 22;
-        ux.globalAlpha = 0.92;
+        var sp = toScreen(center[0], center[1], pad, wSpan, hSpan);
+        ux.globalAlpha = 0.94;
         ux.fillStyle = P.text;
-        ux.font = '600 10.5px "JetBrains Mono", monospace';
+        ux.font = '600 10px "JetBrains Mono", monospace';
         ux.textAlign = "center";
-        ux.fillText(c.name, lx, ly);
+        ux.fillText(c.name, sp[0], sp[1] - 24 * Math.min(1.3, zoom));
       });
       ux.textAlign = "left";
 
-      // Highlight hovered cell
+      // Expression colorbar strip when coloring by a marker gene
+      if (isGeneMode) {
+        var bx = pad + 8, by = UH - pad - 24, bw = 82, bh = 7;
+        for (var s = 0; s < 20; s++) {
+          ux.fillStyle = exprColor(s / 19);
+          ux.fillRect(bx + (bw / 20) * s, by, bw / 20 + 0.5, bh);
+        }
+        ux.fillStyle = P.textSecondary;
+        ux.font = '9px "JetBrains Mono", monospace';
+        ux.fillText(colorMode + " LOW → HIGH", bx, by - 4);
+      }
+
+      // Pinned or hovered cell halo
+      var highlightIdx = hoverCell >= 0 ? hoverCell : pinnedCell;
       var msg = "";
-      if (hoverCell >= 0) {
-        var hc = CELLS[hoverCell];
+      if (highlightIdx >= 0) {
+        var hc = CELLS[highlightIdx];
         var hcl = CLUSTERS[hc.cluster];
-        var hpx = pad + Math.max(0.04, Math.min(0.96, hc.x)) * wSpan;
-        var hpy = pad + Math.max(0.05, Math.min(0.95, hc.y)) * hSpan;
+        var hpt = toScreen(Math.max(0.03, Math.min(0.97, hc.x)), Math.max(0.04, Math.min(0.96, hc.y)), pad, wSpan, hSpan);
         ux.globalAlpha = 1;
         ux.strokeStyle = P.text;
-        ux.lineWidth = 1.8;
-        ux.beginPath(); ux.arc(hpx, hpy, 7.5, 0, Math.PI * 2); ux.stroke();
-        msg = hcl.name.toUpperCase() + " · " + hcl.marker + " · BATCH " + (hc.batch + 1);
+        ux.lineWidth = 1.9;
+        ux.beginPath(); ux.arc(hpt[0], hpt[1], 7.5, 0, Math.PI * 2); ux.stroke();
+        msg = hcl.name.toUpperCase() + " · " + (isGeneMode ? colorMode + "=" + hc.expr[colorMode].toFixed(2) : hcl.marker) + " · B" + (hc.batch + 1);
       } else if (activeCluster >= 0) {
         var ac = CLUSTERS[activeCluster];
-        msg = ac.name.toUpperCase() + " · " + ac.marker + (harmonyOn ? " · HARMONY INTEGRATED" : " · UNCORRECTED");
+        msg = ac.name.toUpperCase() + " · " + ac.marker + (harmonyOn ? " · HARMONY" : " · RAW");
+      } else if (isGeneMode) {
+        msg = "FEATURE PLOT: " + colorMode + " · ZOOM " + zoom.toFixed(1) + "×";
       } else {
         msg = (harmonyOn ? "HARMONY INTEGRATED" : "RAW UNCORRECTED BATCHES") + " · " + projMode.toUpperCase();
       }
@@ -502,27 +741,87 @@
       ux.globalAlpha = 1;
     }
 
-    umapCanvas.addEventListener("pointermove", function (e) {
+    function stopTour() {
+      if (tourTimer) { clearInterval(tourTimer); tourTimer = null; }
+      var tb = $("#atlas-tour");
+      if (tb) { tb.classList.remove("is-active"); tb.setAttribute("aria-pressed", "false"); tb.textContent = "Tour"; }
+    }
+
+    umapCanvas.addEventListener("pointerdown", function (e) {
+      dragging = true;
+      movedDist = 0;
+      dragStartX = e.clientX;
+      dragStartY = e.clientY;
+      panStartX = panX;
+      panStartY = panY;
+      umapCanvas.classList.add("is-dragging");
+    });
+    window.addEventListener("pointermove", function (e) {
       var r = umapCanvas.getBoundingClientRect();
-      hoverX = e.clientX - r.left;
-      hoverY = e.clientY - r.top;
-      if (prefersReduced) drawUmap(0);
+      if (e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom) {
+        hoverX = e.clientX - r.left;
+        hoverY = e.clientY - r.top;
+      }
+      if (dragging) {
+        var dx = e.clientX - dragStartX, dy = e.clientY - dragStartY;
+        movedDist = Math.hypot(dx, dy);
+        panX = Math.max(-180, Math.min(180, panStartX + dx));
+        panY = Math.max(-140, Math.min(140, panStartY + dy));
+        if (prefersReduced) drawUmap(0);
+      } else if (prefersReduced) {
+        drawUmap(0);
+      }
     });
-    umapCanvas.addEventListener("pointerleave", function () {
-      hoverX = hoverY = -99;
-      if (prefersReduced) drawUmap(0);
-    });
-    umapCanvas.addEventListener("click", function () {
-      if (hoverCell >= 0) {
+    window.addEventListener("pointerup", function () {
+      if (!dragging) return;
+      dragging = false;
+      umapCanvas.classList.remove("is-dragging");
+      if (movedDist < 6 && hoverCell >= 0) {
+        stopTour();
+        pinnedCell = pinnedCell === hoverCell ? -1 : hoverCell;
         var cl = CELLS[hoverCell].cluster;
-        activeCluster = activeCluster === cl ? -1 : cl;
+        activeCluster = pinnedCell >= 0 ? cl : -1;
+        setLinkedGene(pinnedCell >= 0 ? CLUSTERS[cl].gene : "");
         renderLegend();
+        renderInspector();
         drawUmap(performance.now());
       }
     });
+    umapCanvas.addEventListener("pointerleave", function () {
+      if (!dragging) hoverX = hoverY = -99;
+      if (prefersReduced) drawUmap(0);
+    });
+
+    if ($("#atlas-zoom-in")) $("#atlas-zoom-in").addEventListener("click", function () { zoom = Math.min(2.4, zoom + 0.3); drawUmap(performance.now()); });
+    if ($("#atlas-zoom-out")) $("#atlas-zoom-out").addEventListener("click", function () { zoom = Math.max(1, zoom - 0.3); if (zoom === 1) { panX = panY = 0; } drawUmap(performance.now()); });
+    if ($("#atlas-contours")) {
+      $("#atlas-contours").addEventListener("click", function () {
+        contoursOn = !contoursOn;
+        this.classList.toggle("is-active", contoursOn);
+        this.setAttribute("aria-pressed", String(contoursOn));
+        drawUmap(performance.now());
+      });
+    }
+    if ($("#atlas-tour")) {
+      $("#atlas-tour").addEventListener("click", function () {
+        if (tourTimer) { stopTour(); return; }
+        this.classList.add("is-active");
+        this.setAttribute("aria-pressed", "true");
+        this.textContent = "Stop";
+        function step() {
+          var c = CLUSTERS[tourIdx % CLUSTERS.length];
+          activeCluster = tourIdx % CLUSTERS.length;
+          setColorMode(c.gene);
+          tourIdx++;
+        }
+        step();
+        tourTimer = setInterval(step, 2400);
+      });
+    }
 
     $$("[data-proj]").forEach(function (btn) {
       btn.addEventListener("click", function () {
+        stopTour();
         projMode = btn.dataset.proj;
         $$("[data-proj]").forEach(function (b) { b.classList.toggle("is-active", b === btn); });
         drawUmap(performance.now());
@@ -544,16 +843,21 @@
     var resetAtlasBtn = $("#atlas-reset");
     if (resetAtlasBtn) {
       resetAtlasBtn.addEventListener("click", function () {
+        stopTour();
         projMode = "umap";
+        colorMode = "cluster";
         harmonyOn = true;
+        contoursOn = true;
         activeCluster = -1;
+        pinnedCell = -1;
+        zoom = 1; panX = panY = 0;
+        setLinkedGene("");
         $$("[data-proj]").forEach(function (b) { b.classList.toggle("is-active", b.dataset.proj === "umap"); });
-        if (harmonyBtn) {
-          harmonyBtn.classList.add("is-active");
-          harmonyBtn.setAttribute("aria-pressed", "true");
-          harmonyBtn.textContent = "Harmony: On";
-        }
+        $$("#atlas-feature-bar [data-color]").forEach(function (b) { b.classList.toggle("is-active", b.dataset.color === "cluster"); });
+        if (harmonyBtn) { harmonyBtn.classList.add("is-active"); harmonyBtn.setAttribute("aria-pressed", "true"); harmonyBtn.textContent = "Harmony: On"; }
+        if ($("#atlas-contours")) { $("#atlas-contours").classList.add("is-active"); $("#atlas-contours").setAttribute("aria-pressed", "true"); }
         renderLegend();
+        renderInspector();
         drawUmap(performance.now());
       });
     }
@@ -598,7 +902,7 @@
     var WB_META = {
       volcano: ["DESEQ2 / EDGER VOLCANO PLOT", "Highlights upregulated (rose) & downregulated (sage) transcripts across disease cohorts."],
       violin: ["SEURAT MARKER VIOLIN DISTRIBUTIONS", "Expression density profiles across Double Negative T-cells, Podocytes, Epithelial & Macrophages."],
-      elbow: ["PCA ELBOW VARIANCE & TRIMMOMATIC RUNTIME", "PC variance decay alongside Trimmomatic 30-sample (60 FASTQ) 4-core vs. 56-core runtime profile (~6 min)."],
+      elbow: ["PCA ELBOW VARIANCE & RUNTIME SCALING", "PC variance decay alongside illustrative Trimmomatic multicore adapter-trimming scaling."],
       heatmap: ["CLUSTERED GENE EXPRESSION HEATMAP", "Z-scored expression across representative marker genes and cohort samples."]
     };
 
@@ -642,6 +946,11 @@
           wx.globalAlpha = g.cls === "ns" ? 0.35 : 0.88;
           wx.fillStyle = g.cls === "up" ? P.accent : (g.cls === "down" ? P.sage : P.textMuted);
           wx.beginPath(); wx.arc(gx, gy, g.sym.indexOf("G") === 0 ? 3.2 : 5, 0, Math.PI * 2); wx.fill();
+          if (linkedGene && g.sym === linkedGene) {
+            wx.globalAlpha = 1;
+            wx.strokeStyle = P.text; wx.lineWidth = 2;
+            wx.beginPath(); wx.arc(gx, gy, 9.5, 0, Math.PI * 2); wx.stroke();
+          }
           if (g.sym.indexOf("G") !== 0) {
             wx.globalAlpha = 0.9;
             wx.fillStyle = P.text;
@@ -685,11 +994,12 @@
             wx.lineTo(cx - width2, pad + (1 - yNorm2) * h);
           }
           wx.closePath();
-          wx.globalAlpha = 0.38; wx.fillStyle = gr.col; wx.fill();
-          wx.globalAlpha = 0.95; wx.strokeStyle = gr.col; wx.lineWidth = 2; wx.stroke();
+          var isLinkedV = linkedGene && gr.lbl.indexOf(linkedGene) === 0;
+          wx.globalAlpha = linkedGene ? (isLinkedV ? 0.56 : 0.16) : 0.38; wx.fillStyle = gr.col; wx.fill();
+          wx.globalAlpha = linkedGene ? (isLinkedV ? 1 : 0.35) : 0.95; wx.strokeStyle = isLinkedV ? P.text : gr.col; wx.lineWidth = isLinkedV ? 2.6 : 2; wx.stroke();
           wx.fillStyle = P.text; wx.beginPath(); wx.arc(cx, pad + (1 - gr.peak) * h, 4, 0, Math.PI * 2); wx.fill();
-          wx.font = '10px "JetBrains Mono", monospace'; wx.textAlign = "center";
-          wx.fillStyle = P.textSecondary; wx.fillText(gr.lbl, cx, WH - 16);
+          wx.font = (isLinkedV ? "700" : "400") + ' 10px "JetBrains Mono", monospace'; wx.textAlign = "center";
+          wx.fillStyle = isLinkedV ? P.text : P.textSecondary; wx.fillText(gr.lbl, cx, WH - 16);
         });
         wx.textAlign = "left";
         if (readEl) readEl.textContent = "LOG-NORMALISED EXPRESSION ACROSS 4 CLUSTERS";
@@ -715,11 +1025,11 @@
         }
         wx.strokeStyle = P.periwinkle; wx.lineWidth = 1.8; wx.stroke();
 
-        // Runtime scaling bars (4-core vs 56-core ~6m)
+        // Illustrative scaling bars (low vs high core count)
         var bars = [
           { lbl: "10 Samples", t4: 4.1, t56: 2.1 },
           { lbl: "20 Samples", t4: 7.4, t56: 3.9 },
-          { lbl: "30 Samples (60 Files)", t4: 10.8, t56: 6.0 }
+          { lbl: "30 Samples", t4: 10.8, t56: 6.0 }
         ];
         var bAreaX = midX + 34, bAreaW = w * 0.44 - 52;
         bars.forEach(function (b, idx) {
@@ -743,8 +1053,15 @@
         var gNames = ["CD3E", "TRAC", "NPHS2", "WT1", "KRT14", "EPCAM", "TGFB1", "CD68", "NOTCH1"];
         var hoverText = "HOVER HEATMAP TILE TO INSPECT Z-SCORE";
         for (var r = 0; r < rows; r++) {
-          wx.fillStyle = P.textSecondary; wx.font = '10px "JetBrains Mono", monospace';
+          var isLinkedR = linkedGene && gNames[r] === linkedGene;
+          wx.globalAlpha = 1;
+          wx.fillStyle = isLinkedR ? P.accent : P.textSecondary;
+          wx.font = (isLinkedR ? "700" : "400") + ' 10px "JetBrains Mono", monospace';
           wx.fillText(gNames[r], pad, pad + r * ch + ch * 0.62);
+          if (isLinkedR) {
+            wx.strokeStyle = P.text; wx.lineWidth = 1.6;
+            wx.strokeRect(pad + 54, pad + r * ch, cols * cw + 2, ch - 2);
+          }
           for (var c = 0; c < cols; c++) {
             var block = (r < 2 && c < 5) || (r >= 2 && r < 4 && c >= 5 && c < 10) || (r >= 4 && c >= 9);
             var val = (block ? 0.65 : 0.15) + hash(r * 17 + c * 7) * 0.3;
@@ -788,10 +1105,230 @@
       drawWb();
     });
 
+    onLinkedGeneChange.push(drawWb);
+    wbCanvas.addEventListener("click", function () {
+      if (wbMode === "volcano") {
+        var pad = 48, w = WW - pad * 2, h = WH - pad * 2;
+        var hit = null, best = 16;
+        GENES.forEach(function (g) {
+          if (["CD3E", "NPHS2", "KRT14", "CD68", "COL1A1"].indexOf(g.sym) === -1) return;
+          var d = Math.hypot(wbHoverX - (pad + ((g.fc + 4) / 8) * w), wbHoverY - (pad + (1 - g.p / 11) * h));
+          if (d < best) { best = d; hit = g.sym; }
+        });
+        if (hit) { setLinkedGene(hit); showToast("Linked " + hit + " across Map 01 & Workbench"); }
+      } else if (wbMode === "violin") {
+        var pad2 = 48, colW2 = (WW - pad2 * 2) / 4;
+        var vg = ["CD3E", "NPHS2", "KRT14", "CD68"];
+        var gi = Math.floor((wbHoverX - pad2) / colW2);
+        if (gi >= 0 && gi < vg.length) { setLinkedGene(vg[gi]); showToast("Linked " + vg[gi] + " across Map 01 & Workbench"); }
+      } else if (wbMode === "heatmap") {
+        var pad3 = 48, ch3 = (WH - pad3 * 2) / 9;
+        var hm = ["CD3E", "TRAC", "NPHS2", "WT1", "KRT14", "EPCAM", "TGFB1", "CD68", "NOTCH1"];
+        var ri = Math.floor((wbHoverY - pad3) / ch3);
+        if (ri >= 0 && ri < hm.length && ["CD3E", "NPHS2", "KRT14", "CD68", "COL1A1"].indexOf(hm[ri]) !== -1) {
+          setLinkedGene(hm[ri]); showToast("Linked " + hm[ri] + " across Map 01 & Workbench");
+        }
+      }
+    });
+
     sizeWb();
     onThemeCallbacks.push(drawWb);
     window.addEventListener("resize", function () { sizeWb(); drawWb(); });
     drawWb();
+  }
+
+  /* --------------------------------------------------------------------------
+   * MAP 02: INTERACTIVE INDIA RESEARCH & TEACHING JOURNEY MAP
+   * ------------------------------------------------------------------------*/
+  var indiaSvg = $("#india-map-svg");
+  if (indiaSvg) {
+    var INDIA_PATH = "M 120.3,32.3 L 131.6,35.2 L 148.0,46.7 L 161.9,52.4 L 170.8,62.6 L 180.9,70.3 L 175.2,88.1 L 173.3,103.4 L 187.2,111.0 L 200.4,120.6 L 189.7,130.2 L 189.1,139.1 L 206.1,148.0 L 228.8,155.0 L 250.3,161.4 L 269.2,166.5 L 288.8,168.4 L 290.7,158.2 L 291.3,149.3 L 300.2,148.6 L 301.4,158.8 L 312.8,162.6 L 334.9,163.9 L 342.5,160.1 L 350.0,151.2 L 366.4,142.3 L 387.9,134.0 L 404.3,140.3 L 407.5,150.5 L 391.7,162.0 L 379.1,176.0 L 372.8,192.6 L 357.0,202.8 L 353.8,223.8 L 343.7,219.4 L 341.8,202.2 L 331.7,211.7 L 329.8,200.9 L 341.8,192.6 L 332.4,184.3 L 312.8,183.7 L 312.2,170.3 L 300.2,169.0 L 301.4,178.6 L 297.0,189.4 L 300.8,204.1 L 303.3,218.7 L 301.4,229.6 L 284.4,229.6 L 276.8,240.4 L 261.7,254.4 L 246.5,264.0 L 230.1,279.3 L 216.8,294.6 L 200.4,303.5 L 190.3,320.7 L 192.2,337.9 L 185.9,357.6 L 186.5,373.6 L 177.1,387.0 L 157.5,401.9 L 144.9,391.4 L 141.1,377.4 L 129.7,354.5 L 121.5,335.3 L 113.9,314.9 L 104.5,295.8 L 99.4,274.2 L 96.9,251.2 L 95.0,235.9 L 90.0,224.5 L 76.1,232.1 L 66.6,238.5 L 48.9,221.3 L 55.9,213.6 L 40.7,203.4 L 57.1,196.4 L 76.1,190.7 L 67.2,178.6 L 56.5,161.4 L 67.2,148.6 L 90.0,135.2 L 110.8,121.2 L 119.6,101.5 L 119.6,90.0 L 110.8,77.9 L 109.5,63.9 L 105.1,47.3 Z";
+
+    var STOPS = [
+      { id: "rourkela", city: "Rourkela, Odisha", short: "Rourkela", cat: "education", x: 249.7, y: 221.1, lx: -8, ly: -4, anchor: "end", lat: "22.26°N", lon: "84.85°E", inst: "BSE & CHSE Odisha (Schooling)", time: "2015 — 2017", desc: "Completed Matriculation (80.83%, BSE Odisha, 2015) and Intermediate PCMB (62.5%, CHSE Odisha, 2015–17).", tags: ["Matriculation 80.83%", "PCMB 62.5%", "Odisha"], projIdx: -1 },
+      { id: "sambalpur", city: "Sambalpur, Odisha", short: "Sambalpur", cat: "education", x: 238.7, y: 231.2, lx: -8, ly: 6, anchor: "end", lat: "21.47°N", lon: "83.98°E", inst: "Sambalpur University", time: "2018 — 2021 · 7.99 CGPA", desc: "B.Sc. (Hons) in Zoology (CBZ). Studied each developmental stage of the chick embryo, building strong developmental biology intuition.", tags: ["B.Sc. Zoology Hons", "7.99 CGPA", "Chick Embryology"], projIdx: 9 },
+      { id: "gaya", city: "Gaya, Bihar", short: "Gaya", cat: "education", x: 251.6, y: 188.9, lx: 0, ly: -10, anchor: "middle", lat: "24.79°N", lon: "85.00°E", inst: "Central University of South Bihar", time: "2021 — 2023 · 8.13 CGPA", desc: "M.Sc. in Bioinformatics. Academic project under Dr. Vijay Kumar Singh benchmarking Trimmomatic adapter-trimming speed as input file count scaled.", tags: ["M.Sc. Bioinformatics", "8.13 CGPA", "Trimmomatic"], projIdx: 8 },
+      { id: "kalyani", city: "Kalyani, West Bengal", short: "Kalyani", cat: "research", x: 294.9, y: 212.0, lx: 9, ly: -5, anchor: "start", lat: "22.98°N", lon: "88.43°E", inst: "National Institute of Biomedical Genomics (NIBMG)", time: "09 Jan 2023 — 13 Jun 2023", desc: "Dissertation Trainee under Prof. Arindam Maitra studying Double Negative T cells in OSCC-GB tumours with Seurat, discovering two candidate driver genes which may regulate cancer.", tags: ["OSCC-GB scRNA-seq", "Seurat", "2 Driver Genes"], projIdx: 0 },
+      { id: "westbengal", city: "West Bengal (PdxNucleus)", short: "PdxNucleus", cat: "research", x: 281.2, y: 206.0, lx: -7, ly: -9, anchor: "end", lat: "23.45°N", lon: "87.35°E", inst: "PdxNucleus LLP", time: "04 Dec 2023 — 27 Aug 2026 (2y 9m)", desc: "Three progressive roles—Junior Omics Data Analyst, Bioinformatics Analyst, and Bioinformatics Scientist—delivering 50–60 projects across WGS/WES/cfDNA, 10x scRNA/Visium, bulk/ATAC/miRNA, ONT, and Trinity de novo pipelines.", tags: ["50–60 Projects", "Bioinformatics Scientist", "Nextflow / AWS"], projIdx: 1 },
+      { id: "kolkata", city: "Kolkata, West Bengal", short: "Kolkata", cat: "teaching", x: 294.0, y: 217.2, lx: 9, ly: 10, anchor: "start", lat: "22.57°N", lon: "88.36°E", inst: "NIPER Kolkata & Saroj Gupta Cancer Research Institute", time: "Instructor · Hands-on Workshops", desc: "Delivered hands-on RNA-seq analysis training at both NIPER Kolkata and Saroj Gupta Cancer Research Institute.", tags: ["NIPER Kolkata", "SGCRI", "RNA-seq Instructor"], projIdx: 7 },
+      { id: "bhubaneswar", city: "Bhubaneswar, Odisha", short: "Bhubaneswar", cat: "teaching", x: 261.9, y: 246.1, lx: 9, ly: 6, anchor: "start", lat: "20.30°N", lon: "85.82°E", inst: "ICMR-RMRC Bhubaneswar", time: "Instructor · Hands-on Workshop", desc: "Delivered practical RNA sequencing pipeline training and workflow mentoring at ICMR-RMRC Bhubaneswar.", tags: ["ICMR-RMRC", "Instructor", "RNA-seq"], projIdx: 7 },
+      { id: "kanpur", city: "Kanpur, Uttar Pradesh", short: "Kanpur", cat: "honor", x: 192.6, y: 167.7, lx: -8, ly: -3, anchor: "end", lat: "26.45°N", lon: "80.33°E", inst: "IIT Kanpur · SWAYAM", time: "Elite Certificate", desc: "Completed the SWAYAM course on Human Molecular Genetics conducted by IIT Kanpur and earned the Elite Certificate.", tags: ["SWAYAM", "IIT Kanpur", "Elite Certificate"], projIdx: -1 },
+      { id: "pune", city: "Pune & Maharashtra", short: "Pune / MH", cat: "teaching", x: 110.9, y: 268.8, lx: 9, ly: 4, anchor: "start", lat: "18.52°N", lon: "73.86°E", inst: "India Science Festival 2025 & Krushishastra agri, MH", time: "2025 · Instructor", desc: "Instructor for hands-on RNA-seq analysis training at India Science Festival 2025 (Pune) and Krushishastra agri, MH.", tags: ["ISF 2025", "Krushishastra agri", "Instructor"], projIdx: -1 },
+      { id: "bengaluru", city: "Bengaluru, Karnataka", short: "Bengaluru", cat: "research", x: 158.0, y: 339.5, lx: 9, ly: 4, anchor: "start", lat: "12.97°N", lon: "77.59°E", inst: "4baseCare · Project Management Executive", time: "01 Sep 2026 — Present", desc: "Current role coordinating precision oncology projects, molecular report review, TMB/MSI, somatic variants, and lung (NSCLC, SCLC) & breast cancer biomarkers (EGFR, ALK, ROS1, KRAS, BRAF, MET, RET, HER2/ERBB2, ER, PR).", tags: ["Current Role", "4baseCare", "Precision Oncology"], projIdx: 2 }
+    ];
+
+    var landEl = $("#india-land");
+    if (landEl) landEl.setAttribute("d", INDIA_PATH);
+
+    var gratEl = $("#india-graticule");
+    if (gratEl) {
+      var gHtml = "";
+      [70, 75, 80, 85, 90, 95].forEach(function (lon) {
+        var gx = 18 + ((lon - 66.5) / 32) * 404;
+        gHtml += '<line class="grat-line" x1="' + gx.toFixed(1) + '" y1="22" x2="' + gx.toFixed(1) + '" y2="412"/><text class="grat-lbl" x="' + (gx + 2).toFixed(1) + '" y="34">' + lon + "°E</text>";
+      });
+      [10, 15, 20, 25, 30, 35].forEach(function (lat) {
+        var gy = 18 + ((38.2 - lat) / 31.7) * 404;
+        gHtml += '<line class="grat-line" x1="18" y1="' + gy.toFixed(1) + '" x2="424" y2="' + gy.toFixed(1) + '"/><text class="grat-lbl" x="20" y="' + (gy - 3).toFixed(1) + '">' + lat + "°N</text>";
+      });
+      gratEl.innerHTML = gHtml;
+    }
+
+    var jActive = 9; // Default focus: Bengaluru / 4baseCare (Current Role)
+    var jFilter = "all";
+    var jPlayTimer = null;
+
+    function stopJourneyPlay() {
+      if (jPlayTimer) { clearInterval(jPlayTimer); jPlayTimer = null; }
+      var pb = $("#map-play");
+      if (pb) { pb.classList.remove("is-active"); pb.setAttribute("aria-pressed", "false"); pb.textContent = "Play Route"; }
+    }
+
+    function renderJourney() {
+      var routesEl = $("#india-routes");
+      var pinsEl = $("#india-pins");
+      var stopStrip = $("#jn-stop-strip");
+      if (routesEl) {
+        var rHtml = "";
+        for (var i = 0; i < STOPS.length - 1; i++) {
+          var a = STOPS[i], b = STOPS[i + 1];
+          var mx = (a.x + b.x) / 2;
+          var my = (a.y + b.y) / 2 - Math.hypot(b.x - a.x, b.y - a.y) * 0.16;
+          var act = (i === jActive || i + 1 === jActive) && (jFilter === "all" || a.cat === jFilter || b.cat === jFilter);
+          rHtml += '<path class="route-arc' + (act ? " is-active" : "") + '" d="M' + a.x + " " + a.y + " Q" + mx.toFixed(1) + " " + my.toFixed(1) + " " + b.x + " " + b.y + '"/>';
+        }
+        routesEl.innerHTML = rHtml;
+      }
+
+      if (pinsEl) {
+        pinsEl.innerHTML = STOPS.map(function (st, idx) {
+          var dimmed = jFilter !== "all" && st.cat !== jFilter;
+          var active = idx === jActive;
+          return '<g class="map-pin' + (active ? " is-active" : "") + (dimmed ? " is-dimmed" : "") + '" tabindex="0" role="button" data-stop="' + idx + '" aria-label="' + esc(st.city + " — " + st.inst) + '">' +
+            '<circle class="pin-pulse" cx="' + st.x + '" cy="' + st.y + '" r="8"/>' +
+            '<circle class="pin-core pin-' + st.cat + '" cx="' + st.x + '" cy="' + st.y + '" r="' + (active ? 6.5 : 5) + '"/>' +
+            '<text x="' + (st.x + st.lx) + '" y="' + (st.y + st.ly) + '" text-anchor="' + st.anchor + '">' + esc(st.short) + "</text></g>";
+        }).join("");
+      }
+
+      var cur = STOPS[jActive];
+      if ($("#journey-coords")) $("#journey-coords").textContent = cur.lat + " · " + cur.lon;
+      if ($("#jn-counter")) $("#jn-counter").textContent = "STOP " + String(jActive + 1).padStart(2, "0") + " / " + String(STOPS.length).padStart(2, "0");
+      if ($("#jn-badge")) $("#jn-badge").textContent = cur.cat.toUpperCase();
+      if ($("#jn-city")) $("#jn-city").textContent = cur.city;
+      if ($("#jn-inst")) $("#jn-inst").textContent = cur.inst;
+      if ($("#jn-time")) $("#jn-time").textContent = cur.time;
+      if ($("#jn-desc")) $("#jn-desc").textContent = cur.desc;
+      if ($("#jn-tags")) $("#jn-tags").innerHTML = cur.tags.map(function (t) { return "<span>" + esc(t) + "</span>"; }).join("");
+      var openBtn = $("#jn-open-project");
+      if (openBtn) {
+        if (cur.projIdx >= 0) {
+          openBtn.hidden = false;
+          openBtn.dataset.pidx = String(cur.projIdx);
+        } else {
+          openBtn.hidden = true;
+        }
+      }
+      if (stopStrip) {
+        stopStrip.innerHTML = STOPS.map(function (st, idx) {
+          return '<button type="button" class="stop-chip' + (idx === jActive ? " is-active" : "") + '" data-stop="' + idx + '">' + esc(st.short) + "</button>";
+        }).join("");
+      }
+    }
+
+    function setJourneyStop(idx) {
+      jActive = (idx + STOPS.length) % STOPS.length;
+      renderJourney();
+    }
+
+    indiaSvg.addEventListener("click", function (e) {
+      var pin = e.target.closest("[data-stop]");
+      if (!pin) return;
+      stopJourneyPlay();
+      setJourneyStop(Number(pin.dataset.stop));
+    });
+    indiaSvg.addEventListener("keydown", function (e) {
+      if (e.key === "Enter" || e.key === " ") {
+        var pin = e.target.closest("[data-stop]");
+        if (pin) { e.preventDefault(); stopJourneyPlay(); setJourneyStop(Number(pin.dataset.stop)); }
+      }
+    });
+    indiaSvg.addEventListener("pointerover", function (e) {
+      var pin = e.target.closest("[data-stop]");
+      if (pin && $("#journey-coords")) {
+        var st = STOPS[Number(pin.dataset.stop)];
+        $("#journey-coords").textContent = st.short.toUpperCase() + " · " + st.lat + " · " + st.lon;
+      }
+    });
+    if ($("#jn-stop-strip")) {
+      $("#jn-stop-strip").addEventListener("click", function (e) {
+        var b = e.target.closest("[data-stop]");
+        if (b) { stopJourneyPlay(); setJourneyStop(Number(b.dataset.stop)); }
+      });
+    }
+    if ($("#jn-prev")) $("#jn-prev").addEventListener("click", function () { stopJourneyPlay(); setJourneyStop(jActive - 1); });
+    if ($("#jn-next")) $("#jn-next").addEventListener("click", function () { stopJourneyPlay(); setJourneyStop(jActive + 1); });
+    if ($("#jn-open-project")) {
+      $("#jn-open-project").addEventListener("click", function () {
+        var idx = Number(this.dataset.pidx);
+        if (idx >= 0) openCaseStudy(idx);
+      });
+    }
+
+    var jFilters = $("#journey-filters");
+    if (jFilters) {
+      jFilters.addEventListener("click", function (e) {
+        var b = e.target.closest("[data-jcat]");
+        if (!b) return;
+        stopJourneyPlay();
+        jFilter = b.dataset.jcat;
+        $$("[data-jcat]", jFilters).forEach(function (x) {
+          var on = x === b;
+          x.classList.toggle("is-active", on);
+          x.setAttribute("aria-pressed", String(on));
+        });
+        if (jFilter !== "all") {
+          var firstMatch = STOPS.findIndex(function (s) { return s.cat === jFilter; });
+          if (firstMatch >= 0) jActive = firstMatch;
+        }
+        renderJourney();
+      });
+    }
+
+    var targetVb = [12, 18, 424, 402];
+    var curVb = [12, 18, 424, 402];
+    var vbAnim = null;
+    function setMapView(box, isEast) {
+      targetVb = box;
+      if ($("#map-view-all")) { $("#map-view-all").classList.toggle("is-active", !isEast); $("#map-view-all").setAttribute("aria-pressed", String(!isEast)); }
+      if ($("#map-view-east")) { $("#map-view-east").classList.toggle("is-active", isEast); $("#map-view-east").setAttribute("aria-pressed", String(isEast)); }
+      if (prefersReduced) { curVb = targetVb.slice(); indiaSvg.setAttribute("viewBox", curVb.join(" ")); return; }
+      if (vbAnim) cancelAnimationFrame(vbAnim);
+      function tick() {
+        var done = true;
+        for (var i = 0; i < 4; i++) {
+          var diff = targetVb[i] - curVb[i];
+          if (Math.abs(diff) > 0.4) { curVb[i] += diff * 0.22; done = false; }
+          else curVb[i] = targetVb[i];
+        }
+        indiaSvg.setAttribute("viewBox", curVb.map(function (v) { return v.toFixed(1); }).join(" "));
+        if (!done) vbAnim = requestAnimationFrame(tick);
+      }
+      vbAnim = requestAnimationFrame(tick);
+    }
+    if ($("#map-view-all")) $("#map-view-all").addEventListener("click", function () { setMapView([12, 18, 424, 402], false); });
+    if ($("#map-view-east")) $("#map-view-east").addEventListener("click", function () { setMapView([202, 162, 130, 114], true); });
+    if ($("#map-play")) {
+      $("#map-play").addEventListener("click", function () {
+        if (jPlayTimer) { stopJourneyPlay(); return; }
+        this.classList.add("is-active");
+        this.setAttribute("aria-pressed", "true");
+        this.textContent = "Pause";
+        jPlayTimer = setInterval(function () { setJourneyStop(jActive + 1); }, 2300);
+      });
+    }
+
+    renderJourney();
   }
 
   /* --------------------------------------------------------------------------
@@ -839,9 +1376,9 @@
       scaling: function () {
         var bars = [[44, 34, "10S"], [118, 56, "20S"], [192, 82, "30S"], [266, 98, "40S"]];
         s += '<line x1="24" y1="126" x2="336" y2="126" stroke="var(--border-strong)"/>';
-        s += '<text x="24" y="24">30 samples (60 files) · ~6 min</text>';
-        s += '<rect x="220" y="16" width="8" height="8" rx="2" fill="var(--periwinkle-soft)"/><text x="232" y="23">4-core</text>';
-        s += '<rect x="278" y="16" width="8" height="8" rx="2" fill="var(--accent)"/><text x="290" y="23">56-core</text>';
+        s += '<text x="24" y="24">Illustrative runtime scaling</text>';
+        s += '<rect x="220" y="16" width="8" height="8" rx="2" fill="var(--periwinkle-soft)"/><text x="232" y="23">Base</text>';
+        s += '<rect x="278" y="16" width="8" height="8" rx="2" fill="var(--accent)"/><text x="290" y="23">Scaled</text>';
         bars.forEach(function (b) {
           s += '<rect x="' + b[0] + '" y="' + (126 - b[1]) + '" width="22" height="' + b[1] + '" rx="4" fill="var(--periwinkle-soft)" fill-opacity="0.78"/>';
           var h2 = b[1] * 0.52;
@@ -878,7 +1415,7 @@
             s += '<path d="M' + px.toFixed(1) + ' ' + y0 + ' Q' + (px + 14).toFixed(1) + ' ' + (y0 - ph).toFixed(1) + ' ' + (px + 28).toFixed(1) + ' ' + y0 + ' Z" fill="' + tr[1] + '" fill-opacity="0.72"/>';
           }
         });
-        s += '<text x="278" y="138">22-sample cohort</text>';
+        s += '<text x="244" y="138">50–60 multi-omics cohorts</text>';
       },
       embryo: function () {
         for (i = 1; i <= 5; i++) {
@@ -1127,17 +1664,20 @@
   var cmdSelected = 0;
 
   var COMMANDS = [
-    { label: "Jump to Analytics Studio (UMAP & Workbench)", cat: "Section", run: function () { location.hash = "#studio"; } },
+    { label: "Jump to Single-Cell & Expression Maps", cat: "Section", run: function () { location.hash = "#studio"; } },
+    { label: "Jump to India Research & Teaching Map", cat: "Section", run: function () { location.hash = "#journey"; } },
     { label: "Jump to Research & Case Studies", cat: "Section", run: function () { location.hash = "#projects"; } },
     { label: "Jump to Profile & Zoology Bridge", cat: "Section", run: function () { location.hash = "#about"; } },
-    { label: "Jump to Experience (PdxNucleus & NIBMG)", cat: "Section", run: function () { location.hash = "#experience"; } },
-    { label: "Jump to Skills & 30+ Omics Tools", cat: "Section", run: function () { location.hash = "#skills"; } },
+    { label: "Jump to Experience (4baseCare, PdxNucleus & NIBMG)", cat: "Section", run: function () { location.hash = "#experience"; } },
+    { label: "Jump to Technical Toolkit (" + totalToolsCount + " Skills)", cat: "Section", run: function () { location.hash = "#skills"; } },
     { label: "Jump to Education & IIT Kanpur Award", cat: "Section", run: function () { location.hash = "#education"; } },
     { label: "Jump to Contact", cat: "Section", run: function () { location.hash = "#contact"; } },
     { label: "Toggle Silk Ivory / Midnight Wisteria Theme", cat: "Action", run: function () { if (themeBtn) themeBtn.click(); } },
     { label: "Copy Email (subhashreesahu975@gmail.com)", cat: "Action", run: function () { copyText("subhashreesahu975@gmail.com", "Copied email: subhashreesahu975@gmail.com"); } },
+    { label: "Copy Phone (+91 6370864730)", cat: "Action", run: function () { copyText("+91 6370864730", "Copied phone: +91 6370864730"); } },
     { label: "Download Resume (Sahu_Subhashree_Resume.pdf)", cat: "Document", run: function () { var a = document.createElement("a"); a.href = "Sahu_Subhashree_Resume.pdf"; a.download = ""; a.click(); } },
-    { label: "Open LinkedIn Profile", cat: "External", run: function () { window.open("https://www.linkedin.com/in/subhashree-sahu-9a93b8244", "_blank", "noopener,noreferrer"); } }
+    { label: "Open GitHub Profile (SubhashreeTech)", cat: "External", run: function () { window.open("https://github.com/SubhashreeTech", "_blank", "noopener,noreferrer"); } },
+    { label: "Open LinkedIn Profile", cat: "External", run: function () { window.open("https://www.linkedin.com/in/subhashree-sahu-9a93b8244/", "_blank", "noopener,noreferrer"); } }
   ].concat(PROJECTS.map(function (p, i) {
     return { label: "Inspect Project: " + p.title, cat: p.org, run: function () { openCaseStudy(i); } };
   }));
@@ -1283,7 +1823,7 @@
           entry.target.classList.add("in");
         });
       }, { threshold: 0.08 });
-      $$("section h2, .sub, .ledger-row, .focus-cell, .edu-row, .award-strip, .ws-block, .brief-card").forEach(function (el) {
+      $$("section h2, .sub, .ledger-row, .focus-cell, .edu-row, .award-strip, .ws-block, .field-note-card, .brief-card").forEach(function (el) {
         el.classList.add("reveal");
         revObs.observe(el);
       });
