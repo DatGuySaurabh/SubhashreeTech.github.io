@@ -1,11 +1,11 @@
 {
-  "name": "Subhashree Sahu — Single-Cell Transcriptomics & Bioinformatics",
+  "name": "Subhashree Sahu — Computational Biologist & Clinical Genomics",
   "short_name": "Subhashree Sahu",
-  "description": "Portfolio of Subhashree Sahu: scRNA-seq (Seurat, Harmony), Bulk RNA-seq, ATAC-seq, and Nextflow NGS workflows.",
-  "start_url": "/",
+  "description": "Portfolio of Subhashree Sahu: Clinical Oncology Genomics, Single-Cell & Spatial Transcriptomics (10x Genomics), Bulk RNA-seq, ATAC-seq, ONT & Nextflow.",
+  "start_url": "./",
   "display": "standalone",
-  "background_color": "#FAF7F2",
-  "theme_color": "#FAF7F2",
+  "background_color": "#FFF9F6",
+  "theme_color": "#FFF9F6",
   "icons": [
     {
       "src": "assets/icon-192.png",

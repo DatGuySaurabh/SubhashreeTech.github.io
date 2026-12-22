@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <meta id="theme-color-meta" name="theme-color" content="#FAF7F2">
+  <meta id="theme-color-meta" name="theme-color" content="#FFF9F6">
   <title>404 — Route Not Found | Subhashree Sahu</title>
-  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,400&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
   <script>
     (function () {
       try {
@@ -21,25 +21,25 @@
         doc.setAttribute("data-theme", t);
         doc.style.colorScheme = t;
         var meta = document.getElementById("theme-color-meta");
-        if (meta) meta.setAttribute("content", t === "dark" ? "#14121D" : "#FAF7F2");
+        if (meta) meta.setAttribute("content", t === "dark" ? "#211D1D" : "#FFF9F6");
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <main class="wrap" style="min-height:100svh;display:grid;place-items:center;padding-block:64px">
-    <div style="max-width:600px">
+    <div style="max-width:580px;text-align:left">
       <p class="eyebrow mono">ERROR 404 · TRANSCRIPT NOT MAPPED</p>
-      <h1 style="font-size:clamp(40px,6vw,64px);line-height:1.04;margin-bottom:18px">
-        This page did not <em>cluster.</em>
+      <h1 style="font-size:clamp(38px,6vw,60px);line-height:1.06;margin-bottom:14px">
+        This route did not <em>align.</em>
       </h1>
-      <p class="sub" style="margin-bottom:28px">
-        The requested route could not be located. Return to the main single-cell and bioinformatics portfolio or download the resume directly.
+      <p class="sub" style="margin-bottom:26px">
+        The requested page could not be located. Return to Subhashree Sahu’s computational biology portfolio or download the resume directly.
       </p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="/">Return to portfolio →</a>
-        <a class="btn btn-soft" href="/Sahu_Subhashree_Resume.pdf" download>Download Resume</a>
+        <a class="btn btn-primary" href="./">Return to portfolio →</a>
+        <a class="btn btn-soft" href="Sahu_Subhashree_Resume.pdf" download>Download CV</a>
       </div>
     </div>
   </main>

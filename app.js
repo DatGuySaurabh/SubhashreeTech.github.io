@@ -363,18 +363,18 @@
     var isDark = root.getAttribute("data-theme") === "dark";
     P = {
       dark: isDark,
-      bg: cs.getPropertyValue("--bg").trim() || (isDark ? "#14121D" : "#FAF7F2"),
-      surface: cs.getPropertyValue("--surface").trim() || (isDark ? "#1D1A29" : "#FFFFFF"),
-      elevated: cs.getPropertyValue("--surface-elevated").trim() || (isDark ? "#262235" : "#F4EFF8"),
-      text: cs.getPropertyValue("--text").trim() || (isDark ? "#F6F2FA" : "#1F1D2B"),
-      textSecondary: cs.getPropertyValue("--text-secondary").trim() || (isDark ? "#BEB7CE" : "#56526A"),
-      textMuted: cs.getPropertyValue("--text-muted").trim() || (isDark ? "#928BA6" : "#7C7791"),
-      accent: cs.getPropertyValue("--accent").trim() || (isDark ? "#E9A6BA" : "#9A556B"),
-      sage: cs.getPropertyValue("--sage-soft").trim() || (isDark ? "#9EDAC0" : "#73A580"),
-      periwinkle: cs.getPropertyValue("--periwinkle-soft").trim() || (isDark ? "#B4BDF8" : "#7E8CE0"),
-      peach: cs.getPropertyValue("--peach-soft").trim() || (isDark ? "#F5C0A2" : "#E29578"),
-      mauve: cs.getPropertyValue("--mauve-soft").trim() || (isDark ? "#CBB8EA" : "#A589C1"),
-      border: cs.getPropertyValue("--border").trim() || (isDark ? "#312B44" : "#E6DFEC")
+      bg: cs.getPropertyValue("--bg").trim() || (isDark ? "#211D1D" : "#FFF9F6"),
+      surface: cs.getPropertyValue("--surface").trim() || (isDark ? "#332A2B" : "#FFFFFF"),
+      elevated: cs.getPropertyValue("--bg-secondary").trim() || (isDark ? "#2B2425" : "#FCEEE9"),
+      text: cs.getPropertyValue("--text").trim() || (isDark ? "#F8EFEB" : "#34302F"),
+      textSecondary: cs.getPropertyValue("--text-sec-strong").trim() || (isDark ? "#CFC3BF" : "#665E5C"),
+      textMuted: cs.getPropertyValue("--text-secondary").trim() || (isDark ? "#BBAEAA" : "#77706E"),
+      accent: cs.getPropertyValue("--s-rose").trim() || (isDark ? "#E9A99B" : "#C87B70"),
+      sage: cs.getPropertyValue("--s-sage").trim() || (isDark ? "#A6BDB0" : "#6D7F73"),
+      periwinkle: cs.getPropertyValue("--s-mauve").trim() || (isDark ? "#DFAEAE" : "#8D6A77"),
+      peach: cs.getPropertyValue("--s-apricot").trim() || (isDark ? "#E8C3A4" : "#B57D5E"),
+      mauve: cs.getPropertyValue("--s-berry").trim() || (isDark ? "#DC9FB2" : "#A96B7D"),
+      border: cs.getPropertyValue("--border").trim() || (isDark ? "#493B3B" : "#EDE1DC")
     };
   }
 
@@ -382,12 +382,12 @@
   function applyTheme(t) {
     root.setAttribute("data-theme", t);
     root.style.colorScheme = t;
-    if (themeColorMeta) themeColorMeta.setAttribute("content", t === "dark" ? "#14121D" : "#FAF7F2");
+    if (themeColorMeta) themeColorMeta.setAttribute("content", t === "dark" ? "#211D1D" : "#FFF9F6");
     if (themeLabel) themeLabel.textContent = t === "dark" ? "Light" : "Dark";
     if (themeBtn) {
       themeBtn.setAttribute("aria-pressed", String(t === "dark"));
-      themeBtn.setAttribute("aria-label", t === "dark" ? "Switch to Silk Ivory pastel light theme" : "Switch to Midnight Wisteria pastel dark theme");
-      themeBtn.setAttribute("title", t === "dark" ? "Switch to Silk Ivory (Light)" : "Switch to Midnight Wisteria (Dark)");
+      themeBtn.setAttribute("aria-label", t === "dark" ? "Switch to Peach & Blush light theme" : "Switch to Peach & Blush dark theme");
+      themeBtn.setAttribute("title", t === "dark" ? "Switch to Light Mode" : "Switch to Dark Mode");
     }
     readPalette();
     onThemeCallbacks.forEach(function (fn) { fn(); });
@@ -407,7 +407,7 @@
       var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
       applyTheme(next);
       try { localStorage.setItem(THEME_KEY, next); } catch (e) {}
-      showToast(next === "light" ? "Silk Ivory pastel theme active" : "Midnight Wisteria pastel theme active");
+      showToast(next === "light" ? "Peach & Blush light theme active" : "Peach & Blush dark theme active");
     });
   }
 
@@ -496,7 +496,7 @@
       return [parseInt(s.slice(0, 2), 16), parseInt(s.slice(2, 4), 16), parseInt(s.slice(4, 6), 16)];
     }
     function exprColor(v) {
-      var lo = hexToRgb(P.dark ? "#352F4A" : "#E6DFEC");
+      var lo = hexToRgb(P.dark ? "#46393A" : "#F0E2DC");
       var hi = hexToRgb(P.accent);
       var t = Math.max(0, Math.min(1, v));
       var r = Math.round(lo[0] + (hi[0] - lo[0]) * t);
@@ -1370,13 +1370,13 @@
         s += '<path d="M22 16 L22 132 L338 132" fill="none" stroke="var(--border)" stroke-width="1"/>';
         s += '<text x="292" y="144">UMAP_1</text><text x="26" y="24">UMAP_2</text>';
         var blobs = [
-          [94, 52, "var(--accent)", "DN T-cells"],
-          [242, 48, "var(--sage-soft)", "CD8+"],
-          [184, 102, "var(--periwinkle-soft)", "Epi"],
-          [90, 108, "var(--peach-soft)", "Stroma"]
+          [94, 52, "var(--s-rose)", "DN T-cells"],
+          [242, 48, "var(--s-sage)", "CD8+"],
+          [184, 102, "var(--s-mauve)", "Epi"],
+          [90, 108, "var(--s-apricot)", "Stroma"]
         ];
         blobs.forEach(function (b, idx) {
-          s += '<circle cx="' + b[0] + '" cy="' + b[1] + '" r="30" fill="' + b[2] + '" fill-opacity="0.16" stroke="' + b[2] + '" stroke-opacity="0.52" stroke-dasharray="3 4"/>';
+          s += '<circle cx="' + b[0] + '" cy="' + b[1] + '" r="30" fill="' + b[2] + '" fill-opacity="0.18" stroke="' + b[2] + '" stroke-opacity="0.52" stroke-dasharray="3 4"/>';
           for (i = 0; i < 13; i++) {
             var ang = hash(i + idx * 11) * 6.28;
             var dist = hash(i * 3 + idx) * 23;
@@ -1386,41 +1386,41 @@
         });
       },
       volcano: function () {
-        s += '<rect x="20" y="16" width="122" height="44" rx="4" fill="var(--sage-soft)" fill-opacity="0.10"/>';
-        s += '<rect x="218" y="16" width="122" height="44" rx="4" fill="var(--accent)" fill-opacity="0.11"/>';
+        s += '<rect x="20" y="16" width="122" height="44" rx="4" fill="var(--s-sage)" fill-opacity="0.12"/>';
+        s += '<rect x="218" y="16" width="122" height="44" rx="4" fill="var(--s-rose)" fill-opacity="0.14"/>';
         s += '<line x1="20" y1="126" x2="340" y2="126" stroke="var(--border-strong)"/>';
         s += '<line x1="180" y1="16" x2="180" y2="126" stroke="var(--border)"/>';
-        s += '<line x1="20" y1="60" x2="340" y2="60" stroke="var(--accent)" stroke-opacity="0.55" stroke-dasharray="4 4"/>';
+        s += '<line x1="20" y1="60" x2="340" y2="60" stroke="var(--s-rose)" stroke-opacity="0.58" stroke-dasharray="4 4"/>';
         s += '<text x="24" y="29">DOWN (WT1)</text><text x="262" y="29">UP (NPHS2)</text>';
         s += '<text x="150" y="142">log2 Fold Change</text>';
         for (i = 0; i < 64; i++) {
           var cx = 24 + (i / 63) * 312;
           var distMid = Math.abs(cx - 180) / 160;
           var cy = 122 - Math.pow(distMid, 1.45) * 76 - hash(i * 9) * 26;
-          var col = cx > 212 && cy < 70 ? "var(--accent)" : (cx < 148 && cy < 70 ? "var(--sage-soft)" : "var(--text-muted)");
-          s += '<circle class="tw" cx="' + cx.toFixed(1) + '" cy="' + cy.toFixed(1) + '" r="' + (col === "var(--text-muted)" ? 2.1 : 3.1) + '" fill="' + col + '"' + dl(i) + '/>';
+          var col = cx > 212 && cy < 70 ? "var(--s-rose)" : (cx < 148 && cy < 70 ? "var(--s-sage)" : "var(--text-secondary)");
+          s += '<circle class="tw" cx="' + cx.toFixed(1) + '" cy="' + cy.toFixed(1) + '" r="' + (col === "var(--text-secondary)" ? 2.1 : 3.1) + '" fill="' + col + '"' + dl(i) + '/>';
         }
       },
       scaling: function () {
         var bars = [[44, 34, "10S"], [118, 56, "20S"], [192, 82, "30S"], [266, 98, "40S"]];
         s += '<line x1="24" y1="126" x2="336" y2="126" stroke="var(--border-strong)"/>';
         s += '<text x="24" y="24">Illustrative runtime scaling</text>';
-        s += '<rect x="220" y="16" width="8" height="8" rx="2" fill="var(--periwinkle-soft)"/><text x="232" y="23">Base</text>';
-        s += '<rect x="278" y="16" width="8" height="8" rx="2" fill="var(--accent)"/><text x="290" y="23">Scaled</text>';
+        s += '<rect x="220" y="16" width="8" height="8" rx="2" fill="var(--s-mauve)"/><text x="232" y="23">Base</text>';
+        s += '<rect x="278" y="16" width="8" height="8" rx="2" fill="var(--s-rose)"/><text x="290" y="23">Scaled</text>';
         bars.forEach(function (b) {
-          s += '<rect x="' + b[0] + '" y="' + (126 - b[1]) + '" width="22" height="' + b[1] + '" rx="4" fill="var(--periwinkle-soft)" fill-opacity="0.78"/>';
+          s += '<rect x="' + b[0] + '" y="' + (126 - b[1]) + '" width="22" height="' + b[1] + '" rx="4" fill="var(--s-mauve)" fill-opacity="0.78"/>';
           var h2 = b[1] * 0.52;
-          s += '<rect x="' + (b[0] + 26) + '" y="' + (126 - h2) + '" width="22" height="' + h2.toFixed(1) + '" rx="4" fill="var(--accent)" fill-opacity="0.88"/>';
+          s += '<rect x="' + (b[0] + 26) + '" y="' + (126 - h2) + '" width="22" height="' + h2.toFixed(1) + '" rx="4" fill="var(--s-rose)" fill-opacity="0.9"/>';
           s += '<text x="' + (b[0] + 14) + '" y="140">' + b[2] + "</text>";
         });
       },
       dag: function () {
         var pts = [
-          [44, 72, "QC", "var(--accent)"],
-          [138, 38, "STAR", "var(--sage-soft)"],
-          [138, 106, "GATK", "var(--periwinkle-soft)"],
-          [232, 72, "DESeq2", "var(--accent)"],
-          [318, 72, "MultiQC", "var(--peach-soft)"]
+          [44, 72, "QC", "var(--s-rose)"],
+          [138, 38, "STAR", "var(--s-sage)"],
+          [138, 106, "GATK", "var(--s-mauve)"],
+          [232, 72, "DESeq2", "var(--s-rose)"],
+          [318, 72, "MultiQC", "var(--s-apricot)"]
         ];
         [[0,1],[0,2],[1,3],[2,3],[3,4]].forEach(function (e) {
           var a = pts[e[0]], b = pts[e[1]], mx = (a[0] + b[0]) / 2;
@@ -1432,7 +1432,7 @@
         });
       },
       chromatin: function () {
-        var tracks = [["RNA-Seq", "var(--accent)"], ["ATAC-Seq", "var(--sage-soft)"], ["H3K27ac", "var(--periwinkle-soft)"]];
+        var tracks = [["RNA-Seq", "var(--s-rose)"], ["ATAC-Seq", "var(--s-sage)"], ["H3K27ac", "var(--s-mauve)"]];
         tracks.forEach(function (tr, idx) {
           var y0 = 42 + idx * 36;
           s += '<text x="16" y="' + (y0 - 4) + '">' + tr[0] + "</text>";
@@ -1440,20 +1440,20 @@
           for (j = 0; j < 4; j++) {
             var px = 82 + j * 64 + hash(idx + j) * 18;
             var ph = 12 + hash(idx * 5 + j) * 16;
-            s += '<path d="M' + px.toFixed(1) + ' ' + y0 + ' Q' + (px + 14).toFixed(1) + ' ' + (y0 - ph).toFixed(1) + ' ' + (px + 28).toFixed(1) + ' ' + y0 + ' Z" fill="' + tr[1] + '" fill-opacity="0.72"/>';
+            s += '<path d="M' + px.toFixed(1) + ' ' + y0 + ' Q' + (px + 14).toFixed(1) + ' ' + (y0 - ph).toFixed(1) + ' ' + (px + 28).toFixed(1) + ' ' + y0 + ' Z" fill="' + tr[1] + '" fill-opacity="0.76"/>';
           }
         });
         s += '<text x="244" y="138">50–60 multi-omics cohorts</text>';
       },
       embryo: function () {
         for (i = 1; i <= 5; i++) {
-          s += '<ellipse cx="180" cy="74" rx="' + (i * 25) + '" ry="' + (i * 11) + '" fill="none" stroke="' + (i === 2 ? "var(--accent)" : "var(--peach-soft)") + '" stroke-opacity="' + (0.9 - i * 0.14) + '" stroke-width="1.6"/>';
+          s += '<ellipse cx="180" cy="74" rx="' + (i * 25) + '" ry="' + (i * 11) + '" fill="none" stroke="' + (i === 2 ? "var(--s-rose)" : "var(--s-apricot)") + '" stroke-opacity="' + (0.92 - i * 0.14) + '" stroke-width="1.6"/>';
         }
         for (j = -2; j <= 2; j++) {
           if (j === 0) continue;
-          s += '<circle cx="' + (180 + j * 22) + '" cy="74" r="4.5" fill="var(--sage-soft)" fill-opacity="0.72"/>';
+          s += '<circle cx="' + (180 + j * 22) + '" cy="74" r="4.5" fill="var(--s-sage)" fill-opacity="0.76"/>';
         }
-        s += '<circle class="tw" cx="180" cy="74" r="9.5" fill="var(--accent)" fill-opacity="0.88"/>';
+        s += '<circle class="tw" cx="180" cy="74" r="9.5" fill="var(--s-rose)" fill-opacity="0.9"/>';
         s += '<text x="20" y="24">HH Stage 4 → 18</text><text x="242" y="138">Somite Differentiation</text>';
       }
     };
@@ -1601,6 +1601,16 @@
   var totalToolsCount = skillKeys.reduce(function (acc, k) { return acc + SKILLS[k].length; }, 0);
   var currentCat = "all";
 
+  var SKILL_ICONS = {
+    "Clinical Oncology & Variants": '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>',
+    "Single-Cell, Spatial & Bulk": '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="9" cy="9" r="3"/><circle cx="17" cy="14" r="3"/><circle cx="8" cy="17" r="2"/><path d="M11.6 10.6l2.8 1.8"/></svg>',
+    "Epigenomics, ONT & Micro": '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 18c4-12 12-12 16 0M4 6c4 12 12 12 16 0"/></svg>',
+    "ML, Stats & Visualization": '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg>',
+    "QC, Databases & De Novo": '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/></svg>',
+    "Workflows, Code, HPC & Cloud": '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8 9l-4 3 4 3M16 9l4 3-4 3M13.5 7l-3 10"/></svg>'
+  };
+  var SKILL_TINTS = ["sc-blush", "sc-peach", "sc-cream", "", "", "sc-peach"];
+
   function renderSkillCategory(cat) {
     currentCat = cat;
     if (tabsEl) {
@@ -1608,18 +1618,21 @@
     }
     if (!skpEl) return;
     if (cat === "all") {
+      skpEl.classList.remove("is-single");
       if (skillStatus) skillStatus.textContent = "Showing all " + totalToolsCount + " skills across " + skillKeys.length + " domains";
       skpEl.setAttribute("aria-label", "All skill domains");
-      skpEl.innerHTML = skillKeys.map(function (k) {
-        return '<div class="skill-domain-row">' +
-          '<div class="skill-domain-label"><strong>' + esc(k) + '</strong><span class="mono">' + SKILLS[k].length + "</span></div>" +
+      skpEl.innerHTML = skillKeys.map(function (k, idx) {
+        return '<div class="skill-card skill-domain-row ' + SKILL_TINTS[idx % SKILL_TINTS.length] + '">' +
+          '<div class="skill-card-head"><div class="skill-title-wrap"><span class="skill-icon">' + (SKILL_ICONS[k] || "") + "</span><strong>" + esc(k) + '</strong></div><span class="mono skill-count">' + SKILLS[k].length + "</span></div>" +
           '<div class="skill-chips">' + SKILLS[k].map(function (t) { return '<span class="chip">' + esc(t) + "</span>"; }).join("") + "</div></div>";
       }).join("");
       return;
     }
+    skpEl.classList.add("is-single");
     if (skillStatus) skillStatus.textContent = "Showing " + SKILLS[cat].length + " skills in " + cat;
     skpEl.setAttribute("aria-label", cat);
-    skpEl.innerHTML = '<div class="skill-chips is-flat">' + SKILLS[cat].map(function (t) { return '<span class="chip">' + esc(t) + "</span>"; }).join("") + "</div>";
+    skpEl.innerHTML = '<div class="skill-card"><div class="skill-card-head"><div class="skill-title-wrap"><span class="skill-icon">' + (SKILL_ICONS[cat] || "") + "</span><strong>" + esc(cat) + '</strong></div><span class="mono skill-count">' + SKILLS[cat].length + "</span></div>" +
+      '<div class="skill-chips">' + SKILLS[cat].map(function (t) { return '<span class="chip">' + esc(t) + "</span>"; }).join("") + "</div></div>";
   }
 
   function renderSkillSearch(q) {
@@ -1701,7 +1714,7 @@
     { label: "Jump to Technical Toolkit (" + totalToolsCount + " Skills)", cat: "Section", run: function () { location.hash = "#skills"; } },
     { label: "Jump to Education & IIT Kanpur Award", cat: "Section", run: function () { location.hash = "#education"; } },
     { label: "Jump to Contact", cat: "Section", run: function () { location.hash = "#contact"; } },
-    { label: "Toggle Silk Ivory / Midnight Wisteria Theme", cat: "Action", run: function () { if (themeBtn) themeBtn.click(); } },
+    { label: "Toggle Peach & Blush Light / Dark Theme", cat: "Action", run: function () { if (themeBtn) themeBtn.click(); } },
     { label: "Copy Email (subhashreesahu975@gmail.com)", cat: "Action", run: function () { copyText("subhashreesahu975@gmail.com", "Copied email: subhashreesahu975@gmail.com"); } },
     { label: "Copy Phone (+91 6370864730)", cat: "Action", run: function () { copyText("+91 6370864730", "Copied phone: +91 6370864730"); } },
     { label: "Download Resume (Sahu_Subhashree_Resume.pdf)", cat: "Document", run: function () { var a = document.createElement("a"); a.href = "Sahu_Subhashree_Resume.pdf"; a.download = ""; a.click(); } },
@@ -1852,7 +1865,7 @@
           entry.target.classList.add("in");
         });
       }, { threshold: 0.08 });
-      $$("section h2, .sub, .ledger-row, .teach-card, .focus-cell, .edu-row, .award-strip, .meta-extra-card, .field-note-card, .brief-card").forEach(function (el) {
+      $$("section h2, .sub, .tl-item, .teach-card, .skill-card, .pillar, .edu-card, .award-card, .meta-extra-card, .field-note-card, .brief-card").forEach(function (el) {
         el.classList.add("reveal");
         revObs.observe(el);
       });

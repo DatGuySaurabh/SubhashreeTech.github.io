@@ -1,25 +1,19 @@
-# Subhashree Sahu — Portfolio
+# Subhashree Sahu — Peach & Blush Computational Biology Portfolio
 
 Personal portfolio for **Subhashree Sahu**, Computational Biologist with 3+ years (3 years 3 months) across clinical oncology genomics (**4baseCare**, Bengaluru), single-cell & spatial transcriptomics (`10x Chromium/Visium`, `Seurat`, `Scanpy`, `Harmony`), bulk RNA-seq (`DESeq2`, `edgeR`, `limma`), `WGS/WES/cfDNA` variant calling, `ATAC-seq`, `ONT` long-read analysis, and reproducible `Nextflow`/`Docker`/`AWS` pipelines.
 
-## Aesthetic & Architecture
+## Design System & Architecture
 
-Zero-build static portfolio engineered as an editorial **omics studio** with **Silk Ivory** (light) and **Midnight Wisteria** (dark) pastel palettes:
+Zero-build static portfolio engineered for GitHub Pages (`https://datguysaurabh.github.io/SubhashreeTech.github.io/`) combining **Peach & Blush Pastel**, **Swiss Minimalism**, **Scientific Editorial** pacing, and **shadcn/ui** component grammar:
 
-- `index.html` — Semantic HTML5 document with `Fraunces` + `Plus Jakarta Sans` + `JetBrains Mono` typography, structured JSON-LD metadata, and anti-FOUC OS-aware theme bootstrap.
-- `styles.css` — Centralized pastel CSS tokens (WCAG AA/AAA), edge-to-edge editorial header, subtle archival grain texture, arched portrait frame (`1472×1408`), horizontal case-study cards, open career ledger, full-visibility toolkit matrix, and reduced-motion safeguards.
-- `app.js` — Three linked interactive visualizations & data views:
-  - **Map 01 — Single-Cell Manifold & Feature Map**: `UMAP`/`t-SNE`/`PCA`/`Trajectory`, `Harmony` batch-correction toggle, `Clusters`/`Batch`/marker-gene feature overlays (`CD3E`, `NPHS2`, `KRT14`, `CD68`, `COL1A1`), zoom & drag pan, contour hulls, auto-tour, and click-to-pin cell inspector.
-  - **Map B — Linked Expression Workbench**: `Volcano`, `Violin`, `PCA Elbow & Scaling`, and `Heatmap` cross-filtered bidirectionally with Map 01.
-  - **Map 02 — India Research & Teaching Journey Map**: 10 factual stops (`Rourkela`, `Sambalpur`, `Gaya`, `Kalyani`, `PdxNucleus / West Bengal`, `Kolkata`, `Bhubaneswar`, `Kanpur`, `Pune / MH`, `Bengaluru`), category filters, `Full India` / `East Hub` zoom, animated route arcs, and `Play Route` tour.
-  - **10 Interactive Case Studies** with clickable stage DAGs, **categorized multi-omics skill matrix**, and `⌘K` command palette.
-- `assets/` — Theme-matched pastel cellular art (`og-pastel-cover.jpg`, `og-pastel-dark.jpg`, `cell-art.jpg`, `cell-art-dark.jpg`, `favicon.svg`, PNG icons).
-
-## Links
-
-- **GitHub**: https://github.com/SubhashreeTech
-- **LinkedIn**: https://www.linkedin.com/in/subhashree-sahu-9a93b8244/
-- **Email**: subhashreesahu975@gmail.com
+- **Light Tokens**: `#FFF9F6`, `#FCEEE9`, `#FFFFFF`, `#E9A99B`, `#F3C6B8`, `#F5DCE0`, `#F8E1D7`, `#F7EBDD`, `#34302F`, `#77706E`, `#EDE1DC`.
+- **Dark Tokens**: `#211D1D`, `#2B2425`, `#332A2B`, `#E9A99B`, `#DFAEAE`, `#F8EFEB`, `#BBAEAA`, `#493B3B`.
+- **Typography**: `Plus Jakarta Sans` (headings), `Inter` (body), `IBM Plex Mono` (technical metadata).
+- `index.html` — Semantic HTML5 document, anti-FOUC OS-aware theme bootstrap, and JSON-LD structured data.
+- `styles.css` — Centralized design tokens, responsive Bento Grid & vertical career timeline, thin borders, `10px–16px` radii, and `prefers-reduced-motion` support.
+- `app.js` — Linked **Single-Cell Explorer** (`UMAP`/`t-SNE`/`PCA`/`Trajectory`, `Harmony`, feature gene overlays, zoom/pan, contours, tour, cell inspector) + **Expression Workbench** (`Volcano`, `Violin`, `Scaling`, `Heatmap`), reference-traced **India Research Journey Map** (10 stops across separated `Experience`, `Teaching`, `Education`, and `Honors` tracks), **10 interactive case studies**, **120-tool 6-domain Bento skill matrix**, and `⌘K` command palette.
+- `404.html` & `site.webmanifest` — Relative-path GitHub Pages project-site compatibility.
+- `assets/` — Fine-line DNA hero illustrations (`hero-dna-light.jpg`, `hero-dna-dark.jpg`), theme-aware India state border overlays (`india-states-light.png`, `india-states-dark.png`), `favicon.svg`, and PNG icons.
 
 ## Local Preview
 
