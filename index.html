@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <meta id="theme-color-meta" name="theme-color" content="#FBF8F6">
+  <meta id="theme-color-meta" name="theme-color" content="#FAF7F2">
 
   <title>Subhashree Sahu — Computational Biologist &amp; Clinical Genomics</title>
   <meta name="description" content="Portfolio of Subhashree Sahu, Computational Biologist with 3+ years across clinical oncology genomics (4baseCare), WGS/WES/cfDNA variant calling, 10x Genomics scRNA-seq, spatial transcriptomics, bulk RNA-seq, ATAC-seq, ONT, and Nextflow pipelines.">
@@ -14,23 +14,23 @@
   <meta property="og:title" content="Subhashree Sahu — Computational Biologist &amp; Clinical Genomics">
   <meta property="og:description" content="3+ years across clinical oncology, single-cell &amp; spatial transcriptomics, WGS/WES/cfDNA variant calling, ATAC-seq, ONT, and Nextflow.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="assets/hero-dna-light.jpg">
+  <meta property="og:image" content="assets/og-pastel-cover.jpg">
   <meta property="og:image:width" content="1344">
   <meta property="og:image:height" content="756">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Subhashree Sahu — Computational Biologist &amp; Clinical Genomics">
   <meta name="twitter:description" content="Clinical Genomics, scRNA-seq, Spatial Transcriptomics, Bulk RNA-seq, ATAC-seq, ONT &amp; Nextflow.">
-  <meta name="twitter:image" content="assets/hero-dna-light.jpg">
+  <meta name="twitter:image" content="assets/og-pastel-cover.jpg">
 
   <!-- Icons & Manifest -->
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="manifest" href="site.webmanifest">
 
-  <!-- Typography: Plus Jakarta Sans + Inter + IBM Plex Mono -->
+  <!-- Typography: Fraunces + Plus Jakarta Sans + JetBrains Mono (from commit 029bae6) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..500&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <!-- Anti-FOUC Theme Bootstrap -->
   <script>
@@ -44,7 +44,7 @@
         doc.setAttribute("data-theme", t);
         doc.style.colorScheme = t;
         var meta = document.getElementById("theme-color-meta");
-        if (meta) meta.setAttribute("content", t === "dark" ? "#1E191B" : "#FBF8F6");
+        if (meta) meta.setAttribute("content", t === "dark" ? "#14121D" : "#FAF7F2");
       } catch (e) {}
     })();
   </script>
@@ -130,7 +130,7 @@
           <kbd>⌘K</kbd>
         </button>
 
-        <button class="ui-btn theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark theme" title="Toggle Light / Dark theme" aria-pressed="false">
+        <button class="ui-btn theme-toggle" id="theme-toggle" type="button" aria-label="Switch to Midnight Wisteria dark theme" title="Toggle Silk Ivory / Midnight Wisteria theme" aria-pressed="false">
           <svg class="icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="12" r="4"/>
             <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
@@ -149,11 +149,11 @@
   </header>
 
   <main id="main">
-    <!-- SECTION 1: HERO (PASTEL FUSION GRADIENT + MOLECULAR DNA VISUAL) -->
+    <!-- SECTION 1: HERO (SILK IVORY / MIDNIGHT WISTERIA THEME + 029BAE6 ARTWORK) -->
     <section class="hero" id="top">
       <div class="hero-art" aria-hidden="true">
-        <img class="art-light" src="assets/hero-dna-light.jpg" alt="" width="1344" height="756" decoding="async" fetchpriority="high">
-        <img class="art-dark" src="assets/hero-dna-dark.jpg" alt="" width="1344" height="756" decoding="async" fetchpriority="high">
+        <img class="art-light" src="assets/og-pastel-cover.jpg" alt="" width="1344" height="756" decoding="async" fetchpriority="high">
+        <img class="art-dark" src="assets/og-pastel-dark.jpg" alt="" width="1344" height="756" decoding="async" fetchpriority="high">
       </div>
 
       <div class="wrap hero-grid">
@@ -730,8 +730,9 @@
 
         <div class="edu-side">
           <div class="ui-card award-card tint-butter">
-            <div class="award-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+            <div class="award-art-thumb" aria-hidden="true">
+              <img class="art-light" src="assets/cell-art.jpg" alt="" width="1024" height="1024" loading="lazy" decoding="async">
+              <img class="art-dark" src="assets/cell-art-dark.jpg" alt="" width="1024" height="1024" loading="lazy" decoding="async">
             </div>
             <div>
               <span class="mono award-badge">ACHIEVEMENT · ELITE CERTIFICATE</span>

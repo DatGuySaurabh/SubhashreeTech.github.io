@@ -363,18 +363,18 @@
     var isDark = root.getAttribute("data-theme") === "dark";
     P = {
       dark: isDark,
-      bg: cs.getPropertyValue("--bg").trim() || (isDark ? "#1E191B" : "#FBF8F6"),
-      surface: cs.getPropertyValue("--surface").trim() || (isDark ? "#2A2326" : "#FFFFFF"),
-      elevated: cs.getPropertyValue("--bg-secondary").trim() || (isDark ? "#241E21" : "#F4EEEC"),
-      text: cs.getPropertyValue("--text").trim() || (isDark ? "#ECE4E4" : "#2B2627"),
-      textSecondary: cs.getPropertyValue("--text-sec-strong").trim() || (isDark ? "#C4B7BA" : "#595050"),
-      textMuted: cs.getPropertyValue("--text-secondary").trim() || (isDark ? "#A99B9E" : "#746969"),
-      accent: cs.getPropertyValue("--s-rose").trim() || (isDark ? "#D8A8B2" : "#9E5E6B"),
-      sage: cs.getPropertyValue("--s-sage").trim() || (isDark ? "#9AB0A6" : "#6C8077"),
-      periwinkle: cs.getPropertyValue("--s-berry").trim() || (isDark ? "#9DA9B8" : "#707987"),
-      peach: cs.getPropertyValue("--s-apricot").trim() || (isDark ? "#CFA99C" : "#AD8072"),
-      mauve: cs.getPropertyValue("--s-mauve").trim() || (isDark ? "#B8A3AF" : "#836E7A"),
-      border: cs.getPropertyValue("--border").trim() || (isDark ? "#3E3337" : "#E8DFDD")
+      bg: cs.getPropertyValue("--bg").trim() || (isDark ? "#14121D" : "#FAF7F2"),
+      surface: cs.getPropertyValue("--surface").trim() || (isDark ? "#1B1827" : "#FFFFFF"),
+      elevated: cs.getPropertyValue("--surface-elevated").trim() || (isDark ? "#231F32" : "#F5EFF8"),
+      text: cs.getPropertyValue("--text").trim() || (isDark ? "#F6F2FA" : "#1F1D2B"),
+      textSecondary: cs.getPropertyValue("--text-secondary").trim() || (isDark ? "#C0B9D1" : "#534E67"),
+      textMuted: cs.getPropertyValue("--text-muted").trim() || (isDark ? "#928AA6" : "#76708B"),
+      accent: cs.getPropertyValue("--accent").trim() || (isDark ? "#E9A6BA" : "#9A556B"),
+      sage: cs.getPropertyValue("--sage-soft").trim() || (isDark ? "#9EDAC0" : "#6DA07A"),
+      periwinkle: cs.getPropertyValue("--periwinkle-soft").trim() || (isDark ? "#B4BDF8" : "#7E8CE0"),
+      peach: cs.getPropertyValue("--peach-soft").trim() || (isDark ? "#F5C0A2" : "#E29578"),
+      mauve: cs.getPropertyValue("--mauve-soft").trim() || (isDark ? "#CBB8EA" : "#A589C1"),
+      border: cs.getPropertyValue("--border").trim() || (isDark ? "#2F2941" : "#E5DDEA")
     };
   }
 
@@ -382,12 +382,12 @@
   function applyTheme(t) {
     root.setAttribute("data-theme", t);
     root.style.colorScheme = t;
-    if (themeColorMeta) themeColorMeta.setAttribute("content", t === "dark" ? "#1E191B" : "#FBF8F6");
+    if (themeColorMeta) themeColorMeta.setAttribute("content", t === "dark" ? "#14121D" : "#FAF7F2");
     if (themeLabel) themeLabel.textContent = t === "dark" ? "Light" : "Dark";
     if (themeBtn) {
       themeBtn.setAttribute("aria-pressed", String(t === "dark"));
-      themeBtn.setAttribute("aria-label", t === "dark" ? "Switch to light theme" : "Switch to dark theme");
-      themeBtn.setAttribute("title", t === "dark" ? "Switch to Light Mode" : "Switch to Dark Mode");
+      themeBtn.setAttribute("aria-label", t === "dark" ? "Switch to Silk Ivory pastel light theme" : "Switch to Midnight Wisteria pastel dark theme");
+      themeBtn.setAttribute("title", t === "dark" ? "Switch to Silk Ivory (Light)" : "Switch to Midnight Wisteria (Dark)");
     }
     readPalette();
     onThemeCallbacks.forEach(function (fn) { fn(); });
@@ -407,7 +407,7 @@
       var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
       applyTheme(next);
       try { localStorage.setItem(THEME_KEY, next); } catch (e) {}
-      showToast(next === "light" ? "Quiet Blush light theme active" : "Quiet Blush dark theme active");
+      showToast(next === "light" ? "Silk Ivory pastel theme active" : "Midnight Wisteria pastel theme active");
     });
   }
 
@@ -496,7 +496,7 @@
       return [parseInt(s.slice(0, 2), 16), parseInt(s.slice(2, 4), 16), parseInt(s.slice(4, 6), 16)];
     }
     function exprColor(v) {
-      var lo = hexToRgb(P.dark ? "#3A3034" : "#EAE2E0");
+      var lo = hexToRgb(P.dark ? "#352F4A" : "#E5DDEA");
       var hi = hexToRgb(P.accent);
       var t = Math.max(0, Math.min(1, v));
       var r = Math.round(lo[0] + (hi[0] - lo[0]) * t);
@@ -1715,7 +1715,7 @@
     { label: "Jump to Technical Toolkit (" + totalToolsCount + " Skills)", cat: "Section", run: function () { location.hash = "#skills"; } },
     { label: "Jump to Education & IIT Kanpur Award", cat: "Section", run: function () { location.hash = "#education"; } },
     { label: "Jump to Contact", cat: "Section", run: function () { location.hash = "#contact"; } },
-    { label: "Toggle Light / Dark Theme", cat: "Action", run: function () { if (themeBtn) themeBtn.click(); } },
+    { label: "Toggle Silk Ivory / Midnight Wisteria Theme", cat: "Action", run: function () { if (themeBtn) themeBtn.click(); } },
     { label: "Copy Email (subhashreesahu975@gmail.com)", cat: "Action", run: function () { copyText("subhashreesahu975@gmail.com", "Copied email: subhashreesahu975@gmail.com"); } },
     { label: "Copy Phone (+91 6370864730)", cat: "Action", run: function () { copyText("+91 6370864730", "Copied phone: +91 6370864730"); } },
     { label: "Download Resume (Sahu_Subhashree_Resume.pdf)", cat: "Document", run: function () { var a = document.createElement("a"); a.href = "Sahu_Subhashree_Resume.pdf"; a.download = ""; a.click(); } },
