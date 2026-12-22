@@ -1138,43 +1138,44 @@
   }
 
   /* --------------------------------------------------------------------------
-   * MAP 02: INTERACTIVE INDIA RESEARCH & TEACHING JOURNEY MAP
+   * MAP 02: EXACT TRACED INDIA MAP (EXPERIENCE / TEACHING / EDUCATION / HONORS)
    * ------------------------------------------------------------------------*/
   var indiaSvg = $("#india-map-svg");
   if (indiaSvg) {
-    var INDIA_PATH = "M 120.3,32.3 L 131.6,35.2 L 148.0,46.7 L 161.9,52.4 L 170.8,62.6 L 180.9,70.3 L 175.2,88.1 L 173.3,103.4 L 187.2,111.0 L 200.4,120.6 L 189.7,130.2 L 189.1,139.1 L 206.1,148.0 L 228.8,155.0 L 250.3,161.4 L 269.2,166.5 L 288.8,168.4 L 290.7,158.2 L 291.3,149.3 L 300.2,148.6 L 301.4,158.8 L 312.8,162.6 L 334.9,163.9 L 342.5,160.1 L 350.0,151.2 L 366.4,142.3 L 387.9,134.0 L 404.3,140.3 L 407.5,150.5 L 391.7,162.0 L 379.1,176.0 L 372.8,192.6 L 357.0,202.8 L 353.8,223.8 L 343.7,219.4 L 341.8,202.2 L 331.7,211.7 L 329.8,200.9 L 341.8,192.6 L 332.4,184.3 L 312.8,183.7 L 312.2,170.3 L 300.2,169.0 L 301.4,178.6 L 297.0,189.4 L 300.8,204.1 L 303.3,218.7 L 301.4,229.6 L 284.4,229.6 L 276.8,240.4 L 261.7,254.4 L 246.5,264.0 L 230.1,279.3 L 216.8,294.6 L 200.4,303.5 L 190.3,320.7 L 192.2,337.9 L 185.9,357.6 L 186.5,373.6 L 177.1,387.0 L 157.5,401.9 L 144.9,391.4 L 141.1,377.4 L 129.7,354.5 L 121.5,335.3 L 113.9,314.9 L 104.5,295.8 L 99.4,274.2 L 96.9,251.2 L 95.0,235.9 L 90.0,224.5 L 76.1,232.1 L 66.6,238.5 L 48.9,221.3 L 55.9,213.6 L 40.7,203.4 L 57.1,196.4 L 76.1,190.7 L 67.2,178.6 L 56.5,161.4 L 67.2,148.6 L 90.0,135.2 L 110.8,121.2 L 119.6,101.5 L 119.6,90.0 L 110.8,77.9 L 109.5,63.9 L 105.1,47.3 Z";
+    var INDIA_PATH = "M 113.6,16.8 L 115.9,18.6 L 120.6,18.6 L 122.3,17.4 L 126.4,22.6 L 134.5,30.1 L 136.8,30.1 L 140.9,33.6 L 142.0,37.7 L 144.3,40.0 L 150.1,40.0 L 154.2,45.2 L 161.7,43.5 L 164.1,40.6 L 169.3,38.8 L 175.1,38.8 L 179.7,35.9 L 183.8,39.4 L 187.2,40.0 L 192.5,44.6 L 191.9,48.1 L 189.0,53.9 L 189.0,57.4 L 181.4,63.2 L 180.9,66.7 L 179.1,69.0 L 175.1,68.4 L 172.8,70.7 L 173.3,74.2 L 171.6,76.5 L 171.6,78.8 L 174.5,81.7 L 179.1,82.9 L 178.0,86.4 L 180.9,89.9 L 181.4,92.2 L 179.7,94.5 L 178.0,93.9 L 173.9,98.0 L 171.6,98.0 L 168.7,96.2 L 166.4,99.7 L 169.3,104.3 L 169.3,109.0 L 170.4,111.9 L 172.8,114.2 L 174.5,114.2 L 176.8,115.9 L 177.4,118.3 L 181.4,122.3 L 184.3,121.7 L 190.7,125.2 L 190.7,127.0 L 193.0,129.3 L 197.7,129.9 L 202.3,133.3 L 202.3,134.5 L 201.2,134.5 L 192.5,143.2 L 192.5,144.9 L 190.7,146.7 L 191.3,150.7 L 188.4,157.1 L 192.5,160.6 L 194.8,160.6 L 195.9,159.4 L 199.4,163.5 L 204.1,164.1 L 215.1,173.3 L 218.0,172.8 L 221.4,173.9 L 224.9,176.8 L 229.0,176.2 L 231.3,179.7 L 236.5,180.9 L 239.4,179.1 L 242.9,179.7 L 244.1,178.6 L 249.3,178.0 L 251.6,180.3 L 254.5,180.3 L 255.7,184.3 L 258.0,186.7 L 261.4,187.2 L 264.3,189.6 L 269.6,188.4 L 272.5,191.9 L 279.4,191.9 L 281.7,194.2 L 286.4,194.2 L 289.3,192.5 L 291.6,194.8 L 298.6,194.8 L 300.3,193.6 L 303.2,193.6 L 305.5,191.3 L 305.5,186.1 L 302.6,181.4 L 303.2,174.5 L 304.9,172.2 L 303.8,167.5 L 306.7,167.5 L 310.7,164.6 L 313.0,165.8 L 314.2,167.5 L 314.2,170.4 L 313.0,172.2 L 313.0,175.1 L 314.2,176.2 L 313.6,180.3 L 319.4,185.5 L 322.9,184.3 L 328.7,187.2 L 330.4,185.5 L 332.8,185.5 L 336.8,183.2 L 342.6,185.5 L 344.9,185.5 L 346.7,183.8 L 354.2,183.2 L 355.9,181.4 L 358.3,181.4 L 360.6,179.1 L 360.6,173.9 L 357.1,171.0 L 353.0,170.4 L 352.5,165.2 L 355.4,167.5 L 357.1,167.5 L 360.0,165.2 L 364.6,165.2 L 367.5,162.3 L 366.4,160.0 L 369.9,156.5 L 372.2,156.5 L 374.5,154.2 L 374.5,151.9 L 376.2,149.6 L 379.7,150.1 L 382.6,149.0 L 386.1,145.5 L 387.8,141.4 L 392.5,136.8 L 395.4,139.1 L 403.5,140.9 L 407.0,136.2 L 411.0,133.3 L 412.8,133.3 L 416.8,136.2 L 416.2,138.0 L 420.3,143.8 L 419.1,146.7 L 422.0,149.6 L 424.3,150.7 L 427.2,150.1 L 431.3,151.3 L 430.7,153.6 L 431.9,155.9 L 426.1,162.3 L 426.7,164.6 L 430.7,169.9 L 427.2,169.3 L 424.3,166.4 L 418.0,168.7 L 407.5,179.1 L 407.5,180.3 L 404.6,180.9 L 402.3,183.2 L 404.6,191.3 L 402.3,199.4 L 397.7,204.1 L 397.7,206.4 L 400.0,209.9 L 399.4,212.8 L 397.7,214.5 L 397.7,217.4 L 395.4,219.7 L 394.2,227.2 L 393.0,228.4 L 391.3,227.2 L 389.0,227.8 L 386.1,226.7 L 383.8,229.0 L 383.8,244.1 L 382.0,244.1 L 379.7,246.4 L 382.0,259.1 L 379.7,265.5 L 378.0,264.3 L 375.1,265.5 L 374.5,264.9 L 373.3,252.2 L 370.4,248.1 L 371.6,246.4 L 371.6,243.5 L 369.3,240.6 L 369.3,237.1 L 366.4,234.2 L 362.9,236.5 L 362.9,238.3 L 361.2,240.0 L 361.2,246.4 L 360.0,247.5 L 356.5,245.2 L 354.8,245.8 L 354.8,242.9 L 351.9,237.1 L 353.0,229.6 L 360.0,225.5 L 366.4,217.4 L 365.8,212.2 L 363.5,209.9 L 360.0,209.9 L 358.3,211.6 L 352.5,210.4 L 349.0,210.4 L 346.7,211.6 L 343.2,210.4 L 341.4,212.2 L 330.4,210.4 L 331.6,204.6 L 330.4,203.5 L 330.4,200.6 L 328.1,198.3 L 324.6,199.4 L 318.3,194.2 L 317.1,194.2 L 314.8,197.7 L 311.3,194.2 L 308.4,195.4 L 306.1,197.7 L 305.5,201.2 L 311.9,207.5 L 315.4,207.5 L 318.3,210.4 L 318.3,212.2 L 317.7,213.3 L 314.8,212.8 L 312.5,213.9 L 310.1,216.2 L 310.1,218.6 L 306.7,221.4 L 306.7,223.2 L 310.1,227.2 L 315.4,227.8 L 315.9,233.6 L 313.6,235.9 L 313.6,238.3 L 317.1,241.2 L 317.1,244.1 L 320.6,247.0 L 318.8,249.3 L 320.0,251.6 L 319.4,255.7 L 322.9,264.3 L 321.7,270.1 L 324.1,275.4 L 321.2,275.4 L 320.0,276.5 L 318.3,275.4 L 315.9,276.5 L 313.6,275.4 L 311.9,276.5 L 309.6,275.9 L 307.2,273.6 L 304.3,273.6 L 296.8,275.9 L 292.8,280.0 L 292.2,282.3 L 294.5,285.2 L 294.5,289.3 L 291.6,292.2 L 292.2,295.1 L 285.8,301.4 L 272.5,306.7 L 267.8,310.7 L 261.4,317.1 L 260.9,319.4 L 254.5,327.5 L 246.4,332.2 L 243.5,335.1 L 242.9,339.7 L 239.4,343.2 L 233.6,344.9 L 229.0,349.6 L 230.1,352.5 L 229.6,357.7 L 227.8,357.1 L 224.9,359.4 L 216.2,362.3 L 214.5,360.6 L 212.8,360.6 L 204.6,372.2 L 201.7,369.9 L 198.8,369.9 L 194.2,373.9 L 193.6,376.2 L 190.7,379.1 L 190.7,383.8 L 193.0,390.1 L 191.9,397.7 L 194.8,403.5 L 194.2,407.5 L 195.4,408.7 L 196.5,413.9 L 193.6,419.7 L 191.3,422.0 L 191.9,424.9 L 187.2,429.6 L 186.1,433.6 L 186.1,440.6 L 187.2,442.9 L 187.2,451.6 L 188.4,457.4 L 179.7,457.4 L 176.8,460.3 L 177.4,462.0 L 171.6,469.6 L 171.6,471.3 L 174.5,474.2 L 174.5,475.4 L 168.1,475.4 L 165.8,477.1 L 161.7,477.1 L 158.8,480.6 L 158.3,488.1 L 155.4,488.7 L 149.6,493.3 L 145.5,493.3 L 143.8,491.6 L 141.4,491.6 L 131.0,481.7 L 128.7,477.7 L 128.7,474.2 L 127.5,473.0 L 126.4,466.1 L 124.6,462.6 L 125.8,459.1 L 121.2,452.8 L 120.0,445.2 L 116.5,440.0 L 115.4,435.4 L 107.2,427.2 L 102.0,413.9 L 100.9,402.9 L 98.0,397.1 L 97.4,391.9 L 95.1,389.6 L 95.1,387.8 L 88.1,377.4 L 87.0,372.8 L 83.5,367.5 L 83.5,364.6 L 81.2,360.6 L 80.0,351.3 L 80.6,347.8 L 78.8,343.8 L 78.8,339.1 L 76.5,333.3 L 76.5,330.4 L 74.2,328.1 L 75.4,326.4 L 74.2,324.1 L 75.4,320.0 L 73.6,318.3 L 74.2,312.5 L 71.9,306.7 L 74.2,298.0 L 76.5,295.1 L 74.2,285.8 L 71.9,282.3 L 74.2,280.0 L 74.2,277.1 L 71.3,274.2 L 73.0,271.3 L 70.1,268.4 L 66.7,270.7 L 69.0,274.2 L 67.2,275.9 L 67.8,278.3 L 64.9,281.2 L 64.3,283.5 L 59.7,286.4 L 55.7,287.0 L 53.9,288.7 L 49.9,289.9 L 45.8,289.9 L 44.6,291.0 L 41.7,289.3 L 39.4,289.3 L 31.3,281.7 L 29.0,277.1 L 16.8,264.3 L 16.2,260.3 L 16.8,259.1 L 19.1,259.1 L 21.4,261.4 L 27.2,261.4 L 28.4,260.3 L 30.7,260.3 L 32.5,258.6 L 35.9,258.6 L 40.0,254.5 L 40.0,253.3 L 37.7,251.0 L 35.9,251.0 L 34.2,252.8 L 30.1,252.8 L 28.4,254.5 L 23.2,253.9 L 15.7,249.9 L 9.3,241.7 L 5.2,238.8 L 7.5,233.0 L 12.8,234.2 L 15.1,231.9 L 15.1,228.4 L 22.0,230.1 L 24.9,230.1 L 26.7,229.0 L 30.7,231.9 L 33.6,232.5 L 34.8,232.5 L 37.1,229.6 L 41.7,229.6 L 42.9,228.4 L 46.4,231.9 L 47.5,231.9 L 50.4,229.0 L 51.6,223.2 L 49.9,220.3 L 49.9,217.4 L 47.0,212.8 L 46.4,209.3 L 44.1,207.0 L 41.7,207.0 L 38.3,201.7 L 38.3,198.3 L 40.6,194.8 L 40.6,193.0 L 38.3,190.7 L 35.9,190.7 L 30.7,187.8 L 30.1,182.0 L 38.3,175.1 L 42.9,168.7 L 45.2,167.5 L 48.7,167.5 L 48.7,170.4 L 51.0,172.8 L 56.8,171.6 L 64.9,171.6 L 73.0,162.9 L 73.6,160.0 L 77.1,155.9 L 81.2,155.4 L 84.6,151.9 L 89.9,143.8 L 91.6,137.4 L 95.7,136.8 L 99.7,133.3 L 99.7,129.3 L 105.5,123.5 L 106.1,120.6 L 108.4,118.3 L 108.4,115.9 L 110.1,114.2 L 108.4,108.4 L 109.6,106.1 L 114.8,102.6 L 118.3,102.6 L 120.6,100.3 L 120.6,98.6 L 118.3,96.2 L 112.5,95.1 L 108.4,89.9 L 106.7,89.9 L 102.6,86.4 L 98.6,85.8 L 95.7,83.5 L 96.8,73.6 L 96.2,70.1 L 95.1,69.0 L 95.1,59.1 L 96.2,59.1 L 99.1,55.7 L 100.9,55.7 L 104.3,52.2 L 104.3,51.0 L 90.4,37.1 L 84.6,37.7 L 82.9,31.9 L 92.2,22.6 L 98.6,22.0 L 100.9,19.1 L 105.5,20.3 L 109.6,17.4 L 112.5,18.0 Z";
+    var ISLAND_PATHS = ["M 389.0,395.9 L 391.9,395.9 L 391.3,399.4 L 391.9,403.5 L 390.1,405.2 L 391.3,409.9 L 390.7,413.9 L 394.2,416.8 L 393.0,420.9 L 394.8,424.3 L 391.3,422.6 L 389.0,424.9 L 389.6,429.0 L 388.4,431.3 L 389.6,432.5 L 389.0,434.2 L 390.1,435.4 L 389.6,438.3 L 387.8,440.0 L 388.4,442.3 L 387.8,445.8 L 386.1,445.8 L 384.3,444.6 L 383.8,440.6 L 380.3,437.7 L 382.0,437.1 L 384.3,439.4 L 385.5,439.4 L 389.0,435.9 L 389.0,434.8 L 383.2,429.0 L 381.4,429.6 L 380.9,428.4 L 382.0,427.8 L 383.8,428.4 L 386.1,426.1 L 386.1,424.3 L 384.9,422.6 L 387.2,419.7 L 387.2,413.3 L 386.1,412.2 L 387.2,411.0 L 387.2,408.1 L 386.1,405.8 L 386.7,403.5 L 388.4,401.7 Z", "M 66.1,433.0 L 67.8,433.6 L 67.8,434.8 L 70.1,437.1 L 71.3,437.1 L 73.0,435.4 L 73.0,438.3 L 72.5,439.4 L 70.1,439.4 L 67.2,442.3 L 67.8,444.1 L 64.3,447.0 L 64.3,449.3 L 66.1,451.0 L 63.8,453.3 L 63.2,455.7 L 63.8,458.6 L 60.9,458.6 L 58.0,460.9 L 57.4,459.7 L 58.0,457.4 L 59.1,457.4 L 62.0,454.5 L 64.3,451.6 L 64.3,450.4 L 60.9,446.4 L 59.7,446.4 L 56.8,448.7 L 56.2,446.4 L 57.4,444.1 L 53.9,440.0 L 57.4,436.5 L 57.4,434.2 L 58.6,434.2 L 59.1,435.4 L 56.2,438.3 L 57.4,442.3 L 59.7,444.6 L 63.8,446.4 L 66.1,444.1 L 66.7,440.0 L 68.4,438.3 L 68.4,436.5 L 66.1,434.2 Z", "M 407.0,489.3 L 408.7,491.0 L 411.0,491.6 L 413.9,495.1 L 413.9,498.0 L 415.7,499.7 L 415.1,503.2 L 413.3,503.2 L 410.4,500.3 L 409.9,498.0 L 410.4,495.7 L 406.4,491.0 Z", "M 398.3,477.1 L 399.4,477.1 L 402.9,481.2 L 404.6,481.2 L 407.0,478.8 L 407.0,480.0 L 408.7,481.7 L 408.1,483.5 L 405.2,486.4 L 404.1,485.8 L 403.5,483.5 L 401.2,481.2 L 399.4,480.6 L 399.4,478.8 Z", "M 54.5,422.0 L 55.1,424.9 L 52.2,427.8 L 53.3,430.7 L 52.2,430.7 L 51.0,430.7 L 49.9,429.0 L 53.3,425.5 L 53.3,423.2 Z", "M 394.8,384.9 L 396.5,387.2 L 393.6,390.7 L 393.0,390.7 L 393.0,388.4 L 394.8,386.7 Z", "M 81.7,447.0 L 84.1,448.7 L 82.9,451.0 L 80.6,449.3 L 81.7,447.0 L 84.1,448.7 L 82.9,451.0 L 80.6,449.3 Z"];
+    var ISLAND_DOTS = [[66.5, 478.7, 1.3], [408.1, 475.5, 1.3], [393.3, 466.4, 1.3], [80.6, 461.3, 1.2], [69.2, 487.2, 0.9]];
 
     var STOPS = [
-      { id: "rourkela", city: "Rourkela, Odisha", short: "Rourkela", cat: "education", x: 249.7, y: 221.1, lx: -8, ly: -4, anchor: "end", lat: "22.26°N", lon: "84.85°E", inst: "BSE & CHSE Odisha (Schooling)", time: "2015 — 2017", desc: "Completed Matriculation (80.83%, BSE Odisha, 2015) and Intermediate PCMB (62.5%, CHSE Odisha, 2015–17).", tags: ["Matriculation 80.83%", "PCMB 62.5%", "Odisha"], projIdx: -1 },
-      { id: "sambalpur", city: "Sambalpur, Odisha", short: "Sambalpur", cat: "education", x: 238.7, y: 231.2, lx: -8, ly: 6, anchor: "end", lat: "21.47°N", lon: "83.98°E", inst: "Sambalpur University", time: "2018 — 2021 · 7.99 CGPA", desc: "B.Sc. (Hons) in Zoology (CBZ). Studied each developmental stage of the chick embryo, building strong developmental biology intuition.", tags: ["B.Sc. Zoology Hons", "7.99 CGPA", "Chick Embryology"], projIdx: 9 },
-      { id: "gaya", city: "Gaya, Bihar", short: "Gaya", cat: "education", x: 251.6, y: 188.9, lx: 0, ly: -10, anchor: "middle", lat: "24.79°N", lon: "85.00°E", inst: "Central University of South Bihar", time: "2021 — 2023 · 8.13 CGPA", desc: "M.Sc. in Bioinformatics. Academic project under Dr. Vijay Kumar Singh benchmarking Trimmomatic adapter-trimming speed as input file count scaled.", tags: ["M.Sc. Bioinformatics", "8.13 CGPA", "Trimmomatic"], projIdx: 8 },
-      { id: "kalyani", city: "Kalyani, West Bengal", short: "Kalyani", cat: "research", x: 294.9, y: 212.0, lx: 9, ly: -5, anchor: "start", lat: "22.98°N", lon: "88.43°E", inst: "National Institute of Biomedical Genomics (NIBMG)", time: "09 Jan 2023 — 13 Jun 2023", desc: "Dissertation Trainee under Prof. Arindam Maitra studying Double Negative T cells in OSCC-GB tumours with Seurat, discovering two candidate driver genes which may regulate cancer.", tags: ["OSCC-GB scRNA-seq", "Seurat", "2 Driver Genes"], projIdx: 0 },
-      { id: "westbengal", city: "West Bengal (PdxNucleus)", short: "PdxNucleus", cat: "research", x: 281.2, y: 206.0, lx: -7, ly: -9, anchor: "end", lat: "23.45°N", lon: "87.35°E", inst: "PdxNucleus LLP", time: "04 Dec 2023 — 27 Aug 2026 (2y 9m)", desc: "Three progressive roles—Junior Omics Data Analyst, Bioinformatics Analyst, and Bioinformatics Scientist—delivering 50–60 projects across WGS/WES/cfDNA, 10x scRNA/Visium, bulk/ATAC/miRNA, ONT, and Trinity de novo pipelines.", tags: ["50–60 Projects", "Bioinformatics Scientist", "Nextflow / AWS"], projIdx: 1 },
-      { id: "kolkata", city: "Kolkata, West Bengal", short: "Kolkata", cat: "teaching", x: 294.0, y: 217.2, lx: 9, ly: 10, anchor: "start", lat: "22.57°N", lon: "88.36°E", inst: "NIPER Kolkata & Saroj Gupta Cancer Research Institute", time: "Instructor · Hands-on Workshops", desc: "Delivered hands-on RNA-seq analysis training at both NIPER Kolkata and Saroj Gupta Cancer Research Institute.", tags: ["NIPER Kolkata", "SGCRI", "RNA-seq Instructor"], projIdx: 7 },
-      { id: "bhubaneswar", city: "Bhubaneswar, Odisha", short: "Bhubaneswar", cat: "teaching", x: 261.9, y: 246.1, lx: 9, ly: 6, anchor: "start", lat: "20.30°N", lon: "85.82°E", inst: "ICMR-RMRC Bhubaneswar", time: "Instructor · Hands-on Workshop", desc: "Delivered practical RNA sequencing pipeline training and workflow mentoring at ICMR-RMRC Bhubaneswar.", tags: ["ICMR-RMRC", "Instructor", "RNA-seq"], projIdx: 7 },
-      { id: "kanpur", city: "Kanpur, Uttar Pradesh", short: "Kanpur", cat: "honor", x: 192.6, y: 167.7, lx: -8, ly: -3, anchor: "end", lat: "26.45°N", lon: "80.33°E", inst: "IIT Kanpur · SWAYAM", time: "Elite Certificate", desc: "Completed the SWAYAM course on Human Molecular Genetics conducted by IIT Kanpur and earned the Elite Certificate.", tags: ["SWAYAM", "IIT Kanpur", "Elite Certificate"], projIdx: -1 },
-      { id: "pune", city: "Pune & Maharashtra", short: "Pune / MH", cat: "teaching", x: 110.9, y: 268.8, lx: 9, ly: 4, anchor: "start", lat: "18.52°N", lon: "73.86°E", inst: "India Science Festival 2025 & Krushishastra agri, MH", time: "2025 · Instructor", desc: "Instructor for hands-on RNA-seq analysis training at India Science Festival 2025 (Pune) and Krushishastra agri, MH.", tags: ["ISF 2025", "Krushishastra agri", "Instructor"], projIdx: -1 },
-      { id: "bengaluru", city: "Bengaluru, Karnataka", short: "Bengaluru", cat: "research", x: 158.0, y: 339.5, lx: 9, ly: 4, anchor: "start", lat: "12.97°N", lon: "77.59°E", inst: "4baseCare · Project Management Executive", time: "01 Sep 2026 — Present", desc: "Current role coordinating precision oncology projects, molecular report review, TMB/MSI, somatic variants, and lung (NSCLC, SCLC) & breast cancer biomarkers (EGFR, ALK, ROS1, KRAS, BRAF, MET, RET, HER2/ERBB2, ER, PR).", tags: ["Current Role", "4baseCare", "Precision Oncology"], projIdx: 2 }
+      { id: "rourkela", city: "Rourkela, Odisha", short: "Rourkela", cat: "education", x: 262.0, y: 267.0, lx: 8, ly: -5, anchor: "start", lat: "22.26°N", lon: "84.85°E", inst: "BSE & CHSE Odisha (Schooling)", time: "2015 — 2017", desc: "Completed Matriculation (80.83%, BSE Odisha, 2015) and Intermediate PCMB (62.5%, CHSE Odisha, 2015–17).", tags: ["Matriculation 80.83%", "PCMB 62.5%", "Odisha"], projIdx: -1 },
+      { id: "sambalpur", city: "Sambalpur, Odisha", short: "Sambalpur", cat: "education", x: 252.0, y: 279.0, lx: -8, ly: 5, anchor: "end", lat: "21.47°N", lon: "83.98°E", inst: "Sambalpur University", time: "2018 — 2021 · 7.99 CGPA", desc: "B.Sc. (Hons) in Zoology (CBZ). Studied each developmental stage of the chick embryo, building strong developmental biology intuition.", tags: ["B.Sc. Zoology Hons", "7.99 CGPA", "Chick Embryology"], projIdx: 9 },
+      { id: "gaya", city: "Gaya, Bihar", short: "Gaya", cat: "education", x: 264.0, y: 224.0, lx: 0, ly: -11, anchor: "middle", lat: "24.79°N", lon: "85.00°E", inst: "Central University of South Bihar", time: "2021 — 2023 · 8.13 CGPA", desc: "M.Sc. in Bioinformatics. Academic project under Dr. Vijay Kumar Singh benchmarking Trimmomatic adapter-trimming speed as input file count scaled.", tags: ["M.Sc. Bioinformatics", "8.13 CGPA", "Trimmomatic"], projIdx: 8 },
+      { id: "kalyani", city: "Kalyani, West Bengal", short: "Kalyani", cat: "experience", x: 303.5, y: 245.5, lx: 9, ly: 0, anchor: "start", lat: "22.98°N", lon: "88.43°E", inst: "National Institute of Biomedical Genomics (NIBMG)", time: "09 Jan 2023 — 13 Jun 2023 (5m)", desc: "Dissertation Trainee under Prof. Arindam Maitra studying Double Negative T cells in OSCC-GB tumours with Seurat, discovering two candidate driver genes which may regulate cancer.", tags: ["Dissertation", "OSCC-GB scRNA-seq", "2 Driver Genes"], projIdx: 0 },
+      { id: "westbengal", city: "West Bengal (PdxNucleus LLP)", short: "PdxNucleus", cat: "experience", x: 302.5, y: 232.0, lx: -9, ly: -6, anchor: "end", lat: "23.45°N", lon: "87.35°E", inst: "PdxNucleus LLP · 3 Progressive Roles", time: "04 Dec 2023 — 27 Aug 2026 (2y 9m)", desc: "Junior Omics Data Analyst (16m) → Bioinformatics Analyst (12m) → Bioinformatics Scientist (5m). Delivered 50–60 projects across WGS/WES/cfDNA, 10x scRNA/Visium, bulk/ATAC/miRNA, ONT & Trinity de novo.", tags: ["50–60 Projects", "3 Promotions", "Nextflow / AWS"], projIdx: 1 },
+      { id: "bengaluru", city: "Bengaluru, Karnataka", short: "Bengaluru", cat: "experience", x: 144.5, y: 412.5, lx: 9, ly: 4, anchor: "start", lat: "12.97°N", lon: "77.59°E", inst: "4baseCare · Project Management Executive", time: "01 Sep 2026 — Present", desc: "Current role coordinating precision oncology projects, molecular report review, TMB/MSI, somatic variants, and lung (NSCLC, SCLC) & breast cancer biomarkers (EGFR, ALK, ROS1, KRAS, BRAF, MET, RET, HER2/ERBB2, ER, PR).", tags: ["Current Role", "4baseCare", "Precision Oncology"], projIdx: 2 },
+      { id: "kolkata", city: "Kolkata, West Bengal", short: "Kolkata", cat: "teaching", x: 301.5, y: 255.0, lx: 9, ly: 10, anchor: "start", lat: "22.57°N", lon: "88.36°E", inst: "NIPER Kolkata & Saroj Gupta Cancer Research Institute", time: "Instructor · Hands-on Workshops", desc: "Delivered hands-on RNA-seq analysis training at both NIPER Kolkata and Saroj Gupta Cancer Research Institute.", tags: ["NIPER Kolkata", "SGCRI", "RNA-seq Instructor"], projIdx: 7 },
+      { id: "bhubaneswar", city: "Bhubaneswar, Odisha", short: "Bhubaneswar", cat: "teaching", x: 269.0, y: 294.5, lx: 9, ly: 6, anchor: "start", lat: "20.30°N", lon: "85.82°E", inst: "ICMR-RMRC Bhubaneswar", time: "Instructor · Hands-on Workshop", desc: "Delivered practical RNA sequencing pipeline training and workflow mentoring at ICMR-RMRC Bhubaneswar.", tags: ["ICMR-RMRC", "Instructor", "RNA-seq"], projIdx: 7 },
+      { id: "pune", city: "Pune & Maharashtra", short: "Pune / MH", cat: "teaching", x: 91.0, y: 323.0, lx: 9, ly: 4, anchor: "start", lat: "18.52°N", lon: "73.86°E", inst: "India Science Festival 2025 & Krushishastra agri, MH", time: "2025 · Instructor", desc: "Instructor for hands-on RNA-seq analysis training at India Science Festival 2025 (Pune) and Krushishastra agri, MH.", tags: ["ISF 2025", "Krushishastra agri", "Instructor"], projIdx: -1 },
+      { id: "kanpur", city: "Kanpur, Uttar Pradesh", short: "Kanpur", cat: "honor", x: 186.0, y: 193.0, lx: -9, ly: -3, anchor: "end", lat: "26.45°N", lon: "80.33°E", inst: "IIT Kanpur · SWAYAM", time: "Elite Certificate", desc: "Completed the SWAYAM course on Human Molecular Genetics conducted by IIT Kanpur and earned the Elite Certificate.", tags: ["SWAYAM", "IIT Kanpur", "Elite Certificate"], projIdx: -1 }
+    ];
+
+    var TRACK_PATHS = [
+      { cat: "experience", ids: ["kalyani", "westbengal", "bengaluru"] },
+      { cat: "education", ids: ["rourkela", "sambalpur", "gaya"] },
+      { cat: "teaching", ids: ["kolkata", "bhubaneswar", "pune"] }
     ];
 
     var landEl = $("#india-land");
     if (landEl) landEl.setAttribute("d", INDIA_PATH);
 
-    var gratEl = $("#india-graticule");
-    if (gratEl) {
-      var gHtml = "";
-      [70, 75, 80, 85, 90, 95].forEach(function (lon) {
-        var gx = 18 + ((lon - 66.5) / 32) * 404;
-        gHtml += '<line class="grat-line" x1="' + gx.toFixed(1) + '" y1="22" x2="' + gx.toFixed(1) + '" y2="412"/><text class="grat-lbl" x="' + (gx + 2).toFixed(1) + '" y="34">' + lon + "°E</text>";
-      });
-      [10, 15, 20, 25, 30, 35].forEach(function (lat) {
-        var gy = 18 + ((38.2 - lat) / 31.7) * 404;
-        gHtml += '<line class="grat-line" x1="18" y1="' + gy.toFixed(1) + '" x2="424" y2="' + gy.toFixed(1) + '"/><text class="grat-lbl" x="20" y="' + (gy - 3).toFixed(1) + '">' + lat + "°N</text>";
-      });
-      gratEl.innerHTML = gHtml;
+    var islEl = $("#india-islands");
+    if (islEl) {
+      islEl.innerHTML =
+        ISLAND_PATHS.map(function (pd) { return '<path class="india-island" d="' + pd + '"/>'; }).join("") +
+        ISLAND_DOTS.map(function (pt) { return '<circle class="india-island" cx="' + pt[0] + '" cy="' + pt[1] + '" r="' + pt[2] + '"/>'; }).join("");
     }
 
-    var jActive = 9; // Default focus: Bengaluru / 4baseCare (Current Role)
+    var jActive = 5; // Default focus: Bengaluru / 4baseCare (Current Role)
     var jFilter = "all";
     var jPlayTimer = null;
 
@@ -1184,19 +1185,46 @@
       if (pb) { pb.classList.remove("is-active"); pb.setAttribute("aria-pressed", "false"); pb.textContent = "Play Route"; }
     }
 
+    function pinShape(st, active) {
+      if (st.cat === "teaching") {
+        var r = active ? 7.5 : 6;
+        return '<polygon class="pin-core pin-teaching" points="' + st.x + "," + (st.y - r) + " " + (st.x + r) + "," + st.y + " " + st.x + "," + (st.y + r) + " " + (st.x - r) + "," + st.y + '"/>';
+      }
+      if (st.cat === "education") {
+        var t = active ? 7.5 : 6;
+        return '<polygon class="pin-core pin-education" points="' + st.x + "," + (st.y - t) + " " + (st.x + t * 0.95) + "," + (st.y + t * 0.72) + " " + (st.x - t * 0.95) + "," + (st.y + t * 0.72) + '"/>';
+      }
+      if (st.cat === "honor") {
+        var s = active ? 6.2 : 5;
+        return '<rect class="pin-core pin-honor" x="' + (st.x - s) + '" y="' + (st.y - s) + '" width="' + (s * 2) + '" height="' + (s * 2) + '" rx="2"/>';
+      }
+      return '<circle class="pin-core pin-experience" cx="' + st.x + '" cy="' + st.y + '" r="' + (active ? 6.5 : 5.2) + '"/>';
+    }
+
+    function stopById(id) {
+      for (var k = 0; k < STOPS.length; k++) if (STOPS[k].id === id) return STOPS[k];
+      return null;
+    }
+
     function renderJourney() {
       var routesEl = $("#india-routes");
       var pinsEl = $("#india-pins");
       var stopStrip = $("#jn-stop-strip");
+      var cur = STOPS[jActive];
+
       if (routesEl) {
         var rHtml = "";
-        for (var i = 0; i < STOPS.length - 1; i++) {
-          var a = STOPS[i], b = STOPS[i + 1];
-          var mx = (a.x + b.x) / 2;
-          var my = (a.y + b.y) / 2 - Math.hypot(b.x - a.x, b.y - a.y) * 0.16;
-          var act = (i === jActive || i + 1 === jActive) && (jFilter === "all" || a.cat === jFilter || b.cat === jFilter);
-          rHtml += '<path class="route-arc' + (act ? " is-active" : "") + '" d="M' + a.x + " " + a.y + " Q" + mx.toFixed(1) + " " + my.toFixed(1) + " " + b.x + " " + b.y + '"/>';
-        }
+        TRACK_PATHS.forEach(function (tr) {
+          if (jFilter !== "all" && jFilter !== tr.cat) return;
+          for (var i = 0; i < tr.ids.length - 1; i++) {
+            var a = stopById(tr.ids[i]), b = stopById(tr.ids[i + 1]);
+            if (!a || !b) continue;
+            var mx = (a.x + b.x) / 2;
+            var my = (a.y + b.y) / 2 - Math.hypot(b.x - a.x, b.y - a.y) * 0.14;
+            var act = (cur.cat === tr.cat) && (cur.id === a.id || cur.id === b.id);
+            rHtml += '<path class="route-arc route-' + tr.cat + (act ? " is-active" : "") + '" d="M' + a.x + " " + a.y + " Q" + mx.toFixed(1) + " " + my.toFixed(1) + " " + b.x + " " + b.y + '"/>';
+          }
+        });
         routesEl.innerHTML = rHtml;
       }
 
@@ -1204,14 +1232,13 @@
         pinsEl.innerHTML = STOPS.map(function (st, idx) {
           var dimmed = jFilter !== "all" && st.cat !== jFilter;
           var active = idx === jActive;
-          return '<g class="map-pin' + (active ? " is-active" : "") + (dimmed ? " is-dimmed" : "") + '" tabindex="0" role="button" data-stop="' + idx + '" aria-label="' + esc(st.city + " — " + st.inst) + '">' +
-            '<circle class="pin-pulse" cx="' + st.x + '" cy="' + st.y + '" r="8"/>' +
-            '<circle class="pin-core pin-' + st.cat + '" cx="' + st.x + '" cy="' + st.y + '" r="' + (active ? 6.5 : 5) + '"/>' +
+          return '<g class="map-pin' + (active ? " is-active" : "") + (dimmed ? " is-dimmed" : "") + '" tabindex="0" role="button" data-stop="' + idx + '" aria-label="' + esc(st.cat + ": " + st.city + " — " + st.inst) + '">' +
+            '<circle class="pin-pulse p-' + st.cat + '" cx="' + st.x + '" cy="' + st.y + '" r="8"/>' +
+            pinShape(st, active) +
             '<text x="' + (st.x + st.lx) + '" y="' + (st.y + st.ly) + '" text-anchor="' + st.anchor + '">' + esc(st.short) + "</text></g>";
         }).join("");
       }
 
-      var cur = STOPS[jActive];
       if ($("#journey-coords")) $("#journey-coords").textContent = cur.lat + " · " + cur.lon;
       if ($("#jn-counter")) $("#jn-counter").textContent = "STOP " + String(jActive + 1).padStart(2, "0") + " / " + String(STOPS.length).padStart(2, "0");
       if ($("#jn-badge")) $("#jn-badge").textContent = cur.cat.toUpperCase();
@@ -1231,6 +1258,7 @@
       }
       if (stopStrip) {
         stopStrip.innerHTML = STOPS.map(function (st, idx) {
+          if (jFilter !== "all" && st.cat !== jFilter) return "";
           return '<button type="button" class="stop-chip' + (idx === jActive ? " is-active" : "") + '" data-stop="' + idx + '">' + esc(st.short) + "</button>";
         }).join("");
       }
@@ -1295,8 +1323,8 @@
       });
     }
 
-    var targetVb = [12, 18, 424, 402];
-    var curVb = [12, 18, 424, 402];
+    var targetVb = [0, 10, 440, 498];
+    var curVb = [0, 10, 440, 498];
     var vbAnim = null;
     function setMapView(box, isEast) {
       targetVb = box;
@@ -1316,8 +1344,8 @@
       }
       vbAnim = requestAnimationFrame(tick);
     }
-    if ($("#map-view-all")) $("#map-view-all").addEventListener("click", function () { setMapView([12, 18, 424, 402], false); });
-    if ($("#map-view-east")) $("#map-view-east").addEventListener("click", function () { setMapView([202, 162, 130, 114], true); });
+    if ($("#map-view-all")) $("#map-view-all").addEventListener("click", function () { setMapView([0, 10, 440, 498], false); });
+    if ($("#map-view-east")) $("#map-view-east").addEventListener("click", function () { setMapView([226, 196, 112, 124], true); });
     if ($("#map-play")) {
       $("#map-play").addEventListener("click", function () {
         if (jPlayTimer) { stopJourneyPlay(); return; }
@@ -1669,6 +1697,7 @@
     { label: "Jump to Research & Case Studies", cat: "Section", run: function () { location.hash = "#projects"; } },
     { label: "Jump to Profile & Zoology Bridge", cat: "Section", run: function () { location.hash = "#about"; } },
     { label: "Jump to Experience (4baseCare, PdxNucleus & NIBMG)", cat: "Section", run: function () { location.hash = "#experience"; } },
+    { label: "Jump to Teaching & Outreach (5 Institutes)", cat: "Section", run: function () { location.hash = "#teaching"; } },
     { label: "Jump to Technical Toolkit (" + totalToolsCount + " Skills)", cat: "Section", run: function () { location.hash = "#skills"; } },
     { label: "Jump to Education & IIT Kanpur Award", cat: "Section", run: function () { location.hash = "#education"; } },
     { label: "Jump to Contact", cat: "Section", run: function () { location.hash = "#contact"; } },
@@ -1823,7 +1852,7 @@
           entry.target.classList.add("in");
         });
       }, { threshold: 0.08 });
-      $$("section h2, .sub, .ledger-row, .focus-cell, .edu-row, .award-strip, .ws-block, .field-note-card, .brief-card").forEach(function (el) {
+      $$("section h2, .sub, .ledger-row, .teach-card, .focus-cell, .edu-row, .award-strip, .meta-extra-card, .field-note-card, .brief-card").forEach(function (el) {
         el.classList.add("reveal");
         revObs.observe(el);
       });

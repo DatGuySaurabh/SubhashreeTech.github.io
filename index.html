@@ -116,10 +116,11 @@
       <nav class="site-nav" id="nav" aria-label="Primary navigation">
         <a href="#about">profile</a>
         <a href="#studio">cell map</a>
-        <a href="#journey">journey</a>
-        <a href="#projects">research</a>
-        <a href="#experience">career</a>
-        <a href="#skills">toolkit</a>
+        <a href="#journey">india map</a>
+        <a href="#projects">projects</a>
+        <a href="#experience">experience</a>
+        <a href="#teaching">teaching</a>
+        <a href="#education">education</a>
         <a href="#contact">contact</a>
       </nav>
 
@@ -406,26 +407,30 @@
             <h2>My research &amp; teaching <em>map across India.</em></h2>
           </div>
 
-          <div class="filter-bar" id="journey-filters" role="group" aria-label="Filter journey map pins">
+          <div class="filter-bar" id="journey-filters" role="group" aria-label="Filter journey map pins by track">
             <button class="filter-pill is-active" type="button" data-jcat="all" aria-pressed="true">All <span class="mono">10</span></button>
-            <button class="filter-pill" type="button" data-jcat="education" aria-pressed="false">Education <span class="mono">03</span></button>
-            <button class="filter-pill" type="button" data-jcat="research" aria-pressed="false">Research <span class="mono">03</span></button>
+            <button class="filter-pill" type="button" data-jcat="experience" aria-pressed="false">Experience <span class="mono">03</span></button>
             <button class="filter-pill" type="button" data-jcat="teaching" aria-pressed="false">Teaching <span class="mono">03</span></button>
-            <button class="filter-pill" type="button" data-jcat="honor" aria-pressed="false">Honor <span class="mono">01</span></button>
+            <button class="filter-pill" type="button" data-jcat="education" aria-pressed="false">Education <span class="mono">03</span></button>
+            <button class="filter-pill" type="button" data-jcat="honor" aria-pressed="false">Honors <span class="mono">01</span></button>
           </div>
         </div>
 
         <div class="journey-grid">
           <div class="studio-panel map-plate journey-map-panel">
             <div class="panel-hud mono">
-              <span>INDIA FIELD MAP · 10 STOPS</span>
+              <span>INDIA FIELD MAP · STATE BORDERS · 10 STOPS</span>
               <span id="journey-coords">12.97°N · 77.59°E</span>
             </div>
 
             <div class="india-stage">
-              <svg id="india-map-svg" viewBox="12 18 424 402" role="img" aria-label="Interactive map of India marking Subhashree Sahu's education, dissertation research, teaching workshops, and IIT Kanpur honor.">
-                <g id="india-graticule"></g>
-                <path id="india-land" class="india-land" d=""></path>
+              <svg id="india-map-svg" viewBox="0 10 440 498" role="img" aria-label="Interactive map of India with accurate state borders separating Subhashree Sahu's experience, teaching workshops, education, and IIT Kanpur honor.">
+                <g id="india-land-group">
+                  <path id="india-land" class="india-land" d=""></path>
+                  <g id="india-islands"></g>
+                  <image class="india-states-overlay art-light" href="assets/india-states-light.png" x="0" y="0" width="440" height="513.6" preserveAspectRatio="none"></image>
+                  <image class="india-states-overlay art-dark" href="assets/india-states-dark.png" x="0" y="0" width="440" height="513.6" preserveAspectRatio="none"></image>
+                </g>
                 <g id="india-routes"></g>
                 <g id="india-pins"></g>
               </svg>
@@ -437,17 +442,17 @@
             </div>
 
             <div class="panel-foot mono journey-foot-legend">
-              <span class="leg-dot"><i class="d-edu"></i>Education</span>
-              <span class="leg-dot"><i class="d-res"></i>Research</span>
-              <span class="leg-dot"><i class="d-tch"></i>Teaching</span>
-              <span class="leg-dot"><i class="d-hon"></i>Honor</span>
+              <span class="leg-dot"><i class="glyph-circle"></i>Experience</span>
+              <span class="leg-dot"><i class="glyph-diamond"></i>Teaching</span>
+              <span class="leg-dot"><i class="glyph-triangle"></i>Education</span>
+              <span class="leg-dot"><i class="glyph-square"></i>Honor</span>
             </div>
           </div>
 
           <aside class="field-note-card" id="journey-card" aria-live="polite">
             <div class="field-note-top mono">
               <span id="jn-counter">STOP 10 / 10</span>
-              <span id="jn-badge" class="jn-badge">RESEARCH</span>
+              <span id="jn-badge" class="jn-badge">EXPERIENCE</span>
             </div>
             <h3 id="jn-city">Bengaluru, Karnataka</h3>
             <p class="jn-inst" id="jn-inst">4baseCare · Project Management Executive</p>
@@ -530,24 +535,64 @@
 
           <article class="ledger-row">
             <div class="ledger-when mono">
-              <span class="badge-past">3 ROLES · 2Y 9M</span>
-              <time>04 Dec 2023 — 27 Aug 2026</time>
+              <span class="badge-past">5 MONTHS</span>
+              <time>01 Apr 2026 — 27 Aug 2026</time>
               <span class="ledger-loc">West Bengal</span>
             </div>
             <div class="ledger-role">
               <h3>Bioinformatics Scientist</h3>
               <p class="org">PdxNucleus LLP</p>
               <div class="role-pills mono">
-                <span>Scientist · Apr–Aug 2026</span>
-                <span>Analyst · 2025–26</span>
-                <span>Jr. Analyst · 2023–25</span>
+                <span>Variant Calling</span>
+                <span>scRNA &amp; Spatial</span>
+                <span>Epigenomics</span>
               </div>
             </div>
             <ul class="ledger-bullets">
-              <li>Progressed across <strong>Junior Omics Data Analyst</strong> (Dec 2023–Mar 2025, 16 mo), <strong>Bioinformatics Analyst</strong> (Apr 2025–Mar 2026, 12 mo), and <strong>Bioinformatics Scientist</strong> (Apr–Aug 2026, 5 mo).</li>
-              <li>Analysed and interpreted bulk RNA-seq, scRNA-seq, spatial transcriptomics, microarray, ATAC-seq, ONT, and variant datasets across <strong>50–60 projects</strong>.</li>
-              <li>Delivered end-to-end <strong>WGS, WES, targeted NGS &amp; cfDNA</strong> workflows including BRCA1/BRCA2 &amp; TP53, CNVkit/Control-FREEC/FACETS, TMB, and IGV manual review.</li>
-              <li>Applied <strong>Random Forest &amp; LASSO</strong> regression for biomarker discovery and built automated <strong>Nextflow, Docker, Linux/Bash, Git &amp; AWS (CLI, S3, EC2)</strong> pipelines.</li>
+              <li>Led multi-modal omics analysis across variant calling, single-cell, spatial, bulk RNA-seq, and epigenomic projects.</li>
+              <li>Delivered end-to-end <strong>WGS, WES, targeted NGS &amp; cfDNA</strong> interpretation (BRCA1/BRCA2, TP53, CNVkit, Control-FREEC, FACETS, TMB &amp; IGV).</li>
+            </ul>
+          </article>
+
+          <article class="ledger-row">
+            <div class="ledger-when mono">
+              <span class="badge-past">12 MONTHS</span>
+              <time>01 Apr 2025 — 31 Mar 2026</time>
+              <span class="ledger-loc">West Bengal</span>
+            </div>
+            <div class="ledger-role">
+              <h3>Bioinformatics Analyst</h3>
+              <p class="org">PdxNucleus LLP</p>
+              <div class="role-pills mono">
+                <span>Nextflow / Docker</span>
+                <span>AWS (CLI, S3, EC2)</span>
+                <span>ML Biomarkers</span>
+              </div>
+            </div>
+            <ul class="ledger-bullets">
+              <li>Designed automated, reproducible NGS and long-read (ONT) pipelines using <strong>Linux, Bash, Nextflow, Docker, Git, and AWS</strong>.</li>
+              <li>Applied <strong>Random Forest &amp; LASSO</strong> regression, hypothesis testing, PCA/hierarchical clustering, and batch-effect correction across multi-omics cohorts.</li>
+            </ul>
+          </article>
+
+          <article class="ledger-row">
+            <div class="ledger-when mono">
+              <span class="badge-past">16 MONTHS</span>
+              <time>04 Dec 2023 — 31 Mar 2025</time>
+              <span class="ledger-loc">West Bengal</span>
+            </div>
+            <div class="ledger-role">
+              <h3>Junior Omics Data Analyst</h3>
+              <p class="org">PdxNucleus LLP</p>
+              <div class="role-pills mono">
+                <span>Bulk RNA-seq</span>
+                <span>Microarray</span>
+                <span>ATAC-seq</span>
+              </div>
+            </div>
+            <ul class="ledger-bullets">
+              <li>Analysed bulk RNA-seq, microarray, ATAC-seq, and transcriptomic datasets contributing to <strong>50–60 total projects at PdxNucleus LLP</strong>.</li>
+              <li>Executed FASTQ QC, alignment, quantification, differential expression, and prepared technical documentation, QC summaries, and analytical reports.</li>
             </ul>
           </article>
 
@@ -576,12 +621,53 @@
       </div>
     </section>
 
-    <!-- BAND 6: FULL-VISIBILITY CATEGORIZED TOOLKIT MATRIX -->
+    <!-- BAND 6: DEDICATED TEACHING & OUTREACH SECTION -->
+    <section class="teaching-section" id="teaching">
+      <div class="wrap">
+        <div class="section-head-row">
+          <div>
+            <p class="eyebrow mono">06 · Teaching &amp; Outreach</p>
+            <h2>Hands-on RNA-seq training across <em>5 institutes.</em></h2>
+          </div>
+          <p class="sub">Kept distinct from industry roles and degrees—practical transcriptomics workshops, pipeline mentoring, and science outreach.</p>
+        </div>
+
+        <div class="teaching-grid">
+          <article class="teach-card">
+            <span class="mono teach-tag">INSTRUCTOR · WB</span>
+            <h3>NIPER Kolkata</h3>
+            <p>Hands-on RNA-seq analysis training covering QC, alignment, quantification, and differential expression.</p>
+          </article>
+          <article class="teach-card">
+            <span class="mono teach-tag">INSTRUCTOR · ODISHA</span>
+            <h3>ICMR-RMRC Bhubaneswar</h3>
+            <p>Practical RNA-seq workflow instruction and transcriptomic data interpretation mentoring.</p>
+          </article>
+          <article class="teach-card">
+            <span class="mono teach-tag">INSTRUCTOR · 2025</span>
+            <h3>India Science Festival 2025</h3>
+            <p>Pune · RNA-seq workshop instruction, community engagement, and science outreach.</p>
+          </article>
+          <article class="teach-card">
+            <span class="mono teach-tag">INSTRUCTOR · WB</span>
+            <h3>Saroj Gupta Cancer Research Institute</h3>
+            <p>Hands-on RNA-seq training supporting cancer genomics learners and research workflows.</p>
+          </article>
+          <article class="teach-card">
+            <span class="mono teach-tag">INSTRUCTOR · MH</span>
+            <h3>Krushishastra agri, MH</h3>
+            <p>Hands-on RNA sequencing analysis training tailored for agricultural life-science trainees.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND 7: FULL-VISIBILITY CATEGORIZED TOOLKIT MATRIX -->
     <section class="skills-section" id="skills">
       <div class="wrap">
         <div class="section-head-row">
           <div>
-            <p class="eyebrow mono">06 · Technical Toolkit</p>
+            <p class="eyebrow mono">07 · Technical Toolkit</p>
             <h2>R, Python, Nextflow &amp; <em>multi-omics stack.</em></h2>
           </div>
 
@@ -599,12 +685,12 @@
       </div>
     </section>
 
-    <!-- BAND 7: CREDENTIALS, IIT KANPUR AWARD & TEACHING (BALANCED 2-COLUMN SPLIT) -->
+    <!-- BAND 8: EDUCATION, ACHIEVEMENT, LANGUAGES & INTERESTS (SEPARATED BLOCKS) -->
     <section class="credentials-section" id="education">
       <div class="wrap cred-split">
         <div class="cred-col">
-          <p class="eyebrow mono">07 · Academic Background</p>
-          <h2>Education &amp; <em>foundations.</em></h2>
+          <p class="eyebrow mono">08 · Academic Education</p>
+          <h2>Degrees &amp; <em>qualifications.</em></h2>
 
           <div class="edu-ledger">
             <div class="edu-row">
@@ -664,29 +750,23 @@
             </div>
           </div>
 
-          <div class="ws-block">
-            <span class="mono ws-heading">TEACHING &amp; RNA-SEQ WORKSHOPS (5 INSTITUTES)</span>
-            <div class="ws-ledger">
-              <div class="ws-row">
-                <strong>NIPER Kolkata</strong>
-                <span class="mono">Hands-on RNA-seq</span>
+          <div class="meta-extra-card">
+            <div class="extra-group">
+              <span class="mono ws-heading">LANGUAGES</span>
+              <div class="extra-pills mono">
+                <span>English</span>
+                <span>Hindi</span>
+                <span>Odia</span>
               </div>
-              <div class="ws-row">
-                <strong>ICMR-RMRC Bhubaneswar</strong>
-                <span class="mono">Hands-on RNA-seq</span>
-              </div>
-              <div class="ws-row">
-                <strong>India Science Festival 2025, Pune</strong>
-                <span class="mono">Outreach &amp; Training</span>
-              </div>
-              <div class="ws-row">
-                <strong>Saroj Gupta Cancer Research Institute</strong>
-                <span class="mono">Hands-on RNA-seq</span>
-              </div>
-              <div class="ws-row">
-                <strong>Krushishastra agri, MH</strong>
-                <span class="mono">Hands-on RNA-seq</span>
-              </div>
+            </div>
+            <div class="extra-group">
+              <span class="mono ws-heading">INTERESTS</span>
+              <ul class="extra-list">
+                <li>Scientific literature and methods exploration in genomics</li>
+                <li>Programming and workflow automation</li>
+                <li>Science outreach and community engagement</li>
+                <li>Exploring new computational tools and technologies</li>
+              </ul>
             </div>
           </div>
         </div>
@@ -697,7 +777,7 @@
     <section class="contact-section" id="contact">
       <div class="wrap contact-grid">
         <div class="contact-copy">
-          <p class="eyebrow mono">08 · Connect &amp; Collaborate</p>
+          <p class="eyebrow mono">09 · Connect &amp; Collaborate</p>
           <h2>Open to <em>clinical genomics</em> &amp; omics roles.</h2>
           <p class="sub">Based in <strong>Bengaluru, India</strong>. Available for collaborations across precision oncology, WGS/WES/cfDNA interpretation, single-cell &amp; spatial transcriptomics, Nextflow pipelines, and bioinformatics workshops.</p>
           <a class="big-mail" href="mailto:subhashreesahu975@gmail.com">subhashreesahu975@gmail.com</a>
