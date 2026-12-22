@@ -1,10 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <rect width="64" height="64" rx="16" fill="#FBF8F6"/>
-  <rect x="1.5" y="1.5" width="61" height="61" rx="14.5" stroke="#E8DFDD" stroke-width="1.5"/>
-  <circle cx="22" cy="23" r="9.5" fill="#D8A8B2" fill-opacity="0.88"/>
-  <circle cx="42" cy="21" r="8" fill="#E8CFD2" fill-opacity="0.95"/>
-  <circle cx="36" cy="42" r="9" fill="#C9A8AE" fill-opacity="0.82"/>
-  <circle cx="20" cy="43" r="5.5" fill="#DFC3C7" fill-opacity="0.9"/>
-  <path d="M14 33C22 25 28 25 32 32C36 39 42 39 50 31" stroke="#2B2627" stroke-width="2.2" stroke-linecap="round"/>
-  <circle cx="32" cy="32" r="2.8" fill="#FBF8F6" stroke="#2B2627" stroke-width="1.8"/>
+  <rect width="64" height="64" rx="16" fill="#FAF7F2"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="14.5" stroke="#E2D9EA" stroke-width="1.5"/>
+  <!-- Pastel Single-Cell Cluster Nodes -->
+  <circle cx="22" cy="23" r="9.5" fill="#B56576" fill-opacity="0.88"/>
+  <circle cx="42" cy="21" r="8" fill="#73A580" fill-opacity="0.88"/>
+  <circle cx="36" cy="42" r="9" fill="#7E8CE0" fill-opacity="0.85"/>
+  <circle cx="20" cy="43" r="5.5" fill="#E29578" fill-opacity="0.9"/>
+  <!-- Delicate RNA Transcript Curve -->
+  <path d="M14 33C22 25 28 25 32 32C36 39 42 39 50 31" stroke="#1F1D2B" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="32" cy="32" r="2.8" fill="#FAF7F2" stroke="#1F1D2B" stroke-width="1.8"/>
 </svg>
